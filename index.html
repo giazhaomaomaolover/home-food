@@ -35,6 +35,7 @@ main { flex: 1; padding: 0 18px 28px; display: flex; flex-direction: column; gap
 .splash { position: fixed; inset: 0; z-index: 200; background: #FFFFFF; display: flex; align-items: center; justify-content: center; transition: opacity .5s ease; }
 .splash.out { opacity: 0; pointer-events: none; }
 html.splashing, html.splashing body { background: #FFFFFF; }
+html.splash-fading, html.splash-fading body { transition: background-color .5s ease; }
 .splash video { width: 150px; height: 150px; }
 .seal.mark { background: none; width: 42px; height: 42px; }
 .seal { display: grid; place-items: center; width: 42px; height: 42px; background: var(--spice); color: var(--ivory); border-radius: 8px; font: 800 16px/1 var(--sans); letter-spacing: -.08em; }
@@ -778,8 +779,15 @@ function fmtQty(q, u) {
   if (u === 'tsp' && q >= 3) { q = q / 3; u = 'tbsp'; }
   if (u === 'tbsp' && q >= 4) { q = q / 16; u = 'cup'; }
   if (COUNT.includes(u) && q >= 3) return withUnit(Math.round(q), u, q);
+  // weights: small amounts in pounds rounded to ¼ lb hid the difference between 2 and 4 servings;
+  // show ounces under a pound, and grams alongside so it reads the same in any kitchen
+  if (u === 'lb' || u === 'oz') {
+    const g = Math.round(q * (u === 'lb' ? 453.6 : 28.35) / 5) * 5, oz = u === 'lb' ? q * 16 : q;
+    const main = u === 'lb' && q >= 1 ? fracStr(q, [4, 3]) + ' lb' : (oz >= 10 ? Math.round(oz) : Math.round(oz * 2) / 2) + ' oz';
+    return `${main} (${g} g)`;
+  }
   if (VOL.includes(u)) return withUnit(fracStr(q, [4, 3]), u, q);
-  if (COUNT.includes(u)) return withUnit(fracStr(q, [2]), u, q);
+  if (COUNT.includes(u)) return withUnit(fracStr(q, [2, 3]), u, q);
   if (u === 'g' || u === 'ml') return (q >= 20 ? Math.round(q / 5) * 5 : Math.round(q)) + ' ' + u;
   return withUnit(Math.round(q * 10) / 10, u, q);
 }
@@ -1428,7 +1436,7 @@ document.addEventListener('click', ev => {
   const toTop = a === 'open' || a === 'back' || a === 'tab';
   if (a === 'open') { S.updMsg = false; const r = byId(b.dataset.id); S.tab = 'cook'; S.recipe = r.id; S.ver = pickVer(r); S.servings = 2; S.addedDay = null; S.logged = null; if (S.pickDay != null) S.addDay = S.pickDay; }
   if (a === 'back') S.recipe = null;
-  if (a === 'tab') { S.logMsg = ''; S.pickDay = null; if (b.dataset.t === 'me') S.meView = b.classList.contains('linkish') ? 'settings' : 'trends'; S.tab = b.dataset.t; if (S.tab === 'cook') S.recipe = null; }
+  if (a === 'tab') { S.logMsg = ''; S.pickDay = null; if (b.dataset.t === 'plan' && S.tab !== 'plan' && (S.weekOff || 0) !== 0) { S.weekOff = 0; S.planDay = null; S.logEdit = false; if (Sync.enabled) Sync.refresh(); } if (b.dataset.t === 'me') S.meView = b.classList.contains('linkish') ? 'settings' : 'trends'; S.tab = b.dataset.t; if (S.tab === 'cook') S.recipe = null; }
   if (a === 'cuisine') S.cuisine = b.dataset.c;
   if (a === 'rtype') S.rtype = b.dataset.t;
   if (a === 'nut') S.nut[b.dataset.k] = !S.nut[b.dataset.k];
@@ -1509,6 +1517,15 @@ function placeConfirm(b) {
   Sync.op('plan_upsert', e); persist(); render();
 }
 document.addEventListener('pointerdown', ev => { const b = ev.target.closest && ev.target.closest('.psi[data-act="plpick"]'); if (!b) return; ev.preventDefault(); PLS.swallow = Date.now() + 700; placeConfirm(b); });
+// back to the app after a while: show this week and today again
+(function () {
+  let hiddenAt = 0, day = new Date().toDateString();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); return; }
+    const newDay = new Date().toDateString() !== day; day = new Date().toDateString();
+    if (newDay || (hiddenAt && Date.now() - hiddenAt > 30 * 60e3)) { S.weekOff = 0; S.planDay = null; S.logEdit = false; S.dayOff = 0; render(); }
+  });
+})();
 // changing how many portions a logged item was: scale its calories and macros with it
 document.addEventListener('change', ev => {
   const inp = ev.target.closest && ev.target.closest('.pq input'); if (!inp) return;
@@ -2744,8 +2761,12 @@ Sync.init();
   const done = () => {
     if (gone) return; gone = true; clearInterval(iv);
     if (typeof render === 'function') render();
-    document.documentElement.classList.remove('splashing');
-    const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', '#F4F4F2');
+    // fade white -> the app's colour together: the page behind the status bar and the status bar's own colour, in small steps
+    const m = document.querySelector('meta[name=theme-color]'), root = document.documentElement;
+    root.classList.add('splash-fading'); root.classList.remove('splashing');
+    const from = [255, 255, 255], to = [244, 244, 242], N = 12;
+    for (let k = 1; k <= N; k++) setTimeout(() => { const c = from.map((v, j) => Math.round(v + (to[j] - v) * k / N)); if (m) m.setAttribute('content', `rgb(${c.join(',')})`); }, k * 40);
+    setTimeout(() => { if (m) m.setAttribute('content', '#F4F4F2'); root.classList.remove('splash-fading'); }, 560);
     el.classList.add('out'); setTimeout(() => el.remove(), 500);
   };
   const iv = setInterval(() => { const t = performance.now() - t0; if ((ended || t > 3900) && ready()) done(); else if (t > 9000) done(); }, 80);
