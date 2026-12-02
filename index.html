@@ -531,6 +531,13 @@ ul.foodl .q small { display: inline; margin-left: 3px; }
 ul.foodl button[aria-pressed="true"] .nm { font-weight: 800; }
 ul.foodl button[aria-pressed="true"] { box-shadow: inset 3px 0 0 var(--ink); padding-left: 10px; }
 .linkish.sm { font-size: 13px; }
+
+.qgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.qa { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px 12px; border-radius: 16px; background: #f2f2ef; border: 0; text-align: left; cursor: pointer; min-height: 96px; font: inherit; color: inherit; }
+.qa svg { width: 22px; height: 22px; }
+.qa b { font-size: 14px; line-height: 1.2; }
+.qa small { font-size: 11.5px; color: var(--muted); line-height: 1.25; }
+.qa:active { transform: scale(.97); }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -1681,7 +1688,7 @@ Object.assign(T.zh, {
   ouraBack: { connected: 'Oura 已连接，最近 30 天的数据正在同步。', cancelled: '你取消了 Oura 授权。', expired: '授权超时了，再点一次「连接 Oura」。', failed: 'Oura 授权没成功，再试一次。' },
   ouraLastErr: e => `上次同步出错：${e}`,
   alsoFor: n => `同时给 ${n} 记一份`, loggedBoth: n => `已记到你和 ${n} 今天的饮食里。`,
-  foodsH: '常吃的', foodsAll: n => `全部 ${n} 个`, foodsLess: '收起', foodSearch: '搜常吃的', saveFood: '存到常吃的，下次直接选', removeFood: '从常吃里删掉', noFoods: '手填或拍照记过的食物会存在这里，下次点一下就能记。', perPortion: '每份',
+  foodsH: '常吃的', quickH: '快速记录', qPhoto: '拍照', qScan: '扫码', qSearch: '搜食物', qPhotoS: '拍一下估热量', qScanS: '包装食品', qSearchS: '查食物数据库', qFoodsS: '一键记', qWoS: '手表没记到的', qWS: '早上空腹称', foodsAll: n => `全部 ${n} 个`, foodsLess: '收起', foodSearch: '搜常吃的', saveFood: '存到常吃的，下次直接选', removeFood: '从常吃里删掉', noFoods: '手填或拍照记过的食物会存在这里，下次点一下就能记。', perPortion: '每份',
   whose: '看谁的', readOnly: n => `${n} 的记录，只能看。`, macroShort: (p, c, f) => `蛋白 ${p} · 碳水 ${c} · 脂肪 ${f}`, partnerNoGoal: '还没设目标',
 });
 Object.assign(T.en, {
@@ -1709,7 +1716,7 @@ Object.assign(T.en, {
   ouraBack: { connected: 'Oura connected; the last 30 days are syncing.', cancelled: 'You cancelled the Oura sign-in.', expired: 'The sign-in timed out. Tap Connect Oura again.', failed: 'The Oura sign-in didn\u2019t work. Try again.' },
   ouraLastErr: e => `Last sync error: ${e}`,
   alsoFor: n => `Also log it for ${n}`, loggedBoth: n => `Logged for you and ${n}.`,
-  foodsAll: n => `All ${n}`, foodsLess: 'Show less', foodsH: 'My foods', foodSearch: 'Search my foods', saveFood: 'Save to My foods for next time', removeFood: 'Remove from My foods', noFoods: 'Foods you enter by hand or from a photo are kept here, so next time it\u2019s one tap.', perPortion: 'per portion',
+  foodsAll: n => `All ${n}`, foodsLess: 'Show less', foodsH: 'My foods', quickH: 'Quick log', qPhoto: 'Photo', qScan: 'Scan', qSearch: 'Search', qPhotoS: 'Snap to estimate', qScanS: 'Packaged food', qSearchS: 'Food database', qFoodsS: 'One tap', qWoS: 'Not on your watch', qWS: 'Morning, before food', foodSearch: 'Search my foods', saveFood: 'Save to My foods for next time', removeFood: 'Remove from My foods', noFoods: 'Foods you enter by hand or from a photo are kept here, so next time it\u2019s one tap.', perPortion: 'per portion',
   whose: 'Whose log', readOnly: n => `${n}’s log, view only.`, macroShort: (p, c, f) => `P ${p} · C ${c} · F ${f} g`, partnerNoGoal: 'No goals yet',
 });
 ICON.today = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>';
@@ -1846,9 +1853,27 @@ function viewToday() {
       <div class="navbtns"><button class="round" data-act="dprev" aria-label="${t('prevDay')}">‹</button><button class="round" data-act="dnext" aria-label="${t('nextDay')}">›</button></div>${langBtn()}</div>
       ${syncLine()}</div>
     ${weekStrip(who)}${whoSeg}${!mine ? `<p class="muted">${esc(t('readOnly', name))}</p>` : ''}
-    ${summary}${weekCard(who, d)}${mine ? weightCard(d, date) : ''}${woCard(who, date, mine)}
-    ${mine ? `<button class="fab" data-act="logjump" aria-label="${t('logJump')}"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>` : ''}</main>`;
+    ${summary}${weekCard(who, d)}${mine ? weightCard(d, date) : ''}${woCard(who, date, mine)}${mine && S.quick ? quickSheet() : ''}
+    ${mine ? `<button class="fab" data-act="quick" aria-expanded="${!!S.quick}" aria-label="${t('quickH')}"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>` : ''}</main>`;
 }
+function quickSheet() {
+  const sync = Sync.enabled, it = (act, icon, lab, sub) => `<button class="qa" data-act="${act}">${icon}<b>${lab}</b>${sub ? `<small>${sub}</small>` : ''}</button>`;
+  const file = (id, icon, lab, sub, extra) => `<label class="qa">${icon}<b>${lab}</b><small>${sub}</small><input id="${id}" type="file" accept="image/*" ${extra} hidden></label>`;
+  return `<div class="sheet-bg" data-act="qx"></div><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="q-t"><h2 id="q-t">${t('quickH')}</h2>
+    <div class="qgrid">${sync ? file('q-photo', ICON.camera, t('qPhoto'), t('qPhotoS'), '') + file('q-bar', ICON.barcode, t('qScan'), t('qScanS'), 'capture="environment"') + it('qsearch', ICON.search, t('qSearch'), t('qSearchS')) : ''}
+    ${it('qfoods', Q_ICON.star, t('foodsH'), t('qFoodsS'))}${it('qwo', Q_ICON.run, t('woAdd'), t('qWoS'))}${it('qw', Q_ICON.scale, t('wLogBtn'), t('qWS'))}</div>
+    <button class="ghost" data-act="qx">${t('cancelPick')}</button></div>`;
+}
+const Q_ICON = {
+  star: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>',
+  run: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 21l3-6 3 2v5M6 12l3-3.5 4 1 2.5 3.5H19M11 15l-1.5-6.5"/></svg>',
+  scale: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8.5 9a5 5 0 0 1 7 0M12 9.5l1.2-1.6"/></svg>',
+};
+function goLog() {
+  S.quick = false; S.logEdit = true; const d0 = dateAt(S.dayOff); S.tab = 'plan';
+  S.planDay = mondayOf(d0) === mondayOf(new Date()) ? (d0.getDay() + 6) % 7 : (new Date().getDay() + 6) % 7; S.logForm = null; S.logMsg = '';
+}
+function scrollToSel(sel) { setTimeout(() => { const el = document.querySelector(sel); if (el) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }, 40); }
 function dayShort(d) { return LANG === 'en' ? DAYS_LONG_EN[(d.getDay() + 6) % 7] : DAYS_I.zh[(d.getDay() + 6) % 7]; }
 
 function logPanel(d, date) {
@@ -1920,6 +1945,12 @@ function logPanel(d, date) {
 
 // clicks for this tab; returns true when handled
 function fitnessClick(a, b) {
+  if (a === 'quick') { S.quick = !S.quick; render(); return true; }
+  if (a === 'qx') { S.quick = false; render(); return true; }
+  if (a === 'qsearch') { goLog(); S.logForm = { search: true, meal: defaultMeal() }; render(); scrollToSel('#logpanel'); setTimeout(() => { const el = document.getElementById('l-sq'); if (el) el.focus(); }, 80); return true; }
+  if (a === 'qfoods') { goLog(); render(); scrollToSel('.foods, #logpanel'); return true; }
+  if (a === 'qwo') { S.quick = false; S.woForm = { kind: 'walk', min: '', kcal: '' }; render(); scrollToSel('.woform'); return true; }
+  if (a === 'qw') { S.quick = false; S.wOpen = true; render(); scrollToSel('#w-lb'); setTimeout(() => { const el = document.getElementById('w-lb'); if (el) el.focus({ preventScroll: true }); }, 80); return true; }
   if (a === 'woadd') { S.woForm = { kind: 'walk', min: '', kcal: '' }; render(); return true; }
   if (a === 'wocancel') { S.woForm = null; render(); return true; }
   if (a === 'wokind') { const m = (document.getElementById('wo-min') || {}).value || S.woForm.min; S.woForm = { kind: b.dataset.k, min: m, kcal: m ? woEstimate(b.dataset.k, m) : '' }; render(); return true; }
@@ -2055,8 +2086,8 @@ async function estimatePhoto(file) {
   S.logMsg = ''; render();
 }
 document.addEventListener('change', ev => {
-  if ((ev.target.id !== 'l-photo' && ev.target.id !== 'l-photo2') || !ev.target.files || !ev.target.files[0]) return;
-  ev.stopImmediatePropagation(); estimatePhoto(ev.target.files[0]);
+  if ((ev.target.id !== 'l-photo' && ev.target.id !== 'l-photo2' && ev.target.id !== 'q-photo') || !ev.target.files || !ev.target.files[0]) return;
+  ev.stopImmediatePropagation(); if (ev.target.id === 'q-photo') { goLog(); render(); scrollToSel('#logpanel'); } estimatePhoto(ev.target.files[0]);
 }, true);
 
 // ---- health card on Today ----
@@ -2152,8 +2183,8 @@ async function readBarcode(file) {
   } catch (e) { return null; } finally { URL.revokeObjectURL(url); }
 }
 document.addEventListener('change', async ev => {
-  if (ev.target.id !== 'l-bar' || !ev.target.files || !ev.target.files[0]) return;
-  ev.stopImmediatePropagation();
+  if ((ev.target.id !== 'l-bar' && ev.target.id !== 'q-bar') || !ev.target.files || !ev.target.files[0]) return;
+  ev.stopImmediatePropagation(); if (ev.target.id === 'q-bar') { goLog(); render(); scrollToSel('#logpanel'); }
   const file = ev.target.files[0];
   S.scan = { busy: true }; render();
   let code = null; try { code = await readBarcode(file); } catch (e) { code = null; }
