@@ -514,6 +514,23 @@ html[lang="en"] .card-title, html[lang="en"] .intro h1 { letter-spacing: -.01em;
 .supp.on { background: #EEF6F0; border-color: #CFE6D6; }
 .supp.on .sck { background: #2F7A47; border-color: #2F7A47; }
 .supps .whead { display: flex; justify-content: space-between; align-items: baseline; }
+
+.pmeal { display: grid; gap: 8px; margin-top: 14px; }
+.pmeal:first-child { margin-top: 0; }
+.pmeal.empty-m { grid-template-columns: auto 1fr; align-items: center; gap: 12px; }
+.pmeal.empty-m .dayadd { margin-top: 0; justify-content: flex-end; }
+.pmeal.empty-m .label { margin: 0; }
+.pmeal .dayadd .chip { min-height: 32px; padding: 0 12px; }
+.foods { display: grid; gap: 6px; }
+.fsearch { position: relative; }
+.fsearch svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+.fsearch input { padding-left: 36px; }
+ul.foodl button { padding: 9px 2px; font-size: 15px; }
+ul.foodl .q { font-size: 14px; font-weight: 700; }
+ul.foodl .q small { display: inline; margin-left: 3px; }
+ul.foodl button[aria-pressed="true"] .nm { font-weight: 800; }
+ul.foodl button[aria-pressed="true"] { box-shadow: inset 3px 0 0 var(--ink); padding-left: 10px; }
+.linkish.sm { font-size: 13px; }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -950,7 +967,7 @@ const Sync = (() => {
     const since = new Date(); since.setDate(since.getDate() - 35);
     const since2 = new Date(); since2.setDate(since2.getDate() - 120);
     const [plan, checks, favs, mem, health, foods, intake, wins, upds, wos] = await Promise.all([
-      sb.from('plan_entries').select('id, week_start, day, recipe_id, ver, servings, kind, note, portion').eq('household_id', h).in('week_start', weeks).order('updated_at'),
+      sb.from('plan_entries').select('id, week_start, day, recipe_id, ver, servings, kind, note, portion, meal').eq('household_id', h).in('week_start', weeks).order('updated_at'),
       sb.from('shopping_checks').select('item_key').eq('household_id', h).eq('week_start', wk),
       sb.from('favorites').select('user_id, recipe_id, rating'),
       sb.from('members').select('user_id, display_name, kcal_goal, protein_goal, plan').eq('household_id', h),
@@ -963,7 +980,7 @@ const Sync = (() => {
     ]);
     const err = plan.error || checks.error || favs.error || mem.error || intake.error || health.error || foods.error || wins.error || upds.error || wos.error;
     if (err) { st.status = 'offline'; rerender(); return; }
-    for (const w of weeks) S.plans[w] = plan.data.filter(r => r.week_start === w && (r.kind === 'out' || RECIPES.some(x => x.id === r.recipe_id))).map(r => ({ uid: r.id, id: r.recipe_id, ver: r.ver, servings: r.servings, day: r.day, kind: r.kind || 'recipe', note: r.note || '', portion: +r.portion || 1 }));
+    for (const w of weeks) S.plans[w] = plan.data.filter(r => r.week_start === w && (r.kind === 'out' || RECIPES.some(x => x.id === r.recipe_id))).map(r => ({ uid: r.id, id: r.recipe_id, ver: r.ver, servings: r.servings, day: r.day, kind: r.kind || 'recipe', note: r.note || '', portion: +r.portion || 1, meal: r.meal || 'dinner' }));
     S.checked = Object.fromEntries(checks.data.map(r => [r.item_key, true]));
     st.members = mem.data; st.status = 'idle';
     const me = st.user.id, nameOf = id => (mem.data.find(m => m.user_id === id) || {}).display_name || '';
@@ -1009,7 +1026,7 @@ const Sync = (() => {
   }
   async function run({ type, payload: p, week }) {
     const h = st.household.id, me = st.user.id;
-    if (type === 'plan_upsert') return sb.from('plan_entries').upsert({ id: p.uid, household_id: h, week_start: week, day: p.day, recipe_id: p.id, ver: p.ver || 'orig', servings: p.servings || 2, kind: p.kind || 'recipe', note: p.note || null, portion: +p.portion || 1, updated_at: new Date().toISOString() });
+    if (type === 'plan_upsert') return sb.from('plan_entries').upsert({ id: p.uid, household_id: h, week_start: week, day: p.day, recipe_id: p.id, ver: p.ver || 'orig', servings: p.servings || 2, kind: p.kind || 'recipe', note: p.note || null, portion: +p.portion || 1, meal: p.meal || 'dinner', updated_at: new Date().toISOString() });
     if (type === 'plan_delete') return sb.from('plan_entries').delete().eq('id', p);
     if (type === 'check_add') return sb.from('shopping_checks').upsert({ household_id: h, week_start: week, item_key: p });
     if (type === 'check_del') return sb.from('shopping_checks').delete().match({ household_id: h, week_start: week, item_key: p });
@@ -1293,21 +1310,25 @@ function viewPlan() {
   const weekNav = `<div class="wknav"><button class="ghost sm" data-act="wkprev" aria-label="${t('wkPrevA')}" ${off <= -1 ? 'disabled' : ''}>‹</button><div class="wkl"><b>${wkName || fmt(d0)}</b><span>${fmt(d0)} – ${fmt(d6)}</span></div><button class="ghost sm" data-act="wknext" aria-label="${t('wkNextA')}" ${off >= 4 ? 'disabled' : ''}>›</button></div>`;
   const strip = weekNav + `<nav class="wstrip">${DAYS_I[LANG].map((dn, k) => { const has = S.plan.some(e => e.day === k), dd = planDate(k);
     return `<button class="wday${k === i ? ' sel' : ''}" data-act="pday" data-d="${k}" aria-pressed="${k === i}" aria-label="${esc(dayLabel(k))}"><span>${LANG === 'en' ? DAYS_LONG_EN[k].slice(0, 3) : dn}</span><i class="${has ? 'has' : ''}${off === 0 && k === realToday ? ' today' : ''}">${dd.getDate()}</i></button>`; }).join('')}</nav>`;
-  const items = S.plan.map((e, idx) => ({ e, idx })).filter(x => x.e.day === i);
-  const list = items.length ? items.map(({ e, idx }) => planEntryHtml(e, idx, i)).join('') : `<div class="empty">${t('none')}</div>`;
-  let picker = '';
-  if (S.loPick === i) {
-    const seen = new Set(), cands = S.plan.filter(x => isCook(x) && x.day < i && !seen.has(x.id) && seen.add(x.id));
-    picker = `<div class="lopick"><span class="label">${t('loPickH')}</span>${cands.length ? `<div class="chips">${cands.map(x => `<button class="chip" data-act="plo" data-day="${i}" data-id="${x.id}" data-v="${x.ver}">${esc(title(byId(x.id)))} <small>${esc(dayLabel(x.day))}</small></button>`).join('')}</div>` : `<p class="muted">${t('loNone')}</p>`}
+  const PM = ['breakfast', 'lunch', 'dinner'], mealOf = e => e.meal || 'dinner';
+  const loPicker = m => {
+    const seen = new Set(), cands = S.plan.filter(x => isCook(x) && (x.day < i || (x.day === i && PM.indexOf(mealOf(x)) < PM.indexOf(m))) && !seen.has(x.id) && seen.add(x.id));
+    return `<div class="lopick"><span class="label">${t('loPickH')}</span>${cands.length ? `<div class="chips">${cands.map(x => `<button class="chip" data-act="plo" data-day="${i}" data-m="${m}" data-id="${x.id}" data-v="${x.ver}">${esc(title(byId(x.id)))} <small>${esc(dayLabel(x.day))}</small></button>`).join('')}</div>` : `<p class="muted">${t('loNone')}</p>`}
       <button class="linkish" data-act="plocancel">${t('cancelPick')}</button></div>`;
-  }
-  const adds = `<div class="dayadd"><button class="chip main" data-act="ppick" data-day="${i}">${t('addDish')}</button><button class="chip" data-act="plopen" data-day="${i}" aria-expanded="${S.loPick === i}">${t('addLo')}</button><button class="chip" data-act="pout" data-day="${i}">${t('addOut')}</button></div>`;
+  };
+  const mealSec = m => {
+    const its = S.plan.map((e, idx) => ({ e, idx })).filter(x => x.e.day === i && mealOf(x.e) === m), key = i + ':' + m;
+    const adds = `<div class="dayadd">${m === 'dinner' ? `<button class="chip main" data-act="ppick" data-day="${i}">${t('addDish')}</button>` : ''}<button class="chip" data-act="plopen" data-day="${i}" data-m="${m}" aria-expanded="${S.loPick === key}">${t('addLo')}</button><button class="chip" data-act="pout" data-day="${i}" data-m="${m}">${t('addOut')}</button></div>`;
+    if (!its.length && m !== 'dinner') return `<div class="pmeal empty-m"><span class="label">${mealName(m)}</span>${adds}</div>${S.loPick === key ? loPicker(m) : ''}`;
+    return `<div class="pmeal"><span class="label">${mealName(m)}</span>${its.length ? its.map(({ e, idx }) => planEntryHtml(e, idx, i)).join('') : `<div class="empty">${t('none')}</div>`}${S.loPick === key ? loPicker(m) : ''}${adds}</div>`;
+  };
+  const planSecs = PM.map(mealSec).join('');
   const logged = S.intake.filter(e => e.user === me() && e.date === date);
   const planned = plannedFor(me(), date), plK = planned.reduce((a, e) => a + e.kcal, 0);
   const totK = logged.reduce((a, e) => a + (e.kcal || 0), 0) + plK;
   const viewPart = `<section class="logview"><div class="row between"><span class="label">${t('loggedH')}${totK ? ` · ${totK} kcal` : ''}</span>${logged.length ? `<button class="ghost sm" data-act="logedit">${t('editLog')}</button>` : ''}</div>
       ${logged.length || planned.length ? MEALS.map(m => { const rows = [...logged.filter(e => e.meal === m), ...planned.filter(e => e.meal === m)]; if (!rows.length) return '';
-        return `<div class="lv"><span class="lvm">${mealName(m)}</span><ul>${rows.map(e => `<li${e.planned ? ' class="pl"' : ''}><span>${esc(entryTitle(e))}${e.portion && e.portion !== 1 ? ` × ${e.portion}` : ''}${e.planned ? ` <em>${t('plTag')}</em>` : ''}</span><b>${e.kcal}</b>${e.planned ? `<button class="chip sm ok" data-act="plog" data-id="${e.recipe_id}" data-v="${e.pv}" data-p="${e.pp}" data-date="${date}">✓ ${t('plAte')}</button>` : ''}</li>`).join('')}</ul></div>`; }).join('') : `<p class="muted">${t('nothingYet')}</p>`}
+        return `<div class="lv"><span class="lvm">${mealName(m)}</span><ul>${rows.map(e => `<li${e.planned ? ' class="pl"' : ''}><span>${esc(entryTitle(e))}${e.portion && e.portion !== 1 ? ` × ${e.portion}` : ''}${e.planned ? ` <em>${t('plTag')}</em>` : ''}</span><b>${e.kcal}</b>${e.planned ? `<button class="chip sm ok" data-act="plog" data-id="${e.recipe_id}" data-v="${e.pv}" data-p="${e.pp}" data-m="${e.meal}" data-date="${date}">✓ ${t('plAte')}</button>` : ''}</li>`).join('')}</ul></div>`; }).join('') : `<p class="muted">${t('nothingYet')}</p>`}
       <button class="action" data-act="logedit">＋ ${t('logJump')}</button>${S.logMsg ? `<span class="toast" role="status">${esc(S.logMsg)}</span>` : ''}</section>`;
   const logPart = i > todayIdx ? null : !S.logEdit ? viewPart
     : `<div class="row between"><span class="label">${t('loggedH')}</span><button class="ghost sm" data-act="logdone">${t('doneLog')}</button></div>` + `<section class="meals">${MEALS.map(m => { const rows = logged.filter(e => e.meal === m), kc = rows.reduce((a, e) => a + (e.kcal || 0), 0);
@@ -1316,7 +1337,7 @@ function viewPlan() {
   const logPart2 = logPart == null ? `<p class="muted">${t('logFuture')}</p>` : logPart;
   return (S.moveIdx != null ? moveSheet() : '') + `<main><div class="page-head"><div class="bar"><h1>${t('tPlan')}</h1>${langBtn()}</div>${syncLine()}</div>
     ${strip}<div class="dayview" id="dayview"><div class="daytitle"><h2>${esc(dayLabel(i))}</h2><span class="muted">${esc(t('dayLabel', d))}</span></div>
-    <span class="label">${t('dinnerH')}</span>${list}${picker}${adds}${logPart2}</div><p class="muted">${t('planFoot')}</p></main>`;
+    ${planSecs}${logPart2}</div><p class="muted">${t('planFoot')}</p></main>`;
 }
 
 function syncLine() {
@@ -1458,10 +1479,10 @@ document.addEventListener('click', ev => {
   if (a === 'add') { const r = byId(S.recipe); const e = { uid: Sync.newId(), id: r.id, ver: r.versions.light ? S.ver : 'orig', servings: S.servings, day: S.addDay }; S.plan.push(e); Sync.op('plan_upsert', e); S.addedDay = S.addDay; if (S.pickDay != null) { S.planDay = S.addDay; S.pickDay = null; S.tab = 'plan'; S.recipe = null; window.scrollTo(0, 0); } }
   if (a === 'pserv') { const e = S.plan[+b.dataset.i]; e.servings = +b.dataset.s; Sync.op('plan_upsert', e); }
   if (a === 'pver') { const e = S.plan[+b.dataset.i]; e.ver = e.ver === 'light' ? 'orig' : 'light'; Sync.op('plan_upsert', e); }
-  if (a === 'plopen') { S.loPick = S.loPick === +b.dataset.day ? null : +b.dataset.day; }
+  if (a === 'plopen') { const k = b.dataset.day + ':' + (b.dataset.m || 'dinner'); S.loPick = S.loPick === k ? null : k; }
   if (a === 'plocancel') { S.loPick = null; }
-  if (a === 'plo') { const e = { uid: Sync.newId(), kind: 'leftover', id: b.dataset.id, ver: b.dataset.v || 'orig', servings: 2, portion: 1, day: +b.dataset.day }; S.plan.push(e); Sync.op('plan_upsert', e); S.loPick = null; }
-  if (a === 'pout') { const e = { uid: Sync.newId(), kind: 'out', id: '_out', ver: 'orig', servings: 2, day: +b.dataset.day, note: '' }; S.plan.push(e); Sync.op('plan_upsert', e); }
+  if (a === 'plo') { const e = { uid: Sync.newId(), kind: 'leftover', id: b.dataset.id, ver: b.dataset.v || 'orig', servings: 2, portion: 1, day: +b.dataset.day, meal: b.dataset.m || 'dinner' }; S.plan.push(e); Sync.op('plan_upsert', e); S.loPick = null; }
+  if (a === 'pout') { const e = { uid: Sync.newId(), kind: 'out', id: '_out', ver: 'orig', servings: 2, day: +b.dataset.day, note: '', meal: b.dataset.m || 'dinner' }; S.plan.push(e); Sync.op('plan_upsert', e); }
   if (a === 'pport') { const e = S.plan[+b.dataset.i]; e.portion = +b.dataset.p; Sync.op('plan_upsert', e); }
   if (a === 'pmove') { S.moveIdx = +b.dataset.i; render(); return; }
   if (a === 'pmovex') { S.moveIdx = null; render(); return; }
@@ -1660,7 +1681,7 @@ Object.assign(T.zh, {
   ouraBack: { connected: 'Oura 已连接，最近 30 天的数据正在同步。', cancelled: '你取消了 Oura 授权。', expired: '授权超时了，再点一次「连接 Oura」。', failed: 'Oura 授权没成功，再试一次。' },
   ouraLastErr: e => `上次同步出错：${e}`,
   alsoFor: n => `同时给 ${n} 记一份`, loggedBoth: n => `已记到你和 ${n} 今天的饮食里。`,
-  foodsH: '常吃的', foodSearch: '搜常吃的', saveFood: '存到常吃的，下次直接选', removeFood: '从常吃里删掉', noFoods: '手填或拍照记过的食物会存在这里，下次点一下就能记。', perPortion: '每份',
+  foodsH: '常吃的', foodsAll: n => `全部 ${n} 个`, foodsLess: '收起', foodSearch: '搜常吃的', saveFood: '存到常吃的，下次直接选', removeFood: '从常吃里删掉', noFoods: '手填或拍照记过的食物会存在这里，下次点一下就能记。', perPortion: '每份',
   whose: '看谁的', readOnly: n => `${n} 的记录，只能看。`, macroShort: (p, c, f) => `蛋白 ${p} · 碳水 ${c} · 脂肪 ${f}`, partnerNoGoal: '还没设目标',
 });
 Object.assign(T.en, {
@@ -1688,7 +1709,7 @@ Object.assign(T.en, {
   ouraBack: { connected: 'Oura connected; the last 30 days are syncing.', cancelled: 'You cancelled the Oura sign-in.', expired: 'The sign-in timed out. Tap Connect Oura again.', failed: 'The Oura sign-in didn\u2019t work. Try again.' },
   ouraLastErr: e => `Last sync error: ${e}`,
   alsoFor: n => `Also log it for ${n}`, loggedBoth: n => `Logged for you and ${n}.`,
-  foodsH: 'My foods', foodSearch: 'Search my foods', saveFood: 'Save to My foods for next time', removeFood: 'Remove from My foods', noFoods: 'Foods you enter by hand or from a photo are kept here, so next time it\u2019s one tap.', perPortion: 'per portion',
+  foodsAll: n => `All ${n}`, foodsLess: 'Show less', foodsH: 'My foods', foodSearch: 'Search my foods', saveFood: 'Save to My foods for next time', removeFood: 'Remove from My foods', noFoods: 'Foods you enter by hand or from a photo are kept here, so next time it\u2019s one tap.', perPortion: 'per portion',
   whose: 'Whose log', readOnly: n => `${n}’s log, view only.`, macroShort: (p, c, f) => `P ${p} · C ${c} · F ${f} g`, partnerNoGoal: 'No goals yet',
 });
 ICON.today = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>';
@@ -1758,9 +1779,8 @@ function plannedFor(who, ds) {
   const today = ymdOf(new Date()); if (ds > today) return [];
   const d0 = new Date(ds + 'T12:00:00'); if (mondayOf(d0) !== mondayOf(new Date())) return [];
   const wd = (d0.getDay() + 6) % 7, eaten = S.intake.filter(e => e.user === who && e.date === ds);
-  if (eaten.some(e => e.meal === 'dinner')) return [];
-  return (S.plans[thisWeekKey()] || []).filter(e => e.day === wd && (isCook(e) || e.kind === 'leftover') && byId(e.id) && !eaten.some(x => x.recipe_id === e.id))
-    .map(e => ({ ...recipeEntry(byId(e.id), e.ver, e.kind === 'leftover' ? (+e.portion || 1) : 1, 'dinner', ds), user: who, planned: true, pv: e.ver, pp: e.kind === 'leftover' ? (+e.portion || 1) : 1 }));
+  return (S.plans[thisWeekKey()] || []).filter(e => e.day === wd && (isCook(e) || e.kind === 'leftover') && byId(e.id) && !eaten.some(x => x.meal === (e.meal || 'dinner') || (x.recipe_id === e.id && x.meal === (e.meal || 'dinner'))))
+    .map(e => ({ ...recipeEntry(byId(e.id), e.ver, e.kind === 'leftover' ? (+e.portion || 1) : 1, e.meal || 'dinner', ds), user: who, planned: true, pv: e.ver, pp: e.kind === 'leftover' ? (+e.portion || 1) : 1 }));
 }
 // manual workouts (for when the Watch wasn't started): MET × kg × hours, minus the resting part, like Apple's "active" calories
 const WO_KINDS = [['walk', 3.5], ['run', 9.8], ['bike', 7.5], ['strength', 5], ['yoga', 2.5], ['swim', 7], ['hiit', 8], ['other', 4]];
@@ -1839,11 +1859,13 @@ function logPanel(d, date) {
       <button class="chip" data-act="lother" aria-pressed="${!!(f && f.other)}">${t('other')}</button></div>`
     : `<p class="muted">${t('noPlanToday')}</p><div class="chips"><button class="chip" data-act="lother" aria-pressed="${!!(f && f.other)}">${t('other')}</button></div>`;
   const q = S.foodQ.trim().toLowerCase();
-  const foods = [...S.foods].filter(x => !q || x.name.toLowerCase().includes(q))
-    .sort((a, b) => (b.uses - a.uses) || String(b.last_used).localeCompare(String(a.last_used))).slice(0, q ? 30 : 12);
-  const foodBlock = `<span class="label">${t('foodsH')}</span>
-    ${S.foods.length > 8 ? `<label class="field"><span class="sr">${t('foodSearch')}</span><input id="l-fq" type="search" placeholder="${t('foodSearch')}" value="${esc(S.foodQ)}"></label>` : ''}
-    ${S.foods.length ? `<div class="chips">${foods.map(x => `<button class="chip" data-act="lfood" data-id="${x.id}" aria-pressed="${!!(f && f.food === x.id)}">${esc(x.name)}</button>`).join('')}</div>` : `<p class="muted">${t('noFoods')}</p>`}`;
+  const allF = [...S.foods].sort((a, b) => (b.uses - a.uses) || String(b.last_used).localeCompare(String(a.last_used)));
+  const hits = q ? allF.filter(x => x.name.toLowerCase().includes(q)) : allF;
+  const shown = q || S.foodsAll ? hits.slice(0, 40) : hits.slice(0, 5);
+  const foodBlock = S.foods.length ? `<div class="foods"><div class="row between"><span class="label">${t('foodsH')}</span>${!q && allF.length > 5 ? `<button class="linkish sm" data-act="lfall">${S.foodsAll ? t('foodsLess') : t('foodsAll', allF.length)}</button>` : ''}</div>
+    ${allF.length > 5 ? `<label class="field fsearch"><span class="sr">${t('foodSearch')}</span>${ICON.search}<input id="l-fq" type="search" placeholder="${t('foodSearch')}" value="${esc(S.foodQ)}"></label>` : ''}
+    ${shown.length ? `<ul class="dbres foodl">${shown.map(x => `<li><button data-act="lfood" data-id="${x.id}" aria-pressed="${!!(f && f.food === x.id)}"><span class="nm">${esc(x.name)}</span><span class="q">${x.kcal ?? '–'}<small>kcal</small></span></button></li>`).join('')}</ul>` : `<p class="muted">${t('dbNone')}</p>`}</div>`
+    : `<span class="label">${t('foodsH')}</span><p class="muted">${t('noFoods')}</p>`;
   let form = '';
   if (f) {
     const segMeal = `<div class="row"><span class="label">${t('meal')}</span><div class="seg fill">${MEALS.map(m => `<button data-act="lmeal" data-m="${m}" aria-pressed="${f.meal === m}">${mealName(m)}</button>`).join('')}</div></div>`;
@@ -1908,7 +1930,8 @@ function fitnessClick(a, b) {
     S.workouts = [...(S.workouts || []), w]; save('workouts', S.workouts); Sync.op('workout_upsert', w); S.woForm = null; render(); return true;
   }
   if (a === 'wodel') { const w = (S.workouts || []).find(x => x.uid === b.dataset.u); S.workouts = (S.workouts || []).filter(x => x !== w); save('workouts', S.workouts); if (w) Sync.op('workout_delete', w.uid); render(); return true; }
-  if (a === 'plog') { const ds = b.dataset.date; const e = recipeEntry(byId(b.dataset.id), b.dataset.v, +b.dataset.p || 1, 'dinner', ds); addEntry(e, true); render(); return true; }
+  if (a === 'lfall') { S.foodsAll = !S.foodsAll; render(); return true; }
+  if (a === 'plog') { const ds = b.dataset.date; const e = recipeEntry(byId(b.dataset.id), b.dataset.v, +b.dataset.p || 1, b.dataset.m || 'dinner', ds); addEntry(e, true); render(); return true; }
   if (a === 'supp') {
     const x = SUPPS.find(y => y.k === b.dataset.k); if (!x) return false;
     const date = ymdOf(dateAt(S.dayOff)), i = S.intake.findIndex(e => e.user === me() && e.date === date && e.label === x.label);
