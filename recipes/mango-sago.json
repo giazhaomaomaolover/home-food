@@ -1,0 +1,119 @@
+{
+ "id": "mango-sago",
+ "zh": "芒果西米露",
+ "en": "Mango sago",
+ "cuisine": "港式甜品",
+ "type": "D",
+ "creator": "@butter_and_julia",
+ "url": "https://www.instagram.com/butter_and_julia/reel/C79MTgnvPaq/",
+ "src": "C79MTgnvPaq",
+ "base": 4,
+ "time": "约 40 分钟 + 冷藏 1 小时",
+ "blurb": "煮到透明的西米加芒果泥、芒果丁、椰奶和炼乳，冰镇后加冰块。",
+ "hero": [
+  "sago",
+  "mango",
+  "coconut-milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "sago",
+      "西米（生）",
+      100,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      1000,
+      "g",
+      "other",
+      "x"
+     ],
+     [
+      "coconut-milk",
+      "椰奶",
+      250,
+      "ml",
+      "pantry",
+      ""
+     ],
+     [
+      "condensed-milk",
+      "炼乳",
+      150,
+      "ml",
+      "pantry",
+      ""
+     ],
+     [
+      "mango",
+      "芒果",
+      3,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "nata-de-coco",
+      "椰果（可选）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "jelly",
+      "水果果冻（可选）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "ice",
+      "冰块",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "水烧开放西米煮约 15 分钟，盖盖再焖 15 分钟，西米变透明就好。捞出用冷水冲洗。",
+   "一个芒果打成泥，另外两个切丁。",
+   "大碗里放芒果丁、果冻和西米，倒入芒果泥、椰奶和炼乳拌匀。",
+   "冷藏至少 1 小时，加冰块吃。炼乳按口味增减。"
+  ],
+  "nnote": "甜点，不套 650 规则。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "sago_dry",
+     100
+    ],
+    [
+     "coconut_milk_full",
+     250
+    ],
+    [
+     "condensed_milk",
+     190
+    ],
+    [
+     "mango",
+     600
+    ]
+   ]
+  }
+ }
+}

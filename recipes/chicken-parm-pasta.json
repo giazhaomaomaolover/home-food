@@ -1,0 +1,211 @@
+{
+ "id": "chicken-parm-pasta",
+ "zh": "慢炖锅高蛋白鸡肉帕尔玛意面",
+ "en": "High-protein chicken parmesan pasta",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@stealth_health_life",
+ "url": "https://www.instagram.com/stealth_health_life/reel/C639jWMrLIx/",
+ "src": "C639jWMrLIx",
+ "base": 10,
+ "time": "慢炖 2–4 小时",
+ "blurb": "鸡胸和番茄罐头慢炖后撕开，拌半熟意面和打顺的茅屋芝士奶油酱，一次做 10 份冷冻。",
+ "basenote": "原文做 10 份，作者标每份 475 kcal / 43 g 蛋白。",
+ "hero": [
+  "chicken-breast",
+  "parmesan",
+  "cottage-cheese"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "慢炖",
+    [
+     [
+      "chicken-breast",
+      "鸡胸肉",
+      1120,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "canned-tomato",
+      "整颗或碎番茄罐头（28 oz）",
+      1,
+      "罐",
+      "pantry",
+      ""
+     ],
+     [
+      "tomato-paste",
+      "番茄膏",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "粗盐",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "herbs",
+      "意式综合香草",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "spice",
+      "黑胡椒、洋葱粉、辣椒碎各 1 tsp",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "parmesan",
+      "帕尔玛干酪",
+      15,
+      "g",
+      "dairy",
+      ""
+     ]
+    ]
+   ],
+   [
+    "意面和奶油酱",
+    [
+     [
+      "pasta",
+      "意面（煮到一半熟）",
+      672,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "cottage-cheese",
+      "2% 茅屋芝士",
+      300,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "milk",
+      "脱脂牛奶",
+      240,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "cream-cheese",
+      "低脂奶油奶酪",
+      100,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "parmesan",
+      "帕尔玛干酪",
+      150,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "miso",
+      "白味噌（可选）",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "basil",
+      "罗勒碎",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡胸、番茄罐头、番茄膏、蒜、盐和所有香料、15 g 帕尔玛放进慢炖锅。",
+   "高温 2–3 小时或低温 3–4 小时。",
+   "意面只煮包装时间的一半。",
+   "茅屋芝士、牛奶、奶油奶酪、帕尔玛和味噌打 2–3 分钟到完全顺滑（稍微加热更好打）。",
+   "鸡肉在锅里撕开，倒入奶油酱和半熟意面拌匀，加盐和胡椒，撒罗勒。",
+   "分装冷冻。吃时加 2–3 tbsp 牛奶或水，盖纸巾微波 3–5 分钟。"
+  ],
+  "nnote": "作者标每份 475 kcal；我按干意面重量算略高。",
+  "calc": {
+   "div": 10,
+   "items": [
+    [
+     "chicken_breast",
+     1120
+    ],
+    [
+     "canned_tomato",
+     784
+    ],
+    [
+     "tomato_paste",
+     32
+    ],
+    [
+     "garlic",
+     18
+    ],
+    [
+     "spices",
+     10
+    ],
+    [
+     "parmesan",
+     165
+    ],
+    [
+     "pasta_dry",
+     672
+    ],
+    [
+     "cottage_cheese",
+     300
+    ],
+    [
+     "skim_milk",
+     240
+    ],
+    [
+     "cream_cheese_light",
+     100
+    ],
+    [
+     "miso",
+     17
+    ]
+   ]
+  }
+ }
+}

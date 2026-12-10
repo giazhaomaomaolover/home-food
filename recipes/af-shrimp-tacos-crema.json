@@ -1,0 +1,208 @@
+{
+ "id": "af-shrimp-tacos-crema",
+ "zh": "空气炸锅虾塔可配牛油果酱",
+ "en": "Air fryer shrimp tacos with avocado crema",
+ "cuisine": "墨西哥",
+ "type": "M",
+ "creator": "@goodnessavenue",
+ "url": "https://goodnessavenue.com/air-fryer-shrimp-tacos/",
+ "src": "C3Ylsu1Bazw",
+ "base": 3,
+ "time": "约 15 分钟",
+ "blurb": "虾用烟熏红椒粉和香菜籽粉拌一下空气炸，卷进面饼，配卷心菜胡萝卜丝和希腊酸奶牛油果酱。",
+ "basenote": "原文做 6–8 个，按 3 人、每人 2–3 个算。",
+ "hero": [
+  "shrimp",
+  "avocado",
+  "tortilla"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "虾",
+    [
+     [
+      "shrimp",
+      "生虾仁，去壳去肠",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "paprika",
+      "红椒粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ground-coriander",
+      "香菜籽粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "沙拉",
+    [
+     [
+      "cabbage",
+      "卷心菜丝",
+      3,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜丝",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "cilantro",
+      "香菜",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "牛油果酱",
+    [
+     [
+      "greek-yogurt",
+      "原味希腊酸奶",
+      0.5,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "avocado",
+      "小牛油果",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "lime",
+      "青柠汁",
+      3,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐和黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "flour-tortilla",
+      "面粉饼",
+      8,
+      "张",
+      "grain",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "虾和油、调料拌匀。",
+   "单层铺进空气炸锅，400°F（200°C）炸 8–10 分钟，中途摇一次；8 分钟先看，别炸老。",
+   "牛油果酱的材料打匀。",
+   "卷心菜、胡萝卜和香菜拌约 ½ 杯牛油果酱，只拌要吃的量。",
+   "饼里放沙拉和虾，剩下的酱淋上。"
+  ],
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "shrimp_raw",
+     454
+    ],
+    [
+     "spices",
+     4
+    ],
+    [
+     "olive_oil",
+     14
+    ],
+    [
+     "cabbage",
+     210
+    ],
+    [
+     "carrot",
+     110
+    ],
+    [
+     "coriander",
+     8
+    ],
+    [
+     "greek_yogurt_2",
+     120
+    ],
+    [
+     "avocado",
+     120
+    ],
+    [
+     "lime_juice",
+     45
+    ],
+    [
+     "flour_tortilla",
+     280
+    ]
+   ]
+  },
+  "nnote": "按 8 张中号面饼（约 35 g/张）算。"
+ }
+}

@@ -1,0 +1,300 @@
+0|Italian
+1|About 25 min
+2|Middle Eastern-inspired
+3|Chinese
+4|Japanese
+5|About 10 min
+6|About 15 min
+7|Southeast Asian-inspired
+8|Slow cooker, 3 hrs
+9|Vietnamese
+10|Marinate overnight + about 50 min
+11|Mediterranean
+12|Marinate 30 min + about 30 min
+13|About 35 min
+14|About 45 min
+15|Western
+16|Korean
+17|South American-inspired
+18|Mexican-inspired
+19|Drinks
+20|About 5 min
+21|American
+22|About 30 min + marinate 1 hr
+23|Cantonese
+24|About 20 min
+25|10 min + freeze 3 hrs
+26|Taiwanese
+27|About 2 hrs
+28|About 50 min
+29|Thai
+30|British Chinese
+31|About 30 min
+32|Baking
+33|5 min
+34|About 45 min + chill 4 hrs
+35|Indian
+36|20 min + marinate overnight
+37|About 40 min
+38|American Japanese
+39|Dessert
+40|About 30 min + chill 4–5 hrs
+41|15 min + marinate overnight
+42|Mexican
+43|Hong Kong dessert
+44|About 40 min + chill 1 hr
+45|About 1 hr
+46|About 50 min (+ optional 2–6 hr marinade)
+47|15 min
+48|30 min
+49|Turkish
+50|Chinese-Japanese
+51|Cantonese
+52|20 min
+53|10 min + chill 3 hrs
+54|About 55 min
+55|Indian-Mexican
+56|About 1.5 hrs
+57|Middle Eastern
+58|35 min
+59|Slow cook 2–4 hrs
+60|Caribbean
+61|British
+62|Main
+63|Mafaldine pasta (dry)
+64|assumed 56–100 g per serving
+65|Olive oil
+66|Shallot, thinly sliced
+67|Garlic, thinly sliced
+68|Sauce
+69|Blue cheese or Gorgonzola
+70|Parmesan (grated)
+71|plus more for serving
+72|Honey
+73|Heavy cream
+74|Lemon (½ tsp zest, 1 tsp juice)
+75|Castelvetrano green olives
+76|Olive brine (from the jar)
+77|Black pepper
+78|Pasta water
+79|up to
+80|To serve
+81|Chives
+82|Red pepper flakes
+83|Parmesan (to serve)
+84|counted as 2 tbsp per person
+85|Raw shrimp
+86|Broccolini
+87|Nonfat Greek yogurt
+88|about ½ tbsp per person
+89|Yogurt pasta
+90|Pasta (dry)
+91|about 227 g
+92|Salt (for pasta water)
+93|Plain Greek yogurt
+94|Garlic, minced
+95|⅓–½ cup
+96|Lemon juice
+97|Almond-crusted ground chicken
+98|Onion powder
+99|Paprika
+100|Ground chicken
+101|Smoked paprika
+102|Sliced almonds
+103|Black pepper, salt
+104|Scallions, thinly sliced (optional)
+105|Spinach
+106|Lean ground chicken
+107|Scallions, thinly sliced
+108|Pickled carrots
+109|Carrot, julienned
+110|Sugar
+111|Salt
+112|Rice vinegar
+113|Dan dan sauce
+114|Chinese sesame paste (or tahini)
+115|Chili oil
+116|plus more for serving
+117|Light soy sauce
+118|Chinkiang black vinegar
+119|Water (to thin)
+120|Ground pork
+121|Cooking oil
+122|Lean ground pork
+123|Ginger, minced
+124|Sichuan peppercorns (toasted, ground)
+125|Dark soy sauce
+126|Soba noodles
+127|Cucumber, julienned
+128|Cilantro
+129|Scallions, chopped
+130|Toasted white sesame seeds
+131|Fried shallots
+132|counted as about 1 tbsp per person
+133|Sesame paste
+134|Ground Sichuan pepper
+135|Bean sprouts
+136|Scrambled eggs
+137|Eggs (large)
+138|White miso
+139|Water
+140|Sesame oil
+141|Rice and toppings
+142|White rice (uncooked)
+143|post says serve with rice; 60 g per person ≈ 1 bowl cooked
+144|Furikake
+145|Scallions, sliced
+146|Shichimi togarashi
+147|Toasted nori, shredded
+148|Black sesame seeds
+149|Sushi rolls
+150|Nori
+151|Cauliflower rice
+152|counted as one 200 g bag
+153|Tamari
+154|Ground flaxseed
+155|Avocado, sliced
+156|Mango, cut in strips
+157|Red bell pepper, cut in strips
+158|Optional toppings
+159|Pickled sushi ginger
+160|Wasabi
+161|Sriracha mayo
+162|Slow cook
+163|Chicken breast
+164|Crunchy peanut butter
+165|Curry powder
+166|Soy sauce
+167|Chili flakes
+168|Garlic, minced
+169|Light coconut milk
+170|about 400 ml
+171|Chicken stock
+172|added later
+173|Egg noodles (dry)
+174|Red bell pepper (large), cut in strips
+175|Carrot (large), peeled and sliced
+176|Sesame seeds
+177|Carrot, sliced
+178|Bok choy
+179|Chicken and marinade
+180|Chicken thighs (boneless, skin on)
+181|post says skin-on; assumed boneless
+182|Shallots, chopped
+183|Lemongrass, chopped
+184|Garlic, chopped
+185|Oyster sauce
+186|Fish sauce (nước mắm)
+187|Brown sugar
+188|Glaze (simplified)
+189|To serve (mentioned in the post; amounts assumed)
+190|60 g per person ≈ 1 bowl cooked
+191|Eggs (fried)
+192|Cucumber
+193|Vietnamese dipping sauce (nước chấm)
+194|recipe not given in the post
+195|Chicken thighs (skinless, boneless)
+196|Glaze
+197|To serve
+198|45 g per person ≈ ¾ bowl cooked
+199|Eggs
+200|Vietnamese pickled daikon and carrot (đồ chua)
+201|store-bought or homemade
+202|Marinated chicken
+203|Skinless boneless chicken thighs
+204|Dried oregano
+205|Dried thyme
+206|Yellow mustard
+207|Vegetable rice
+208|Basmati rice (uncooked)
+209|Carrot, diced
+210|Onion, diced
+211|Shallot, minced
+212|Mature spinach, chopped
+213|Sake or white wine
+214|a small spoonful
+215|Cooking oil
+216|not stated in the post
+217|Serving suggestion
+218|Greek yogurt
+219|Lemon
+220|Parsley
+221|Soup base
+222|Yellow onion (large), diced
+223|3–5 cloves
+224|Oregano
+225|Thyme
+226|Calabrian chili flakes
+227|1–2 tbsp
+228|Ground beef
+229|counted as 85% lean
+230|Tomato sauce (canned)
+231|Bone broth
+232|Pasta and cheese
+233|Pasta (the creator uses low-carb pasta)
+234|Heavy cream
+235|Shredded Parmesan
+236|Shredded mozzarella
+237|Ricotta
+238|Fresh basil
+239|Yellow onion, diced
+240|93% lean ground beef
+241|Zucchini, diced
+242|Pasta
+243|Chicken meatballs
+244|Grated zucchini (squeezed dry)
+245|Almond flour
+246|Red onion, finely diced
+247|Lemon zest (keep the juice)
+248|Rice
+249|Avocado oil
+250|Chicken bone broth
+251|Jasmine rice (uncooked, rinsed)
+252|Lemon (wedges)
+253|Parsley, chopped
+254|Toast rolls
+255|Sandwich bread
+256|Butter
+257|Milk
+258|Olive oil (for frying)
+259|Cinnamon sugar
+260|Ground cinnamon
+261|Chocolate spread
+262|Cocoa powder
+263|Hot water
+264|Bacon, cut in pieces
+265|3–4 slices
+266|Onion, thinly sliced
+267|a small pinch
+268|Whole milk
+269|Korean rice cakes (sticks)
+270|To finish
+271|Parmesan
+272|Salt, black pepper
+273|Shredded mozzarella (optional)
+274|Broccoli, small florets
+275|Kelp noodles
+276|Frozen shrimp
+277|Well-fermented kimchi
+278|Gochujang
+279|Cucumber (small), julienned
+280|Toasted sesame seeds
+281|Soup
+282|Napa cabbage leaves, cut in pieces
+283|Carrot, cut in small pieces
+284|Glass noodles (soaked)
+285|about 50 g
+286|Meatballs
+287|Chicken bouillon powder
+288|Ground ginger
+289|Cornstarch
+290|Chicken
+291|Chicken breast (medium)
+292|Ground cumin
+293|Mixed herbs
+294|Salt and black pepper
+295|Chimichurri
+296|about a small handful
+297|Cilantro, chopped
+298|Garlic, grated
+299|Small red chili, chopped

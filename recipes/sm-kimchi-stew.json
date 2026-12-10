@@ -1,0 +1,306 @@
+{
+ "id": "sm-kimchi-stew",
+ "zh": "泡菜五花肉锅（kimchi jjigae）",
+ "en": "Kimchi stew (김치 찌개)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-kimchi-stew",
+ "base": 4,
+ "time": "1 小时 45 分钟–2 小时 15 分钟",
+ "blurb": "五花肉块先用蒜、糖、麻油和鱼露腌一下，和老泡菜、泡菜汁一起大火煮半小时，再小火炖一到一个半小时。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 311–312 页（从 Sohn-mat 网站整理）。4 人份。配米饭（不含在热量里）。",
+ "hero": [
+  "kimchi",
+  "pork",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（腌肉 1 汤匙 + 收尾 1 小匙）",
+      4,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "pork-belly",
+      "五花肉，切 1 寸块",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "kimchi",
+      "老泡菜，切碎",
+      4,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "kimchi-brine",
+      "泡菜汁",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒（可选）",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "oil",
+      "植物油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水（需要再加最多 1 杯）",
+      4,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "蒜、糖、1 汤匙麻油、鱼露、姜和胡椒拌匀，抓匀五花肉腌约 15 分钟。",
+   "肉、泡菜、辣椒和植物油放进汤锅，倒泡菜汁和水，盖盖大火煮开约 30 分钟；转小火搅一下，想多点汤就加水。",
+   "盖盖小火炖 1–1½ 小时，尝味想辣再加辣椒；关火淋剩下的麻油，配热饭。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "garlic",
+     9
+    ],
+    [
+     "sugar",
+     12
+    ],
+    [
+     "sesame_oil",
+     18
+    ],
+    [
+     "fish_sauce",
+     6
+    ],
+    [
+     "pork_belly",
+     454
+    ],
+    [
+     "kimchi",
+     600
+    ],
+    [
+     "oil",
+     14
+    ]
+   ]
+  }
+ },
+ "light": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "pork-shoulder",
+      "猪肩肉，修掉肥边切块",
+      12,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "kimchi",
+      "老泡菜",
+      4,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "kimchi-brine",
+      "泡菜汁",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "tofu",
+      "老豆腐，切块",
+      14,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      4,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "猪肩肉用蒜、糖、鱼露和姜腌 15 分钟。",
+   "肉、泡菜、泡菜汁和水不放油，大火煮 30 分钟。",
+   "小火炖 1 小时，最后 10 分钟加豆腐；撇掉浮油，淋 1 小匙麻油。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "garlic",
+     9
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ],
+    [
+     "fish_sauce",
+     6
+    ],
+    [
+     "pork_shoulder",
+     340
+    ],
+    [
+     "kimchi",
+     600
+    ],
+    [
+     "tofu",
+     400
+    ]
+   ]
+  },
+  "changes": [
+   [
+    "肉",
+    "1 lb 五花 → 12 oz 修过肥的猪肩",
+    ""
+   ],
+   [
+    "加豆腐",
+    "+ 14 oz 老豆腐",
+    "蛋白质更多"
+   ],
+   [
+    "油和糖",
+    "不放植物油；麻油 4 小匙 → 1 小匙；糖 1 汤匙 → 1 小匙",
+    ""
+   ]
+  ]
+ }
+}

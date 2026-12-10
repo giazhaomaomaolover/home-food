@@ -1,0 +1,162 @@
+{
+ "id": "peking-chicken",
+ "zh": "空气炸锅京酱风脆鸡",
+ "en": "Air fryer crispy Peking chicken",
+ "cuisine": "英式中餐",
+ "type": "M",
+ "creator": "@boredoflunch",
+ "url": "https://www.instagram.com/boredoflunch/reel/C5Q5lSVoTSN/",
+ "src": "C5Q5lSVoTSN",
+ "base": 3,
+ "time": "约 10 分钟",
+ "blurb": "冷冻鸡柳空气炸 8 分钟，拌番茄酱、是拉差、蜂蜜调的甜辣酱，配米饭。",
+ "basenote": "原文没写鸡柳用量：按 600 g、3 人份算。",
+ "hero": [
+  "chicken-strips",
+  "sriracha",
+  "honey"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-strips",
+      "冷冻鸡柳",
+      600,
+      "g",
+      "meat",
+      "a"
+     ],
+     [
+      "ketchup",
+      "番茄酱（减糖）",
+      4,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差辣酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-puree",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "rice",
+      "白米（生）",
+      180,
+      "g",
+      "grain",
+      "a|每人 60 g ≈ 熟饭 1 碗"
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "thai-chili",
+      "辣椒",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡柳按包装用空气炸锅炸熟（原作者 8 分钟）。",
+   "把酱料全部混匀，倒在炸好的鸡柳上拌匀。",
+   "配米饭，撒芝麻、葱花和辣椒。"
+  ],
+  "nnote": "作者标的是不含米饭每份 384 kcal。我按普通鸡柳加一碗饭算。",
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "chicken_breast",
+     600
+    ],
+    [
+     "ketchup",
+     68
+    ],
+    [
+     "gochujang",
+     34
+    ],
+    [
+     "dark_soy",
+     6
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "honey",
+     63
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ }
+}

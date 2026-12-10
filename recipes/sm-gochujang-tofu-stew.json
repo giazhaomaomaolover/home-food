@@ -1,0 +1,218 @@
+{
+ "id": "sm-gochujang-tofu-stew",
+ "zh": "辣酱豆腐锅（gochujang jjigae）",
+ "en": "Red pepper paste stew with tofu (고추장 찌개)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-gochujang-tofu-stew",
+ "base": 5,
+ "time": "30–40 分钟",
+ "blurb": "牛小排边角肉和土豆先用辣椒酱、辣椒调味酱和辣椒粉炒香，加水煮软土豆，放洋葱、西葫芦、蘑菇，最后加豆腐。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 314–315 页（从 Sohn-mat 网站整理）。原书 4–6 人份，按 5 人算。配米饭（不含在热量里）。",
+ "hero": [
+  "tofu",
+  "zucchini",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "short-rib",
+      "牛小排边角肉或其他带肥牛肉",
+      4,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "potato",
+      "土豆丁",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi）",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "gochugaru",
+      "粗韩式辣椒粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丁",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "zucchini",
+      "西葫芦丁",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "mushroom",
+      "杏鲍菇或平菇，切块",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "tofu",
+      "嫩或老豆腐，切 1 寸块",
+      19,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒片",
+      3,
+      "片",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      4,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水（或牛肉高汤），分次加",
+      4.5,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "大火把牛肉和土豆跟辣椒酱、辣椒调味酱、蒜、辣椒粉、麻油和胡椒炒几分钟，加 ½ 杯水搅匀煮开。",
+   "煮到土豆软，加洋葱、西葫芦和蘑菇，倒 4 杯水滚 8–10 分钟到西葫芦软。",
+   "加豆腐、鱼露和辣椒，滚起来后放葱花再煮 2–3 分钟；用鱼露调味。"
+  ],
+  "calc": {
+   "div": 5,
+   "items": [
+    [
+     "beef_trim",
+     113
+    ],
+    [
+     "potato_raw",
+     75
+    ],
+    [
+     "gochujang",
+     55
+    ],
+    [
+     "dadaegi",
+     34
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "gochugaru",
+     7
+    ],
+    [
+     "sesame_oil",
+     2
+    ],
+    [
+     "onion",
+     80
+    ],
+    [
+     "zucchini",
+     65
+    ],
+    [
+     "mushroom",
+     40
+    ],
+    [
+     "tofu",
+     540
+    ],
+    [
+     "fish_sauce",
+     18
+    ],
+    [
+     "green_onion",
+     40
+    ]
+   ]
+  }
+ }
+}

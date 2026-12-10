@@ -1,0 +1,208 @@
+{
+ "id": "spicy-butter-prawns",
+ "zh": "喀拉拉辣黄油大虾",
+ "en": "Spicy butter prawns",
+ "cuisine": "印度",
+ "type": "M",
+ "creator": "@chef_yazee",
+ "url": "https://www.instagram.com/chef_yazee/reel/C7l1sWJPOBv/",
+ "src": "C7l1sWJPOBv",
+ "base": 2,
+ "time": "约 30 分钟",
+ "blurb": "大虾用克什米尔辣椒粉、姜黄和柠檬腌过，黄油煎，再用孜然、咖喱叶和姜蒜炒成辣黄油酱裹上。",
+ "basenote": "原文 500 g 带壳虾，没写黄油量和份数：按 3 tbsp 黄油、2 人份，每人配一碗饭。",
+ "hero": [
+  "shrimp",
+  "butter",
+  "curry-leaves"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "腌虾",
+    [
+     [
+      "shrimp",
+      "大虾（带壳重）",
+      500,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "chili-powder",
+      "克什米尔辣椒粉",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "turmeric",
+      "姜黄粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "辣黄油酱",
+    [
+     [
+      "butter",
+      "黄油（分两次用）",
+      3,
+      "tbsp",
+      "dairy",
+      "a"
+     ],
+     [
+      "cumin-seeds",
+      "孜然籽",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger-garlic",
+      "姜蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "chili-flakes",
+      "辣椒碎",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "curry-leaves",
+      "咖喱叶",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "chili-powder",
+      "克什米尔辣椒粉",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "turmeric",
+      "姜黄粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "白米（生）",
+      120,
+      "g",
+      "grain",
+      "a|每人 60 g ≈ 熟饭 1 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "虾去壳去肠，加克什米尔辣椒粉、姜黄、黑胡椒、盐和半个柠檬汁拌匀，腌 10–15 分钟。",
+   "平底锅放黄油，分批把虾煎 3–4 分钟，不要挤在一起，盛出。",
+   "锅里剩的黄油再加一点，放孜然籽、姜蒜泥、辣椒碎和咖喱叶，炒到没有生味。",
+   "加盐、克什米尔辣椒粉、姜黄和黑胡椒炒 10 秒，加一点水做成酱汁。",
+   "放回虾翻匀裹上酱，尝咸淡，挤几滴柠檬。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "shrimp_raw",
+     340
+    ],
+    [
+     "spices",
+     12
+    ],
+    [
+     "lemon_juice",
+     20
+    ],
+    [
+     "butter",
+     42
+    ],
+    [
+     "garlic",
+     8
+    ],
+    [
+     "ginger",
+     8
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "chicken-masala-burgers",
+ "zh": "印度香料鸡肉汉堡",
+ "en": "Chicken masala burgers",
+ "cuisine": "印度",
+ "type": "M",
+ "creator": "@maryamzekria",
+ "url": "https://www.instagram.com/maryamzekria/reel/C-K_48cpc42/",
+ "src": "C-K_48cpc42",
+ "base": 6,
+ "time": "约 30 分钟",
+ "blurb": "鸡肉末拌孜然、garam masala、漆树粉和大把香菜，煎出金黄外皮再进烤箱。",
+ "basenote": "原文没写几个：2 lb 按 6 个汉堡；面包和配料是我补的常见搭配。",
+ "hero": [
+  "ground-chicken",
+  "garam-masala",
+  "cilantro"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "肉饼",
+    [
+     [
+      "ground-chicken",
+      "鸡肉末",
+      2,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "cilantro",
+      "香菜碎",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "cumin",
+      "孜然粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "coriander-ground",
+      "芫荽籽粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garam-masala",
+      "印度综合香料 garam masala",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sumac",
+      "漆树粉 sumac",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion-powder",
+      "洋葱粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-garlic-sauce",
+      "蒜蓉辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "turmeric",
+      "姜黄粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oil",
+      "油（煎肉饼）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "组装",
+    [
+     [
+      "burger-bun",
+      "汉堡面包",
+      6,
+      "个",
+      "grain",
+      "a"
+     ],
+     [
+      "lettuce",
+      "生菜",
+      6,
+      "片",
+      "veg",
+      "a"
+     ],
+     [
+      "tomato",
+      "番茄片",
+      1,
+      "个",
+      "veg",
+      "a"
+     ],
+     [
+      "red-onion",
+      "紫洋葱片",
+      0.5,
+      "个",
+      "veg",
+      "a"
+     ],
+     [
+      "mayo",
+      "蛋黄酱",
+      6,
+      "tbsp",
+      "pantry",
+      "a|每个 1 tbsp"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡肉末里加葱花、香菜、所有香料、蒜蓉辣酱和盐，抓匀。",
+   "分成大小一样的肉饼。",
+   "平底锅烧热放油，肉饼下锅时按扁，每面煎约 4 分钟到金黄。",
+   "移进 375°F（190°C）烤箱再烤 8 分钟（肉饼大就 10 分钟）。",
+   "面包夹生菜、番茄、洋葱、蛋黄酱和肉饼。"
+  ],
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "ground_chicken",
+     907
+    ],
+    [
+     "green_onion",
+     50
+    ],
+    [
+     "coriander",
+     15
+    ],
+    [
+     "spices",
+     50
+    ],
+    [
+     "sambal",
+     15
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "burger_bun",
+     360
+    ],
+    [
+     "salad_greens",
+     60
+    ],
+    [
+     "tomato",
+     120
+    ],
+    [
+     "red_onion",
+     60
+    ],
+    [
+     "mayo",
+     84
+    ]
+   ]
+  }
+ }
+}

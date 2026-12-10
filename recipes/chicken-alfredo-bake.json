@@ -1,0 +1,434 @@
+{
+ "id": "chicken-alfredo-bake",
+ "zh": "焗烤鸡肉阿尔弗雷多意面",
+ "en": "Chicken alfredo pasta bake",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@moribyan",
+ "url": "https://moribyan.com/chicken-alfredo-pasta-bake/",
+ "src": "DBrHrKExTQC",
+ "base": 6,
+ "time": "约 1 小时",
+ "blurb": "煎好的调味鸡胸切块，和意面一起拌进黄油、奶油、帕玛森和奶油奶酪做的白酱，铺马苏里拉焗到金黄。",
+ "basenote": "作者网站食谱，5–7 人份，按 6 人算。原版很重，建议看减脂版。",
+ "hero": [
+  "chicken",
+  "pasta",
+  "cheese"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-breast",
+      "鸡胸",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "italian-seasoning",
+      "意式香草调料",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "lemon-pepper",
+      "柠檬胡椒",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "smoked-paprika",
+      "烟熏红椒粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "白酱",
+    [
+     [
+      "butter",
+      "无盐黄油",
+      0.75,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      1.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "heavy-cream",
+      "淡奶油（heavy cream）",
+      3,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "italian-seasoning",
+      "意式香草调料",
+      2.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "nutmeg",
+      "盐、黑胡椒、一点肉豆蔻",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "parmesan",
+      "现磨帕玛森",
+      2.25,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "cream-cheese",
+      "奶油奶酪",
+      3,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹碎",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "pasta-dry",
+      "意面（干）",
+      16,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "mozzarella",
+      "马苏里拉丝",
+      2,
+      "cup",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "油和鸡肉调料混匀抹在鸡胸上，中大火每面煎 5–7 分钟到熟，静置后切块。",
+   "意面在盐水里煮到 al dente，沥干。",
+   "同一个锅中火化黄油，蒜炒 1–2 分钟，加奶油和调料小滚 3–5 分钟，拌入帕玛森和奶油奶酪到顺滑变稠，加欧芹。",
+   "烤箱 350°F（175°C）。意面、鸡肉和白酱拌匀倒进烤盘，铺马苏里拉，烤 10–15 分钟。",
+   "转上火烤 2–3 分钟到冒泡金黄。"
+  ],
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "chicken_breast",
+     454
+    ],
+    [
+     "olive_oil",
+     14
+    ],
+    [
+     "spices",
+     12
+    ],
+    [
+     "butter",
+     170
+    ],
+    [
+     "garlic",
+     14
+    ],
+    [
+     "heavy_cream",
+     714
+    ],
+    [
+     "parmesan",
+     200
+    ],
+    [
+     "cream_cheese",
+     45
+    ],
+    [
+     "parsley",
+     8
+    ],
+    [
+     "pasta_dry",
+     454
+    ],
+    [
+     "mozzarella",
+     224
+    ]
+   ]
+  }
+ },
+ "light": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-breast",
+      "鸡胸",
+      1.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "italian-seasoning",
+      "意式香草、柠檬胡椒、红椒粉、蒜粉、盐",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "白酱",
+    [
+     [
+      "butter",
+      "黄油",
+      2,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      1.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "flour",
+      "面粉",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "milk",
+      "低脂牛奶（2%）",
+      3,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "cream-cheese-light",
+      "低脂奶油奶酪",
+      3,
+      "oz",
+      "dairy",
+      ""
+     ],
+     [
+      "parmesan",
+      "帕玛森",
+      1,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "italian-seasoning",
+      "意式香草、盐、黑胡椒、肉豆蔻",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "pasta-dry",
+      "意面（干）",
+      12,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "broccoli",
+      "西兰花小朵",
+      4,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "mozzarella-ff",
+      "低脂马苏里拉丝",
+      1,
+      "cup",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡胸抹调料，用 1 小匙油煎熟切块。",
+   "意面煮到最后 2 分钟时加西兰花一起煮，沥干。",
+   "黄油化开炒蒜，撒面粉炒 1 分钟，慢慢倒牛奶搅到变稠，拌入低脂奶油奶酪、帕玛森和调料。",
+   "全部拌匀进烤盘，铺低脂马苏里拉，350°F 烤 12 分钟，上火烤 2 分钟上色。"
+  ],
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "chicken_breast",
+     680
+    ],
+    [
+     "olive_oil",
+     5
+    ],
+    [
+     "spices",
+     12
+    ],
+    [
+     "butter",
+     28
+    ],
+    [
+     "garlic",
+     14
+    ],
+    [
+     "flour",
+     16
+    ],
+    [
+     "milk_2pct",
+     732
+    ],
+    [
+     "cream_cheese_light",
+     85
+    ],
+    [
+     "parmesan",
+     90
+    ],
+    [
+     "pasta_dry",
+     340
+    ],
+    [
+     "broccoli",
+     360
+    ],
+    [
+     "mozzarella_ff",
+     112
+    ]
+   ]
+  },
+  "changes": [
+   [
+    "白酱",
+    "黄油 ¾ 杯 + 奶油 3 杯 → 黄油 2 汤匙 + 面粉 + 低脂牛奶 3 杯",
+    "面粉糊让牛奶变稠"
+   ],
+   [
+    "奶酪",
+    "帕玛森 2¼ → 1 杯；马苏里拉换低脂、减半",
+    ""
+   ],
+   [
+    "意面",
+    "16 oz → 12 oz，+ 4 杯西兰花",
+    ""
+   ],
+   [
+    "鸡胸",
+    "1 → 1.5 lb",
+    "蛋白质更高"
+   ]
+  ]
+ }
+}

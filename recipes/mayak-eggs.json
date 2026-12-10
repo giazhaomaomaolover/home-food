@@ -1,0 +1,166 @@
+{
+ "id": "mayak-eggs",
+ "zh": "韩式麻药鸡蛋（糖浆版）",
+ "en": "Mayak eggs (Korean marinated eggs)",
+ "cuisine": "韩式",
+ "type": "S",
+ "creator": "@onehappybite",
+ "url": "https://www.instagram.com/onehappybite/reel/C_gCzasvgU0/",
+ "src": "C_gCzasvgU0",
+ "base": 3,
+ "time": "20 分钟 + 腌一夜",
+ "blurb": "溏心蛋泡在酱油、米糖浆、葱蒜和辣椒调的汁里过夜，配一碗白饭。",
+ "basenote": "6 个蛋按每人 2 个，3 人份。",
+ "hero": [
+  "egg",
+  "light-soy",
+  "scallion"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "egg",
+      "大鸡蛋",
+      6,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "腌汁",
+    [
+     [
+      "onion",
+      "洋葱，切碎",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "red-chili",
+      "红辣椒，切碎",
+      4,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "korean-chili",
+      "韩国青辣椒，切碎",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      0.5,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "light-soy",
+      "酱油",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-syrup",
+      "米糖浆或蜂蜜",
+      0.33,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "白芝麻",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "一锅水烧开，用漏勺把鸡蛋放进去，盖盖煮 6 分钟就是溏心。",
+   "捞进冰水里泡至少 15 分钟再剥壳。",
+   "碗里放洋葱、蒜、葱、酱油、水、米糖浆、两种辣椒、香油和芝麻，搅到糖浆化开。",
+   "剥好的蛋放进腌汁，确保都泡到，盖好冷藏过夜。",
+   "配白饭，多淋一点腌汁。"
+  ],
+  "nnote": "小菜，不套 650 规则。热量按每人吃掉约四分之一的腌汁算，不含米饭。",
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "egg",
+     300
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "rice_syrup",
+     27
+    ],
+    [
+     "sesame_oil",
+     1.7
+    ],
+    [
+     "sesame_seeds",
+     2.3
+    ],
+    [
+     "onion",
+     10
+    ],
+    [
+     "garlic",
+     3
+    ],
+    [
+     "green_onion",
+     8
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "id": "honey-soy-chicken-bowl",
+ "zh": "空气炸锅蜂蜜酱油蒜香鸡饭",
+ "en": "Air fryer honey & soy garlic chicken",
+ "cuisine": "英式中餐",
+ "type": "M",
+ "creator": "@boredoflunch",
+ "url": "https://www.instagram.com/boredoflunch/reel/C9sMf1rIePA/",
+ "src": "C9sMf1rIePA",
+ "base": 2,
+ "time": "约 20 分钟",
+ "blurb": "鸡腿抹五香粉、老抽和蜂蜜空气炸，最后刷一层蜂蜜酱油再炸脆，铺在米饭、毛豆和腌紫洋葱上。",
+ "basenote": "原文写 2–3 人份、每份 559 kcal，我按 2 人份、5 块去皮鸡腿算。",
+ "hero": [
+  "chicken-thigh",
+  "edamame",
+  "honey"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-thigh",
+      "去皮去骨鸡腿",
+      5,
+      "块",
+      "meat",
+      "|原文 4–6 块，约 600 g"
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "five-spice",
+      "五香粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-puree",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "刷酱",
+    [
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配碗",
+    [
+     [
+      "rice",
+      "微波巴斯马蒂米饭",
+      1,
+      "包",
+      "grain",
+      "|约 250 g 熟饭"
+     ],
+     [
+      "edamame",
+      "毛豆",
+      1,
+      "把",
+      "veg",
+      "|约 60 g"
+     ],
+     [
+      "red-onion",
+      "腌紫洋葱",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "crispy-onion",
+      "炸洋葱酥",
+      1,
+      "把",
+      "pantry",
+      "|约 15 g"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿放碗里，加香油、五香粉、老抽、蒜泥和蜂蜜抓匀。",
+   "空气炸锅 180°C 炸 12 分钟。",
+   "刷上蜂蜜酱油，再炸 2 分钟到表面脆。",
+   "碗里放米饭、腌紫洋葱和毛豆，鸡腿切小块铺上，撒炸洋葱酥，再淋一点酱油。"
+  ],
+  "nnote": "作者标的是每份 559 kcal。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "thigh_skinless",
+     600
+    ],
+    [
+     "sesame_oil",
+     13.5
+    ],
+    [
+     "dark_soy",
+     6
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "honey",
+     14
+    ],
+    [
+     "light_soy",
+     5
+    ],
+    [
+     "rice_cooked",
+     250
+    ],
+    [
+     "edamame",
+     60
+    ],
+    [
+     "red_onion",
+     40
+    ],
+    [
+     "fried_shallots",
+     15
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "鸡腿",
+    "5 块 → 4 块",
+    "每人还有 2 块"
+   ],
+   [
+    "香油",
+    "1 tbsp → 1 tsp",
+    "五香粉和蜂蜜酱油的味道不变"
+   ],
+   [
+    "毛豆",
+    "一把 → 两把",
+    "多一些蛋白和纤维"
+   ],
+   [
+    "炸洋葱酥",
+    "一把 → 一小撮",
+    "只当点缀"
+   ]
+  ],
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-thigh",
+      "去皮去骨鸡腿",
+      4,
+      "块",
+      "meat",
+      "|约 480 g"
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "five-spice",
+      "五香粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-puree",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "刷酱",
+    [
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配碗",
+    [
+     [
+      "rice",
+      "微波巴斯马蒂米饭",
+      1,
+      "包",
+      "grain",
+      "|约 250 g 熟饭"
+     ],
+     [
+      "edamame",
+      "毛豆",
+      120,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "red-onion",
+      "腌紫洋葱",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "crispy-onion",
+      "炸洋葱酥",
+      5,
+      "g",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿抹香油、五香粉、老抽、蒜泥和蜂蜜。",
+   "180°C 空气炸 12 分钟，刷蜂蜜酱油再炸 2 分钟。",
+   "米饭、毛豆、腌紫洋葱装碗，铺切块鸡腿，撒一小撮洋葱酥。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "thigh_skinless",
+     480
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ],
+    [
+     "dark_soy",
+     6
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "honey",
+     14
+    ],
+    [
+     "light_soy",
+     5
+    ],
+    [
+     "rice_cooked",
+     250
+    ],
+    [
+     "edamame",
+     120
+    ],
+    [
+     "red_onion",
+     40
+    ],
+    [
+     "fried_shallots",
+     5
+    ]
+   ]
+  }
+ }
+}

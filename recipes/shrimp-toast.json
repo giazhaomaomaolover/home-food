@@ -1,0 +1,214 @@
+{
+ "id": "shrimp-toast",
+ "zh": "虾多士",
+ "en": "Shrimp toast",
+ "cuisine": "中式",
+ "type": "S",
+ "creator": "@derekkchen",
+ "url": "https://www.instagram.com/derekkchen/reel/C-qDnoZPywO/",
+ "src": "C-qDnoZPywO",
+ "base": 4,
+ "time": "约 25 分钟",
+ "blurb": "虾肉剁成粗泥夹在两片去边牛奶吐司里，油炸或空气炸到金黄，蘸辣蛋黄酱。",
+ "basenote": "原文没写吐司片数：按 8 片、做 4 个算。",
+ "hero": [
+  "shrimp",
+  "milk-bread",
+  "sambal"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "虾馅",
+    [
+     [
+      "shrimp",
+      "虾仁（去壳去肠）",
+      0.75,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "scallion",
+      "葱，切末",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "msg",
+      "味精",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "white-pepper",
+      "白胡椒粉",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cornstarch",
+      "玉米淀粉",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg-white",
+      "蛋白",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "milk-bread",
+      "牛奶吐司片",
+      8,
+      "片",
+      "grain",
+      "a"
+     ],
+     [
+      "oil",
+      "炸油",
+      null,
+      "",
+      "pantry",
+      "a|按吸油约 2 tbsp 算"
+     ]
+    ]
+   ],
+   [
+    "蘸酱",
+    [
+     [
+      "kewpie",
+      "丘比蛋黄酱",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sambal",
+      "sambal 辣酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "蘸酱材料混匀备用。",
+   "葱切末。虾用刀背拍扁，再剁成粗泥。",
+   "虾泥加盐、糖、味精、白胡椒、淀粉和蛋白拌到完全融合，再拌入香油。",
+   "吐司切掉边，均匀铺上虾馅，盖另一片压紧，别让馅漏出来。",
+   "油温 350°F（175°C），每面炸 3–4 分钟到金黄酥脆。空气炸锅的话喷油 350°F 炸 10 分钟，中途翻面。"
+  ],
+  "nnote": "小吃，不套 650 规则。用空气炸锅每个约少 60 kcal。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "shrimp_raw",
+     340
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "sugar",
+     1
+    ],
+    [
+     "cornstarch",
+     12
+    ],
+    [
+     "egg_white",
+     33
+    ],
+    [
+     "sesame_oil",
+     2.3
+    ],
+    [
+     "milk_bread",
+     320
+    ],
+    [
+     "oil",
+     27
+    ],
+    [
+     "kewpie",
+     42
+    ],
+    [
+     "sambal",
+     30
+    ],
+    [
+     "honey",
+     10
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "sm-spinach-clam-doenjang-soup",
+ "zh": "菠菜花蛤大酱汤",
+ "en": "Soybean soup with spinach and clams (시금치국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-spinach-clam-doenjang-soup",
+ "base": 4,
+ "time": "40–50 分钟",
+ "blurb": "花蛤泡盐水吐沙，鳀鱼高汤化开大酱、味噌、蒜和鱼露，放花蛤煮到开口，再放菠菜和葱。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 328–329 页（从 Sohn-mat 网站整理）。4 人份。花蛤按带壳 2 磅、可食约 15% 算。配米饭（不含在热量里）。",
+ "hero": [
+  "clam",
+  "spinach",
+  "doenjang"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "salt",
+      "海盐（泡花蛤）",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "泡花蛤用水",
+      4,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "clams",
+      "带壳小花蛤",
+      2,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "anchovy-broth",
+      "鳀鱼昆布高汤",
+      6,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "doenjang",
+      "韩式大酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      4.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      4.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "miso",
+      "味噌（红、白、黄都可以）",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丝",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "gochugaru",
+      "粗辣椒粉（可选）",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜，洗净沥干",
+      6,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，切 2 寸段",
+      0.5,
+      "把",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "盐溶进泡花蛤的水里，花蛤泡 20 分钟，沥干刷洗冲净。",
+   "高汤大火煮开，拌入大酱、蒜、鱼露和味噌，滚 7–8 分钟。",
+   "放花蛤、洋葱和可选的辣椒粉，滚 7–8 分钟到花蛤开口，不开的扔掉；放菠菜和葱段再滚几分钟到菠菜软。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "clams",
+     140
+    ],
+    [
+     "anchovy_broth",
+     1440
+    ],
+    [
+     "doenjang",
+     36
+    ],
+    [
+     "garlic",
+     14
+    ],
+    [
+     "fish_sauce",
+     27
+    ],
+    [
+     "miso",
+     17
+    ],
+    [
+     "onion",
+     80
+    ],
+    [
+     "spinach",
+     180
+    ],
+    [
+     "green_onion",
+     30
+    ]
+   ]
+  },
+  "nnote": "清汤，建议配一份蛋白质。"
+ }
+}

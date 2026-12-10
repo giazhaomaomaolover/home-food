@@ -1,0 +1,230 @@
+{
+ "id": "spicy-wontons",
+ "zh": "快手红油抄手",
+ "en": "Quick-fold spicy wontons",
+ "cuisine": "中式",
+ "type": "S",
+ "creator": "@onehappybite",
+ "url": "https://www.instagram.com/onehappybite/reel/C-213IDvOxJ/",
+ "src": "C-213IDvOxJ",
+ "base": 4,
+ "time": "约 40 分钟",
+ "blurb": "用一根压舌板挑馅、一握就包好，煮到浮起来淋自制红油。",
+ "basenote": "一份馅约 40–50 个，按 4 人份、每人约 11 个算。剩下的可以冷冻。",
+ "hero": [
+  "wonton-wrapper",
+  "ground-pork",
+  "chili-oil"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "馅",
+    [
+     [
+      "wonton-wrapper",
+      "馄饨皮",
+      1,
+      "包",
+      "grain",
+      "|约 45 张"
+     ],
+     [
+      "ground-pork",
+      "猪肉末",
+      200,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜末",
+      2,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "white-pepper",
+      "白胡椒粉",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "大鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "自制红油",
+    [
+     [
+      "light-soy",
+      "酱油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-vinegar",
+      "黑醋",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-flakes",
+      "辣椒碎",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-powder",
+      "辣椒粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "oil",
+      "热油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "猪肉末加酱油、香油、姜、蒜、葱、盐和白胡椒，用手抓匀，再加鸡蛋拌到馅变得细滑有黏性。",
+   "用压舌板或小木片挑 1 tsp 馅放在馄饨皮中间，另一只手把皮往馅收拢、握拳封口，抽出木片。没有木片就用小勺。",
+   "红油：辣椒碎、辣椒粉、蒜和葱放碗里，浇上热油，再加酱油和黑醋。",
+   "一大锅水烧开，下抄手轻轻搅，浮起来就熟了。",
+   "盛碗淋红油，趁热吃。"
+  ],
+  "nnote": "小吃，不套 650 规则。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "wonton_wrapper",
+     340
+    ],
+    [
+     "ground_pork",
+     200
+    ],
+    [
+     "light_soy",
+     16
+    ],
+    [
+     "sesame_oil",
+     13.5
+    ],
+    [
+     "ginger",
+     6
+    ],
+    [
+     "garlic",
+     18
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "vinegar",
+     15
+    ],
+    [
+     "gochugaru",
+     5
+    ],
+    [
+     "oil",
+     27
+    ]
+   ]
+  }
+ }
+}

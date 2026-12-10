@@ -1,0 +1,168 @@
+{
+ "id": "shrimp-kelp-japchae",
+ "zh": "低卡虾仁杂菜（海带面版）",
+ "en": "Shrimp japchae with kelp noodles",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "@careeseeats",
+ "url": "https://www.instagram.com/careeseeats/reel/DEkOXxuuKLv/",
+ "src": "DEkOXxuuKLv",
+ "base": 1,
+ "time": "约 15 分钟",
+ "blurb": "韩式杂菜的低卡做法：海带面代替红薯粉，和虾仁、彩椒、香菇、菠菜一起炒。",
+ "basenote": "原文只列了食材，步骤是按食材整理的常规做法。",
+ "hero": [
+  "kelp-noodles",
+  "shrimp",
+  "spinach"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "avocado-oil",
+      "牛油果油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "kelp-noodles",
+      "海带面",
+      150,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "彩椒，切丝",
+      2,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "shiitake",
+      "香菇，切片",
+      1,
+      "朵",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "白洋葱，切丝",
+      1,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜，切丝",
+      1,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "shrimp",
+      "虾仁",
+      8,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "海带面冲洗，温水泡软。",
+   "锅里放油，炒洋葱、胡萝卜、彩椒和香菇 2–3 分钟。",
+   "加虾仁炒到变色，放菠菜炒软。",
+   "下海带面，加酱油、蒜粉、黑胡椒翻炒均匀，最后淋香油。"
+  ],
+  "nnote": "作者标的是 326 kcal、蛋白质 43 g，和我的估算接近。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "oil",
+     4.5
+    ],
+    [
+     "kelp_noodles",
+     150
+    ],
+    [
+     "bell_pepper",
+     57
+    ],
+    [
+     "shiitake",
+     20
+    ],
+    [
+     "onion",
+     28
+    ],
+    [
+     "carrot",
+     28
+    ],
+    [
+     "spinach",
+     30
+    ],
+    [
+     "shrimp_raw",
+     227
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "sesame_oil",
+     1.1
+    ]
+   ]
+  }
+ }
+}

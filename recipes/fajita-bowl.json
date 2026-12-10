@@ -1,0 +1,135 @@
+{
+ "id": "fajita-bowl",
+ "zh": "法士达鸡肉碗",
+ "en": "Fajita bowl",
+ "cuisine": "墨西哥",
+ "type": "M",
+ "creator": "@bodyinnovator",
+ "url": "https://www.instagram.com/bodyinnovator/reel/DEVTYWpsWEb/",
+ "src": "DEVTYWpsWEb",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "鸡肉和炒彩椒，配糙米、斑豆、小番茄和牛油果酱。",
+ "basenote": "原文是 4 款碗的食材清单，没写步骤，下面按食材整理。",
+ "hero": [
+  "chicken-breast",
+  "brown-rice",
+  "bell-pepper"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-breast",
+      "鸡肉",
+      150,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "brown-rice",
+      "糙米（生）",
+      50,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "彩椒（炒）",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "lettuce",
+      "生菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "cherry-tomatoes",
+      "小番茄",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "pinto-beans",
+      "斑豆",
+      30,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "guacamole",
+      "牛油果酱",
+      2,
+      "tbsp",
+      "veg",
+      "a"
+     ],
+     [
+      "oil",
+      "炒菜油",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "糙米煮熟。",
+   "鸡肉切条，加法士达调料，和彩椒一起用少许油炒熟。",
+   "装碗：糙米、鸡肉彩椒、生菜、小番茄、斑豆，加一勺牛油果酱。"
+  ],
+  "nnote": "",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "chicken_breast",
+     150
+    ],
+    [
+     "brown_rice_dry",
+     50
+    ],
+    [
+     "bell_pepper",
+     100
+    ],
+    [
+     "oil",
+     4.5
+    ],
+    [
+     "salad_greens",
+     30
+    ],
+    [
+     "tomato",
+     80
+    ],
+    [
+     "pinto_cooked",
+     30
+    ],
+    [
+     "guacamole",
+     30
+    ]
+   ]
+  }
+ }
+}

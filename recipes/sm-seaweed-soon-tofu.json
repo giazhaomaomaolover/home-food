@@ -1,0 +1,119 @@
+{
+ "id": "sm-seaweed-soon-tofu",
+ "zh": "海苔清汤嫩豆腐锅",
+ "en": "Seaweed soon tofu (김 순두부)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-seaweed-soon-tofu",
+ "base": 1,
+ "time": "25–30 分钟",
+ "blurb": "不辣的版本：清牛肉汤加蒜和盐煮一锅半盒半盒下的嫩豆腐，配干烤海苔碎和豆腐酱油。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 106–108 页（从 Sohn-mat 网站整理）。一锅一人份，不含米饭。",
+ "hero": [
+  "tofu",
+  "seaweed",
+  "broth"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "nori",
+      "无盐无油干海苔",
+      2,
+      "张",
+      "pantry",
+      ""
+     ],
+     [
+      "beef-broth",
+      "牛肉高汤（自制或买的）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "海盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "soft-tofu",
+      "特嫩豆腐",
+      1.5,
+      "盒",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（收尾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "tofu-sauce",
+      "豆腐酱油（蘸）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "海苔一张张用干锅小火烤，勤翻面，放凉撕成小片。",
+   "一半高汤加蒜和一撮盐，大火滚约 5 分钟。",
+   "下半盒豆腐划大块沿锅底推，倒剩下的高汤；滚起来再下半盒，再滚再下最后半盒。",
+   "滚到中心冒大泡约 10 分钟，淋麻油，配饭、海苔碎和豆腐酱油分开上。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "beef_broth",
+     240
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "soft_tofu",
+     468
+    ],
+    [
+     "sesame_oil",
+     4
+    ],
+    [
+     "nori",
+     6
+    ],
+    [
+     "light_soy",
+     15
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "chicken-potato-bowl",
+ "zh": "鸡肉土豆碗",
+ "en": "Chicken potato bowl",
+ "cuisine": "西式",
+ "type": "M",
+ "creator": "@bodyinnovator",
+ "url": "https://www.instagram.com/bodyinnovator/reel/DEVTYWpsWEb/",
+ "src": "DEVTYWpsWEb",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "烤鸡肉配烤土豆、生菜黄瓜和调味希腊酸奶。",
+ "basenote": "原文是 4 款碗的食材清单，没写步骤，下面按食材整理。",
+ "hero": [
+  "chicken-breast",
+  "potato",
+  "lettuce"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-breast",
+      "鸡肉（生）",
+      120,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "potato",
+      "土豆",
+      500,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "lettuce",
+      "生菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      0.25,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "greek-yogurt-2",
+      "希腊酸奶（加调料）",
+      2,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "土豆切块，空气炸锅或烤箱 200°C 烤 25 分钟到金黄。",
+   "鸡肉调味，煎或烤熟后切块。",
+   "希腊酸奶加盐、蒜粉、香草调成酱。",
+   "装碗：土豆、鸡肉、生菜和黄瓜，淋酸奶酱。"
+  ],
+  "nnote": "土豆按不加油烤算；加油的话每 1 tsp 约多 40 kcal。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "chicken_breast",
+     120
+    ],
+    [
+     "potato",
+     500
+    ],
+    [
+     "salad_greens",
+     30
+    ],
+    [
+     "cucumber",
+     75
+    ],
+    [
+     "greek_yogurt_2",
+     30
+    ]
+   ]
+  }
+ }
+}

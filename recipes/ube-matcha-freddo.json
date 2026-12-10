@@ -1,0 +1,95 @@
+{
+ "id": "ube-matcha-freddo",
+ "zh": "紫薯抹茶冰拿铁",
+ "en": "Ube matcha freddo",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@chi.homecafe",
+ "url": "https://www.instagram.com/chi.homecafe/reel/C_TcOSfyb-C/",
+ "src": "C_TcOSfyb-C",
+ "base": 1,
+ "time": "约 5 分钟",
+ "blurb": "紫薯炼乳垫底，加奶和奶油，上面倒一层抹茶。",
+ "basenote": "原文只列了食材，步骤是按食材整理的常规做法。",
+ "hero": [
+  "ube-condensed",
+  "matcha",
+  "milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "ube-condensed",
+      "紫薯炼乳",
+      1,
+      "tbsp",
+      "pantry",
+      "a|原文没写量"
+     ],
+     [
+      "milk",
+      "牛奶",
+      1,
+      "oz",
+      "dairy",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      1,
+      "oz",
+      "dairy",
+      ""
+     ],
+     [
+      "matcha",
+      "抹茶粉",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      3.5,
+      "oz",
+      "other",
+      "x|3–4 oz"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "杯底放紫薯炼乳，加冰。",
+   "牛奶和淡奶油混匀倒入。",
+   "抹茶粉加水打到起沫，慢慢倒在最上层。"
+  ],
+  "nnote": "饮品，不套 650 规则。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "condensed_milk",
+     20
+    ],
+    [
+     "whole_milk",
+     30
+    ],
+    [
+     "heavy_cream",
+     30
+    ],
+    [
+     "matcha",
+     3
+    ]
+   ]
+  }
+ }
+}

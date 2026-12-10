@@ -1,0 +1,220 @@
+{
+ "id": "one-pan-lemon-chicken",
+ "zh": "一锅柠檬番茄烤鸡腿",
+ "en": "One-pan lemon chicken",
+ "cuisine": "地中海",
+ "type": "M",
+ "creator": "@shredhappens",
+ "url": "https://www.instagram.com/shredhappens/reel/C74nJ3uum7N/",
+ "src": "C74nJ3uum7N",
+ "base": 4,
+ "time": "约 50 分钟",
+ "blurb": "带皮鸡腿刷柠檬汁、番茄膏和漆树粉调的酱，铺在紫洋葱上烤，出炉前再刷一次，配黄瓜牛油果沙拉。",
+ "basenote": "原文 4 块鸡腿，没写人数，按每人 1 块；不含主食，想加米饭或藜麦另算。",
+ "hero": [
+  "chicken-thigh",
+  "lemon",
+  "sumac"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "red-onion",
+      "紫洋葱，切薄片",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "chicken-thigh",
+      "带骨带皮鸡腿",
+      4,
+      "块",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "酱",
+    [
+     [
+      "lemon",
+      "大柠檬，取汁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "tomato-paste",
+      "番茄膏",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "paprika",
+      "甜红椒粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oregano",
+      "牛至或百里香",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sumac",
+      "漆树粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "黄瓜牛油果沙拉",
+    [
+     [
+      "cucumber",
+      "迷你黄瓜，切细丁",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "avocado",
+      "小牛油果，切块",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "red-onion",
+      "紫洋葱碎",
+      3,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "cilantro",
+      "香菜碎",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "oregano",
+      "干牛至",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 425°F（220°C）。",
+   "紫洋葱切薄片铺在烤盘底部。鸡腿用厨房纸吸干，放在洋葱上回温。",
+   "大碗里把柠檬汁、番茄膏、橄榄油、盐、胡椒、红椒粉、蒜粉、牛至和漆树粉拌匀。",
+   "把酱刷满鸡腿各面，留一些等会儿再刷。",
+   "先烤 35 分钟，取出再刷一层酱，放回去烤 5 分钟。",
+   "黄瓜、牛油果、紫洋葱、香菜、牛至、橄榄油、盐和胡椒拌成沙拉。",
+   "鸡腿配沙拉上桌。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "red_onion",
+     180
+    ],
+    [
+     "thigh_skin",
+     520
+    ],
+    [
+     "lemon_juice",
+     45
+    ],
+    [
+     "tomato_paste",
+     32
+    ],
+    [
+     "olive_oil",
+     27
+    ],
+    [
+     "spices",
+     25
+    ],
+    [
+     "cucumber",
+     200
+    ],
+    [
+     "avocado",
+     120
+    ],
+    [
+     "coriander",
+     8
+    ],
+    [
+     "olive_oil",
+     13.5
+    ]
+   ]
+  }
+ }
+}

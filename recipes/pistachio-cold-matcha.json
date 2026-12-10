@@ -1,0 +1,95 @@
+{
+ "id": "pistachio-cold-matcha",
+ "zh": "开心果奶冷打抹茶",
+ "en": "Pistachio milk cold-whisked matcha",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@1998.homecafe",
+ "url": "https://www.instagram.com/1998.homecafe/reel/C_QRGADuKgo/",
+ "src": "C_QRGADuKgo",
+ "base": 1,
+ "time": "约 5 分钟",
+ "blurb": "盐焗开心果、炼乳和冰牛奶打成开心果奶，过滤后直接和抹茶粉一起打，不用热水。",
+ "hero": [
+  "pistachio",
+  "matcha",
+  "milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "pistachio",
+      "盐焗开心果（去壳）",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "condensed-milk",
+      "炼乳",
+      1,
+      "tbsp",
+      "pantry",
+      "a|原文没写量"
+     ],
+     [
+      "milk",
+      "冰牛奶",
+      200,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "matcha",
+      "抹茶粉",
+      2.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ice",
+      "冰块",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "开心果、炼乳和冰牛奶一起用搅拌机打匀。",
+   "用细筛过滤成开心果奶。",
+   "抹茶粉倒进开心果奶里，用茶筅或电动打泡器直接打匀（冷打）。",
+   "倒进加了冰的杯子。"
+  ],
+  "nnote": "饮品，不套 650 规则。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "pistachios",
+     12
+    ],
+    [
+     "condensed_milk",
+     20
+    ],
+    [
+     "whole_milk",
+     200
+    ],
+    [
+     "matcha",
+     5
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "id": "miso-noodle-soup-prep",
+ "zh": "高蛋白味噌荞麦面汤（备餐）",
+ "en": "High-protein miso noodle soup (meal prep)",
+ "cuisine": "日式",
+ "type": "M",
+ "creator": "@plantbaes",
+ "url": "https://plantbaes.com/high-protein-miso-noodle-soup-meal-prep/",
+ "src": "DBV5_qey5JE",
+ "base": 4,
+ "time": "约 20 分钟",
+ "blurb": "煎香豆腐和香菇，荞麦面和蔬菜分进 4 个玻璃盒，底下是味噌芝麻酱；吃的时候倒开水焖 10 分钟就是一碗汤面。",
+ "basenote": "作者网站食谱，4 份，网站标每份 493 kcal、30 g 蛋白。冷藏可放 5 天。",
+ "hero": [
+  "tofu",
+  "soba",
+  "miso"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "汤料",
+    [
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "shiitake",
+      "香菇，切片",
+      100,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "tofu",
+      "老豆腐，切小丁",
+      550,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "tamari",
+      "低钠 tamari 酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soba",
+      "荞麦面（干）",
+      180,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜丝",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "bok-choy",
+      "小白菜，切丝",
+      3,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "nori",
+      "海苔，切丝",
+      2,
+      "张",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "味噌芝麻酱",
+    [
+     [
+      "ginger",
+      "鲜姜",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "miso",
+      "红味噌",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "tahini",
+      "芝麻酱（tahini）",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差（或韩式辣酱）",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "lime",
+      "青柠汁",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "stock-powder",
+      "低钠蔬菜高汤粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      0.25,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "kimchi",
+      "泡菜（吃时加）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "大平底锅中火，放麻油、香菇、豆腐和 tamari 煎约 8 分钟，少翻动让豆腐上色。",
+   "荞麦面按包装煮熟，冷水冲到完全凉。",
+   "酱料全部放进搅拌机打顺。",
+   "酱分进 4 个至少 600 ml 的玻璃盒，依次放豆腐香菇、面、胡萝卜、小白菜、海苔和葱。",
+   "冷藏最多 5 天。吃前室温放 30 分钟，倒开水盖盖焖 10 分钟，加泡菜拌开。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "sesame_oil",
+     5
+    ],
+    [
+     "shiitake",
+     100
+    ],
+    [
+     "tofu",
+     550
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "soba_dry",
+     180
+    ],
+    [
+     "carrot",
+     120
+    ],
+    [
+     "bok_choy",
+     210
+    ],
+    [
+     "nori",
+     6
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "ginger",
+     20
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "miso",
+     12
+    ],
+    [
+     "tahini",
+     60
+    ],
+    [
+     "sriracha",
+     15
+    ],
+    [
+     "lime_juice",
+     30
+    ],
+    [
+     "spices",
+     6
+    ]
+   ]
+  }
+ }
+}

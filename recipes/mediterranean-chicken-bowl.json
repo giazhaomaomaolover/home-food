@@ -1,0 +1,253 @@
+{
+ "id": "mediterranean-chicken-bowl",
+ "zh": "地中海罗勒鸡腿饭",
+ "en": "Mediterranean chicken & rice bowl",
+ "cuisine": "地中海",
+ "type": "M",
+ "creator": "@shredhappens",
+ "url": "https://www.instagram.com/shredhappens/reel/C9fnxjfuvE7/",
+ "src": "C9fnxjfuvE7",
+ "base": 4,
+ "time": "约 50 分钟（+ 可选腌 2–6 小时）",
+ "blurb": "鸡腿用罗勒、蒜、柠檬、番茄膏和第戎芥末打成的酱腌，和紫洋葱一起烤，配漆树粉黄瓜沙拉和浓酸奶。",
+ "basenote": "作者用的是高蛋白低碳米（每份 480 kcal）；这里按普通巴斯马蒂米饭每人约 1 碗算。带皮烤，吃之前去皮。",
+ "hero": [
+  "chicken-thigh",
+  "basil",
+  "feta"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-thigh",
+      "带骨带皮鸡腿",
+      4,
+      "块",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "basil",
+      "罗勒",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜",
+      5,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "tomato-paste",
+      "番茄膏",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "mustard",
+      "第戎芥末",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "red-onion",
+      "紫洋葱，切丁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "沙拉",
+    [
+     [
+      "red-onion",
+      "紫洋葱，切碎",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "迷你黄瓜，切丁",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "青椒，切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹碎",
+      4,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "feta",
+      "菲达奶酪碎",
+      1,
+      "oz",
+      "dairy",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "sumac",
+      "漆树粉",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "rice",
+      "巴斯马蒂米（生）",
+      200,
+      "g",
+      "grain",
+      "a|每人 50 g"
+     ],
+     [
+      "greek-yogurt",
+      "浓希腊酸奶",
+      5,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿放碗里，淋 2 tsp 橄榄油，撒盐和黑胡椒。",
+   "罗勒、蒜、柠檬汁、番茄膏、第戎芥末、盐和胡椒用料理机打匀。",
+   "酱倒在鸡腿上拌匀，最好冷藏腌 2–6 小时。",
+   "烤箱预热 425°F（220°C）。鸡腿回温 30 分钟，铸铁锅喷油，放鸡腿和紫洋葱丁。",
+   "烤 35–39 分钟。",
+   "紫洋葱、黄瓜、青椒、欧芹、菲达、橄榄油、柠檬汁、漆树粉、盐和胡椒拌成沙拉。",
+   "煮米饭。出炉后鸡腿去皮，铺上米饭和沙拉，加 4–5 tbsp 浓酸奶，撒漆树粉。"
+  ],
+  "nnote": "鸡皮按吃前去掉算。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "thigh_skinless",
+     420
+    ],
+    [
+     "olive_oil",
+     9
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "lemon_juice",
+     45
+    ],
+    [
+     "tomato_paste",
+     32
+    ],
+    [
+     "mustard",
+     15
+    ],
+    [
+     "red_onion",
+     120
+    ],
+    [
+     "cucumber",
+     250
+    ],
+    [
+     "bell_pepper",
+     120
+    ],
+    [
+     "parsley",
+     15
+    ],
+    [
+     "feta",
+     28
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "rice_dry",
+     200
+    ],
+    [
+     "greek_yogurt_2",
+     75
+    ]
+   ]
+  }
+ }
+}

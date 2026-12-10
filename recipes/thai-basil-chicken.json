@@ -1,0 +1,246 @@
+{
+ "id": "thai-basil-chicken",
+ "zh": "泰式打抛鸡饭",
+ "en": "Thai basil chicken",
+ "cuisine": "泰式",
+ "type": "M",
+ "creator": "@maxiskitchen",
+ "url": "https://www.instagram.com/maxiskitchen/reel/C8XSNvmxjKP/",
+ "src": "C8XSNvmxjKP",
+ "base": 4,
+ "time": "30 分钟",
+ "blurb": "低脂鸡肉末和红葱头、辣椒大火炒，淋蚝油鱼露酱，拌一大把罗勒，盖在米饭上加溏心煎蛋。",
+ "hero": [
+  "ground-chicken",
+  "thai-basil",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "酱汁",
+    [
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oyster-sauce",
+      "蚝油",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      0.25,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "炒鸡",
+    [
+     [
+      "oil",
+      "牛油果油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "shallot",
+      "大红葱头，切薄片",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "red-chili",
+      "Fresno 辣椒（不太辣），切丝",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "thai-chili",
+      "泰国小辣椒，切圈",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "ground-chicken",
+      "96/4 低脂鸡肉末",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "thai-basil",
+      "罗勒或泰国罗勒叶",
+      2,
+      "cup",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "rice",
+      "熟白米饭",
+      4,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "oil",
+      "煎蛋用油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "酱汁材料混匀备用。",
+   "炒锅中大火热油，下红葱头炒 2–3 分钟到软，加蒜和两种辣椒再炒 1 分钟。",
+   "下鸡肉末炒 3–4 分钟到熟，边炒边弄成大小不一的碎块。",
+   "倒入酱汁、加葱花，炒 2–3 分钟让酱汁裹匀。关火拌入罗勒，盖上保温。",
+   "另一个锅中火放油，煎太阳蛋，撒一点盐；用勺子舀热油浇在蛋白上帮助凝固，蛋黄保持流心。",
+   "米饭盛碗，铺打抛鸡和煎蛋。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "light_soy",
+     16
+    ],
+    [
+     "dark_soy",
+     18
+    ],
+    [
+     "oyster_sauce",
+     54
+    ],
+    [
+     "fish_sauce",
+     18
+    ],
+    [
+     "sugar",
+     8
+    ],
+    [
+     "oil",
+     27
+    ],
+    [
+     "shallot",
+     100
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "red_chili",
+     15
+    ],
+    [
+     "ground_chicken_lean",
+     454
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "coriander",
+     30
+    ],
+    [
+     "rice_cooked",
+     632
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "egg",
+     200
+    ]
+   ]
+  }
+ }
+}

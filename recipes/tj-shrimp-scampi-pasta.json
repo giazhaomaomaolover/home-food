@@ -1,0 +1,178 @@
+{
+ "id": "tj-shrimp-scampi-pasta",
+ "zh": "Trader Joe's 蒜香虾天使面",
+ "en": "Trader Joe's shrimp scampi pasta",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@traderjoes5itemsorless",
+ "url": "https://www.instagram.com/traderjoes5itemsorless/p/DCmxoqOSqal/",
+ "src": "DCmxoqOSqal",
+ "base": 2,
+ "time": "约 15 分钟",
+ "blurb": "三样材料：TJ 冷冻蒜香黄油虾自带酱汁，拌细天使面，挤一点柠檬。",
+ "hero": [
+  "tj-scampi",
+  "capellini",
+  "lemon"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "tj-scampi",
+      "Trader Joe's 冷冻蒜香虾 shrimp scampi",
+      1,
+      "包",
+      "meat",
+      "a|按 1 lb 一包算"
+     ],
+     [
+      "capellini",
+      "天使面 capellini",
+      8,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬（可选）",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      2,
+      "tbsp",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "按包装煮天使面，沥干备用。",
+   "冷冻蒜香虾和 2 tbsp 水放进锅里，盖盖煮 8–10 分钟，期间翻几次。",
+   "拌入意面，挤一点柠檬汁就可以吃。"
+  ],
+  "nnote": "TJ 蒜香虾的热量按包装常见值估算，你买的那包可以对一下营养标签。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "tj_shrimp_scampi",
+     454
+    ],
+    [
+     "pasta_dry",
+     227
+    ],
+    [
+     "lemon_juice",
+     15
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "意面",
+    "8 oz → 5 oz",
+    "酱汁还是那包，味道不变"
+   ],
+   [
+    "加蛋白质",
+    "+ 生虾仁 150 g",
+    "和冷冻虾一起下锅"
+   ],
+   [
+    "加蔬菜",
+    "+ 菠菜 150 g 或西葫芦面",
+    "最后 1 分钟拌进去"
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "tj-scampi",
+      "Trader Joe's 冷冻蒜香虾",
+      1,
+      "包",
+      "meat",
+      ""
+     ],
+     [
+      "shrimp",
+      "生虾仁",
+      150,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "capellini",
+      "天使面",
+      5,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      150,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬",
+      1,
+      "个",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "煮天使面。",
+   "冷冻蒜香虾、生虾仁和 2 tbsp 水盖盖煮 8–10 分钟。",
+   "放菠菜煮软，拌入意面，挤柠檬汁。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "tj_shrimp_scampi",
+     454
+    ],
+    [
+     "shrimp_raw",
+     150
+    ],
+    [
+     "pasta_dry",
+     142
+    ],
+    [
+     "spinach",
+     150
+    ],
+    [
+     "lemon_juice",
+     15
+    ]
+   ]
+  }
+ }
+}

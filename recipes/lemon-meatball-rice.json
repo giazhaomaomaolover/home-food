@@ -1,0 +1,232 @@
+{
+ "id": "lemon-meatball-rice",
+ "zh": "一锅柠檬西葫芦鸡肉丸焖饭",
+ "en": "One-pot lemon chicken zucchini meatballs & rice",
+ "cuisine": "地中海",
+ "type": "M",
+ "creator": "@olivia.adriance",
+ "url": "https://www.instagram.com/olivia.adriance/reel/DF6QDA2MUSN/",
+ "src": "DF6QDA2MUSN",
+ "base": 4,
+ "time": "约 45 分钟",
+ "blurb": "不加蛋的鸡肉丸藏了西葫芦，煎香后和骨头汤、柠檬一起焖饭。",
+ "basenote": "原文没写几人份：1 lb 鸡肉配 1 cup 米按 4 人份算。",
+ "hero": [
+  "ground-chicken",
+  "zucchini",
+  "lemon"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉丸",
+    [
+     [
+      "ground-chicken",
+      "鸡肉碎",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "zucchini",
+      "西葫芦丝（挤掉水分）",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "almond-flour",
+      "杏仁粉",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "flaxseed",
+      "亚麻籽粉",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "red-onion",
+      "紫洋葱，切细丁",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬皮（汁留着）",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "oregano",
+      "干牛至",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-flakes",
+      "红辣椒碎",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "焖饭",
+    [
+     [
+      "avocado-oil",
+      "牛油果油",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱，切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "bone-broth",
+      "鸡骨汤",
+      1.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-dry",
+      "茉莉香米（生，洗净）",
+      1,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬（切角）",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹，切碎",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡肉碎、西葫芦丝、杏仁粉、亚麻籽粉、紫洋葱、柠檬皮和调料放大碗，用手拌到刚好成团。",
+   "团成高尔夫球大小，放在烘焙纸上。",
+   "大不粘锅中火热油，肉丸留间距下锅，三面各煎 2 分钟，盛出。",
+   "同一锅下洋葱炒 2–3 分钟到软。",
+   "加蒜和洗好的米，翻炒约 1 分钟到蒜香、米粒微微烤过。",
+   "倒入骨汤和柠檬汁，放回肉丸，烧开后放柠檬角，盖盖转小火焖 18–20 分钟。",
+   "关火再焖 5 分钟。撒欧芹，把煮软的柠檬挤在上面。"
+  ],
+  "nnote": "3 tbsp 煎肉丸的油按全部吃进去算。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "ground_chicken",
+     454
+    ],
+    [
+     "zucchini",
+     124
+    ],
+    [
+     "almond_flour",
+     56
+    ],
+    [
+     "flaxseed",
+     14
+    ],
+    [
+     "red_onion",
+     40
+    ],
+    [
+     "herbs_dried",
+     1
+    ],
+    [
+     "oil",
+     40.5
+    ],
+    [
+     "onion",
+     110
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "bone_broth",
+     414
+    ],
+    [
+     "rice_dry",
+     185
+    ],
+    [
+     "lemon_juice",
+     45
+    ]
+   ]
+  }
+ }
+}

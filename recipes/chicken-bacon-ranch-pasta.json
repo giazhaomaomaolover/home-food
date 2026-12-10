@@ -1,0 +1,141 @@
+{
+ "id": "chicken-bacon-ranch-pasta",
+ "zh": "鸡肉培根田园酱意面沙拉",
+ "en": "Chicken bacon ranch pasta salad",
+ "cuisine": "美式",
+ "type": "M",
+ "creator": "@mad_about_food",
+ "url": "https://madaboutfood.co/chicken-bacon-ranch-pasta-salad",
+ "src": "DG6ybyMOCQU",
+ "base": 10,
+ "time": "约 30 分钟",
+ "blurb": "意面煮好冲凉，拌培根、用培根油煎的鸡胸、青椒、红洋葱、欧芹和田园酱，冷吃或常温吃。",
+ "basenote": "原文 10 人份（作者网站标 408 kcal/份）。适合做一大盒当几天午餐。",
+ "hero": [
+  "pasta",
+  "chicken",
+  "bacon"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "pasta-dry",
+      "短意面（干）",
+      1,
+      "lb",
+      "grain",
+      ""
+     ],
+     [
+      "bacon",
+      "培根",
+      6,
+      "条",
+      "meat",
+      ""
+     ],
+     [
+      "chicken-breast",
+      "去骨鸡胸",
+      2,
+      "块",
+      "meat",
+      "|约 500 g"
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "青椒",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "red-onion",
+      "红洋葱",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "新鲜欧芹",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "ranch",
+      "田园沙拉酱（ranch）",
+      1.5,
+      "cup",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "意面在多盐的水里煮熟，沥干，冷水冲到室温。",
+   "培根煎脆，留油，切小块。",
+   "鸡胸横剖成两片，撒盐和胡椒，用培根油中火每面煎约 4 分钟，切细条。",
+   "青椒切丁、红洋葱切碎、欧芹切碎。",
+   "全部放进大碗，加田园酱拌匀，冷吃或常温吃。"
+  ],
+  "calc": {
+   "div": 10,
+   "items": [
+    [
+     "pasta_dry",
+     454
+    ],
+    [
+     "bacon_raw",
+     170
+    ],
+    [
+     "chicken_breast",
+     500
+    ],
+    [
+     "bell_pepper",
+     120
+    ],
+    [
+     "red_onion",
+     40
+    ],
+    [
+     "parsley",
+     15
+    ],
+    [
+     "ranch",
+     360
+    ]
+   ]
+  },
+  "nnote": "按 10 份算，每份约一碗。"
+ }
+}

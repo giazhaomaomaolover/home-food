@@ -1,0 +1,183 @@
+{
+ "id": "sm-spicy-braised-chicken",
+ "zh": "辣炖鸡（dakdoritang）",
+ "en": "Spicy braised chicken (닭도리탕)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-spicy-braised-chicken",
+ "base": 4,
+ "time": "35–45 分钟 + 腌 6 小时到过夜",
+ "blurb": "整鸡去大部分皮切块划刀，用辣腌酱、辣椒粉和蒜姜腌一夜，和胡萝卜、辣椒、洋葱分两次加水煮熟，收尾放糖浆、麻油和葱段。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 292–293 页（从 Sohn-mat 网站整理）。4 人份；鸡肉按去皮去骨可食约 1 kg 算。",
+ "hero": [
+  "chicken",
+  "chili",
+  "carrot"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡和腌酱",
+    [
+     [
+      "chicken",
+      "整鸡或鸡块",
+      3,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "red-pepper-marinade",
+      "辣味腌酱（书里的基础酱：辣椒调味酱 + 糖浆 + 辣椒酱等）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "gochugaru",
+      "粗韩式辣椒粉",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（分次用）",
+      4.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.25,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水（腌和炖分次用）",
+      1.25,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "蔬菜和收尾",
+    [
+     [
+      "carrot",
+      "中等胡萝卜，切 1 寸块",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒，切片",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "中等黄洋葱，切 2 寸块",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "corn-syrup",
+      "玉米糖浆",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，切 2 寸段",
+      4,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "整鸡的话拆成翅、腿、腿排和胸，去掉大部分鸡皮；腿排和胸切 2 寸块，划几刀。",
+   "辣腌酱、辣椒粉、蒜、1 汤匙麻油、姜、胡椒和 ¼ 杯水拌匀，裹鸡块，冷藏至少 6 小时，最好过夜。",
+   "浅锅大火，鸡、胡萝卜、辣椒加 ½ 杯水煮 10–15 分钟；再加 ½ 杯水和洋葱煮 10–15 分钟到鸡熟。关火拌入糖浆和剩下的麻油，放葱段。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "chicken_whole_noskin",
+     1000
+    ],
+    [
+     "red_pepper_marinade",
+     250
+    ],
+    [
+     "gochugaru",
+     14
+    ],
+    [
+     "garlic",
+     18
+    ],
+    [
+     "sesame_oil",
+     20
+    ],
+    [
+     "carrot",
+     70
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "corn_syrup",
+     40
+    ],
+    [
+     "green_onion",
+     60
+    ]
+   ]
+  }
+ }
+}

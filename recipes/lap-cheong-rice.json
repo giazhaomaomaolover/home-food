@@ -1,0 +1,245 @@
+{
+ "id": "lap-cheong-rice",
+ "zh": "电饭锅腊肠饭配辣油煎蛋",
+ "en": "Rice cooker lap cheong rice",
+ "cuisine": "粤菜",
+ "type": "M",
+ "creator": "@jamesyworld",
+ "url": "https://www.instagram.com/jamesyworld/reel/C90DlilPKHL/",
+ "src": "C90DlilPKHL",
+ "base": 2,
+ "time": "约 40 分钟",
+ "blurb": "腊肠切粒和米、葱、一点酱油一起放进电饭锅，腊肠的油香全被米饭吸走，上面盖辣椒脆煎蛋。",
+ "basenote": "原文没有用量：按 2 人份、1 杯米、2 根腊肠、每人 1 个蛋整理。",
+ "hero": [
+  "lap-cheong",
+  "rice",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "rice",
+      "白米",
+      1,
+      "cup",
+      "grain",
+      "a"
+     ],
+     [
+      "lap-cheong",
+      "腊肠",
+      2,
+      "根",
+      "meat",
+      "a"
+     ],
+     [
+      "scallion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "light-soy",
+      "生抽",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      2,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "chili-oil",
+      "辣椒脆",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "米洗好照常加水，腊肠切粒铺在米上。",
+   "按普通煮饭键煮，腊肠会变饱满，油香渗进米里。",
+   "煮好加葱花和一点生抽拌匀。",
+   "辣椒脆下锅烧热，把蛋煎到边缘焦脆，盖在饭上。"
+  ],
+  "nnote": "腊肠脂肪高，2 根就有约 450 kcal。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "rice_dry",
+     185
+    ],
+    [
+     "lap_cheong",
+     90
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "light_soy",
+     18
+    ],
+    [
+     "egg",
+     100
+    ],
+    [
+     "chili_oil",
+     13
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "腊肠",
+    "2 根 → 1 根",
+    "切小粒散在饭里，每口都有香味"
+   ],
+   [
+    "米",
+    "1 cup → ¾ cup",
+    ""
+   ],
+   [
+    "加蔬菜",
+    "+ 1 cup 毛豆、一把菜心或小白菜",
+    "毛豆和米一起煮，青菜最后焯一下铺上"
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "rice",
+      "白米",
+      0.75,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "lap-cheong",
+      "腊肠",
+      1,
+      "根",
+      "meat",
+      ""
+     ],
+     [
+      "edamame",
+      "毛豆仁",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "gai-lan",
+      "菜心或小白菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "light-soy",
+      "生抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      2,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "chili-oil",
+      "辣椒脆",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "米洗好加水，铺切小粒的腊肠和毛豆。",
+   "普通煮饭键煮好，加葱花和生抽拌匀。",
+   "青菜焯 1 分钟铺上。",
+   "2 tsp 辣椒脆煎蛋，盖在饭上。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "rice_dry",
+     140
+    ],
+    [
+     "lap_cheong",
+     45
+    ],
+    [
+     "edamame",
+     150
+    ],
+    [
+     "gai_lan",
+     150
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "light_soy",
+     18
+    ],
+    [
+     "egg",
+     100
+    ],
+    [
+     "chili_oil",
+     9
+    ]
+   ]
+  }
+ }
+}

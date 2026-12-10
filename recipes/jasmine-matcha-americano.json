@@ -1,0 +1,80 @@
+{
+ "id": "jasmine-matcha-americano",
+ "zh": "冰茉莉抹茶美式",
+ "en": "Iced jasmine matcha americano",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@enjoyanyamatcha",
+ "url": "https://www.instagram.com/enjoyanyamatcha/reel/DEqpAiiyfMM/",
+ "src": "DEqpAiiyfMM",
+ "base": 1,
+ "time": "约 5 分钟",
+ "blurb": "冲淡的茉莉花茶加冰，上面倒一层现打的抹茶，不加奶不加糖，清爽带花香。",
+ "basenote": "原文只写了 4 g 抹茶，茶量和水量是我按常规比例补的。",
+ "hero": [
+  "matcha",
+  "jasmine-tea",
+  "ice"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "jasmine-tea",
+      "茉莉花茶（冲淡）",
+      150,
+      "ml",
+      "pantry",
+      "a"
+     ],
+     [
+      "matcha",
+      "抹茶粉",
+      4,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "热水（打抹茶）",
+      60,
+      "ml",
+      "other",
+      "x"
+     ],
+     [
+      "ice",
+      "冰块",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "茉莉花茶泡好后兑水冲淡，放凉。",
+   "杯里放满冰，倒入茉莉花茶。",
+   "抹茶粉加 60 ml 热水打到起沫。",
+   "慢慢把抹茶倒在最上层。"
+  ],
+  "nnote": "几乎没有热量。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "jasmine_tea",
+     150
+    ],
+    [
+     "matcha",
+     4
+    ]
+   ]
+  }
+ }
+}

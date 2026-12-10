@@ -1,0 +1,105 @@
+{
+ "id": "mango-coconut-smoothie",
+ "zh": "芒果椰子高蛋白奶昔",
+ "en": "Mango & coconut smoothie",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@nourishwithrosa_",
+ "url": "https://www.instagram.com/nourishwithrosa_/reel/C_8WxVuClWI/",
+ "src": "C_8WxVuClWI",
+ "base": 1,
+ "time": "5 分钟",
+ "blurb": "冷冻芒果加 0% 希腊酸奶和半根香蕉打匀，一杯约 24 g 蛋白质，适合当早餐。",
+ "hero": [
+  "mango",
+  "greek-yogurt",
+  "banana"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "mango",
+      "冷冻芒果",
+      1,
+      "把",
+      "other",
+      "a|按约 100 g 算"
+     ],
+     [
+      "greek-yogurt",
+      "0% 希腊酸奶",
+      200,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "banana",
+      "香蕉",
+      0.5,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "chia",
+      "奇亚籽",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "turmeric",
+      "姜黄粉（可不放）",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "coconut-water",
+      "椰子水",
+      60,
+      "ml",
+      "other",
+      "a|原文写“一点”"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "所有材料放进料理机。",
+   "打匀就可以喝。太稠就多加一点椰子水。"
+  ],
+  "nnote": "饮品，不套 650 规则。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "mango",
+     100
+    ],
+    [
+     "greek_yogurt_0",
+     200
+    ],
+    [
+     "banana",
+     60
+    ],
+    [
+     "chia",
+     4
+    ],
+    [
+     "coconut_water",
+     60
+    ]
+   ]
+  }
+ }
+}

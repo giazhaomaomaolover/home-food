@@ -1,0 +1,86 @@
+{
+ "id": "sm-bok-choy-kimchi-chigae",
+ "zh": "小白菜泡菜锅",
+ "en": "Bok choy kimchi chigae",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-bok-choy-kimchi-chigae",
+ "base": 4,
+ "time": "35–40 分钟",
+ "blurb": "熟透的小白菜泡菜加鳀鱼高汤和麻油大火煮半小时，煮到软透入味。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 213 页（从 Sohn-mat 网站整理）。4 人份，配米饭（不含在热量里）。",
+ "hero": [
+  "kimchi",
+  "bok-choy",
+  "broth"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "kimchi",
+      "熟透的小白菜泡菜",
+      2,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "anchovy-broth",
+      "鳀鱼昆布高汤（不够再加最多 ½ 杯）",
+      1.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花（装饰）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "泡菜、高汤和麻油下锅大火煮开，煮约 30 分钟；汤少了就一两汤匙地补高汤。",
+   "盛进碗里撒葱花，配白饭。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "kimchi",
+     300
+    ],
+    [
+     "anchovy_broth",
+     360
+    ],
+    [
+     "sesame_oil",
+     13
+    ],
+    [
+     "green_onion",
+     10
+    ]
+   ]
+  },
+  "nnote": "这是小菜级别的锅，建议配一份蛋白质（煎蛋或豆腐）。"
+ }
+}

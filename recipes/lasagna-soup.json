@@ -1,0 +1,456 @@
+{
+ "id": "lasagna-soup",
+ "zh": "高蛋白千层面汤",
+ "en": "High-protein lasagna soup",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@shredhappens",
+ "url": "https://www.instagram.com/shredhappens/reel/DFqYIJhynnM/",
+ "src": "DFqYIJhynnM",
+ "base": 4,
+ "time": "约 35 分钟",
+ "blurb": "一锅出：牛肉碎、番茄酱和骨头汤煮意面，最后拌奶油和三种奶酪。",
+ "basenote": "原文没写几人份：1 lb 牛肉配 6 oz 意面按 4 人份算。",
+ "hero": [
+  "ground-beef",
+  "tomato-sauce",
+  "mozzarella"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "汤底",
+    [
+     [
+      "onion",
+      "黄洋葱（大），切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      4,
+      "瓣",
+      "veg",
+      "|3–5 瓣"
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oregano",
+      "牛至",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thyme",
+      "百里香",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-flakes",
+      "卡拉布里亚辣椒碎",
+      1,
+      "tbsp",
+      "pantry",
+      "|1–2 tbsp"
+     ],
+     [
+      "ground-beef",
+      "牛肉碎",
+      1,
+      "lb",
+      "meat",
+      "a|按 85% 瘦算"
+     ],
+     [
+      "tomato-sauce",
+      "番茄酱汁（罐头）",
+      15,
+      "oz",
+      "pantry",
+      ""
+     ],
+     [
+      "bone-broth",
+      "骨头汤",
+      32,
+      "oz",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "意面与奶酪",
+    [
+     [
+      "pasta-dry",
+      "意面（作者用低碳意面）",
+      6,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      0.5,
+      "cup",
+      "dairy",
+      "|⅓–½ cup"
+     ],
+     [
+      "parmesan",
+      "帕尔玛干酪丝",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "mozzarella",
+      "马苏里拉奶酪丝",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "ricotta",
+      "里科塔奶酪",
+      2,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "basil",
+      "新鲜罗勒",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "洋葱切丁，蒜多切一些。",
+   "大锅中火热橄榄油，炒洋葱和蒜到透明，加盐、胡椒、牛至、百里香和辣椒碎。",
+   "加牛肉碎炒到变色，约 8–10 分钟。",
+   "倒入番茄酱汁和骨头汤，盖盖小火煮 6–10 分钟。",
+   "下意面，按包装时间煮。",
+   "意面快好前 2 分钟，拌入奶油、帕尔玛、马苏里拉和里科塔。",
+   "拌匀尝味调整，马上吃。上面加奶酪、罗勒和辣椒碎。提前做的话意面先别下，吃前再煮。"
+  ],
+  "nnote": "按普通意面算约 740；作者用的低碳高蛋白意面碳水更低，热量相近。奶油按 ½ cup 算。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "olive_oil",
+     27
+    ],
+    [
+     "herbs_dried",
+     6
+    ],
+    [
+     "gochugaru",
+     5
+    ],
+    [
+     "ground_beef_85",
+     454
+    ],
+    [
+     "tomato_sauce",
+     425
+    ],
+    [
+     "bone_broth",
+     946
+    ],
+    [
+     "pasta_dry",
+     170
+    ],
+    [
+     "heavy_cream",
+     120
+    ],
+    [
+     "parmesan",
+     33
+    ],
+    [
+     "mozzarella",
+     37
+    ],
+    [
+     "ricotta",
+     31
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "牛肉",
+    "85% → 93% 瘦牛肉碎",
+    "骨头汤和番茄打底，肉香不减"
+   ],
+   [
+    "橄榄油",
+    "2 tbsp → 1 tbsp",
+    ""
+   ],
+   [
+    "奶油",
+    "½ cup → ¼ cup",
+    "三种奶酪都保留，\"千层面\"的味道主要靠它们"
+   ],
+   [
+    "加蔬菜",
+    "+ 菠菜 150 g、西葫芦 1 根",
+    "西葫芦和牛肉一起炒，菠菜最后放"
+   ]
+  ],
+  "groups": [
+   [
+    "汤底",
+    [
+     [
+      "onion",
+      "黄洋葱，切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oregano",
+      "牛至",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thyme",
+      "百里香",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-flakes",
+      "辣椒碎",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ground-beef",
+      "93% 瘦牛肉碎",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "zucchini",
+      "西葫芦，切丁",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "tomato-sauce",
+      "番茄酱汁（罐头）",
+      15,
+      "oz",
+      "pantry",
+      ""
+     ],
+     [
+      "bone-broth",
+      "骨头汤",
+      32,
+      "oz",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "意面与奶酪",
+    [
+     [
+      "pasta-dry",
+      "意面",
+      6,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      150,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      0.25,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "parmesan",
+      "帕尔玛干酪丝",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "mozzarella",
+      "马苏里拉奶酪丝",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "ricotta",
+      "里科塔奶酪",
+      2,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "大锅中火热 1 tbsp 橄榄油，炒洋葱和蒜到透明，加香草和辣椒碎。",
+   "加瘦牛肉碎和西葫芦炒 8 分钟。",
+   "倒入番茄酱汁和骨头汤，小火煮 6–10 分钟。",
+   "下意面按包装时间煮，最后 2 分钟放菠菜，再拌入奶油和三种奶酪。",
+   "尝味调整，马上吃。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "herbs_dried",
+     6
+    ],
+    [
+     "gochugaru",
+     5
+    ],
+    [
+     "ground_beef_93",
+     454
+    ],
+    [
+     "zucchini",
+     200
+    ],
+    [
+     "tomato_sauce",
+     425
+    ],
+    [
+     "bone_broth",
+     946
+    ],
+    [
+     "pasta_dry",
+     170
+    ],
+    [
+     "spinach",
+     150
+    ],
+    [
+     "heavy_cream",
+     60
+    ],
+    [
+     "parmesan",
+     33
+    ],
+    [
+     "mozzarella",
+     37
+    ],
+    [
+     "ricotta",
+     31
+    ]
+   ]
+  }
+ }
+}

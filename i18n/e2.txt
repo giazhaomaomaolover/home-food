@@ -1,0 +1,108 @@
+@churro-toast
+blurb|Flattened bread spread with butter and rolled up, dipped in egg and milk, pan-fried golden, rolled in cinnamon sugar, and dunked in chocolate sauce.
+basenote|The post doesn't say how many slices: counted as 2 slices for 1 person.
+o.nnote|Dessert, so the 650 rule doesn't apply. Counted as about 1 tbsp of cinnamon sugar sticking.
+o.s|Flatten the bread with a rolling pin, spread with butter, roll it up and trim the ends.
+o.s|Whisk the egg with the milk and dip the rolls.
+o.s|Heat the oil, then turn to medium and fry the rolls 40 seconds to 1 minute per side until golden all over.
+o.s|Mix the sugar and cinnamon and roll the toast in it while hot.
+o.s|Stir the cocoa, sugar and hot water until dissolved to make the chocolate sauce.
+o.s|Plate and dip in the chocolate sauce.
+@carbonara-tteokbokki
+blurb|Crispy bacon, onion and garlic, Korean rice cakes simmered in milk and finished with Parmesan: carbonara-style tteokbokki.
+basenote|The post doesn't give servings: 3 cups rice cakes counted as 3 servings.
+o.nnote|Servings not given. About 700 for 3 servings, about 1,040 for 2. Rice cakes are calorie-dense; 3 cups is about 1,000 kcal.
+o.s|Heat the olive oil in a nonstick pan and fry the bacon until crisp, about 4 minutes.
+o.s|Add the onion, garlic and oregano and cook 3–4 minutes until soft.
+o.s|Add the rice cakes and milk and simmer 3–4 minutes until the rice cakes are soft and chewy.
+o.s|Stir in the Parmesan and cook 1–2 more minutes.
+o.s|Season with salt and pepper, add mozzarella if you like it stretchy, top with parsley and turn off the heat.
+l.s|Fry the bacon in a dry nonstick pan until the fat renders and it crisps.
+l.s|Add the onion and garlic and cook 3 minutes.
+l.s|Add the rice cakes, broccoli and milk, simmer 2 minutes, then add the shrimp and cook 2 more minutes until pink and the rice cakes are soft.
+l.s|Stir in the Parmesan, cook 1 minute, season, and top with parsley.
+l.c|Rice cakes||3 cups → 2 cups||Fewer rice cakes; protein and vegetables make up the volume
+l.c|Bacon||4 slices → 2, no extra olive oil||The bacon fat is enough for the onion, and it's still smoky
+l.c|Add protein||+ 250 g raw shrimp||Goes in with the rice cakes until pink
+l.c|Add vegetables||+ 200 g broccoli||Small florets cooked in the same pan
+l.c|Cheese||Parmesan ½ → ⅓ cup, no mozzarella||
+@kimchi-shrimp-kelp-noodles
+blurb|Low-calorie kelp noodles tossed with gochujang and kimchi, topped with shrimp and cucumber.
+basenote|The post only lists ingredients; the steps are a standard method based on them.
+o.nnote|The creator lists 326 kcal and 40 g protein, close to my estimate.
+o.s|Rinse and drain the kelp noodles, then soak a few minutes in warm water to soften.
+o.s|Thaw the shrimp and pan-fry or blanch until cooked.
+o.s|Toss the noodles with the gochujang, sesame oil and chopped kimchi.
+o.s|Top with the shrimp and cucumber and sprinkle with sesame seeds.
+@meatball-glass-noodle-soup
+blurb|A cross between a Japanese chicken meatball hot pot and lion's head soup: pork meatballs, napa cabbage, carrot and glass noodles in a clear, mild broth.
+basenote|The post gives no servings or steps: counted as 2 servings, with steps based on the ingredients.
+o.nnote|The creator says it's on the mild side; season to taste.
+o.s|Mix the ground pork with soy sauce, bouillon powder, ground ginger, salt and cornstarch, stirring in one direction until sticky, and roll into small meatballs.
+o.s|Bring the stock and soy sauce to a boil, add the carrot and cook 5 minutes.
+o.s|Lower the heat, add the meatballs and simmer 6–8 minutes until they float and are cooked through.
+o.s|Add the napa cabbage and soaked glass noodles and cook 3 more minutes. Taste and add salt if needed.
+@chimichurri-wrap
+blurb|Air-fried chicken breast with fresh herb chimichurri, avocado and salad greens.
+o.nnote|The creator lists about 580 kcal (42 g protein), close to my estimate. Both numbers are kept; the difference is mostly in the values used for the chicken and olive oil.
+o.s|Butterfly the chicken breast, rub with olive oil, and season with paprika, cumin, onion powder, herbs, salt and pepper.
+o.s|Air-fry at 390°F (200°C) for about 12 minutes, until the center reaches 165°F (74°C). Rest a few minutes, then slice.
+o.s|Mix the parsley, cilantro, grated garlic, chili, olive oil and red wine vinegar with salt and pepper to make the chimichurri.
+o.s|Spread the tortilla with garlic dip, add a spoonful of chimichurri, then greens, avocado and red onion, the sliced chicken, and a little more chimichurri.
+o.s|Fold in the sides, roll tightly, cut in half if you like, and eat right away.
+@burger-bowl
+blurb|A burger without the bun: lean beef, roasted potatoes, tomato, cucumber and homemade burger sauce.
+basenote|The post is an ingredient list for 4 bowls with no steps; the steps below are based on the ingredients.
+o.s|Cut the potatoes into chunks and roast 25 minutes until golden.
+o.s|Cook the beef as a patty or crumbled, seasoned with salt and pepper.
+o.s|Build the bowl: potatoes, beef, tomato and cucumber, drizzled with burger sauce.
+l.s|Cut the potatoes into chunks and roast 25 minutes.
+l.s|Cook and season the beef.
+l.s|Mix Greek yogurt with mustard, a little ketchup and chopped pickles for the sauce.
+l.s|Build the bowl and drizzle with sauce.
+l.c|Beef||250 g → 180 g||Still about 40 g protein
+l.c|Potatoes||300 g → 250 g||
+l.c|Burger sauce||Mayo base → Greek yogurt base (with mustard, ketchup, chopped pickles)||Still tangy-sweet like burger sauce
+l.c|Add vegetables||+ a handful of lettuce||
+@chicken-potato-bowl
+blurb|Roast chicken with roasted potatoes, lettuce, cucumber and seasoned Greek yogurt.
+basenote|The post is an ingredient list for 4 bowls with no steps; the steps below are based on the ingredients.
+o.nnote|Potatoes counted as roasted without oil; each 1 tsp of oil adds about 40 kcal.
+o.s|Cut the potatoes into chunks and air-fry or roast at 400°F (200°C) for 25 minutes until golden.
+o.s|Season the chicken, pan-fry or roast until cooked, and cut into pieces.
+o.s|Mix the Greek yogurt with salt, garlic powder and herbs.
+o.s|Build the bowl: potatoes, chicken, lettuce and cucumber, with the yogurt sauce.
+@fajita-bowl
+blurb|Chicken and sautéed peppers with brown rice, pinto beans, cherry tomatoes and guacamole.
+basenote|The post is an ingredient list for 4 bowls with no steps; the steps below are based on the ingredients.
+o.s|Cook the brown rice.
+o.s|Slice the chicken, season with fajita seasoning, and cook with the peppers in a little oil.
+o.s|Build the bowl: rice, chicken and peppers, lettuce, cherry tomatoes and pinto beans, plus a spoonful of guacamole.
+@taco-bowl
+blurb|Lean ground beef with taco seasoning, brown rice, avocado, lettuce, tomato and cheese.
+basenote|The post is an ingredient list for 4 bowls with no steps; the steps below are based on the ingredients.
+o.nnote|"A handful" of cheese is counted as 30 g.
+o.s|Cook the brown rice.
+o.s|Cook the beef and onion in a nonstick pan and stir in the taco seasoning.
+o.s|Fill the bowl with rice and beef, add lettuce, tomato and avocado, sprinkle with cheese, and add a spoonful of Greek yogurt.
+l.s|Cook the brown rice.
+l.s|Cook the beef and onion in a nonstick pan with the taco seasoning.
+l.s|Build the bowl with extra lettuce and tomato, plus avocado, cheese, salsa and Greek yogurt.
+l.c|Avocado||½ → ¼||
+l.c|Cheese||A handful (30 g) → 15 g||Taco seasoning and salsa carry the flavor
+l.c|Beef||200 g → 150 g||Still about 45 g protein
+l.c|Brown rice||50 g → 35 g||
+l.c|Add||+ 3 tbsp salsa, more lettuce and tomato||
+@ube-matcha-freddo
+blurb|Ube condensed milk on the bottom, milk and cream, and a layer of matcha poured on top.
+basenote|The post only lists ingredients; the steps are a standard method based on them.
+o.nnote|Drink, so the 650 rule doesn't apply.
+o.s|Put the ube condensed milk in the bottom of the glass and add ice.
+o.s|Mix the milk and cream and pour in.
+o.s|Whisk the matcha with water until foamy and pour it slowly over the top.
+@longan-date-milk
+blurb|Red dates and dried longan simmered until sweet and fragrant, with brown sugar, then warmed gently with milk.
+basenote|300 g milk counted as 2 cups.
+o.nnote|Drink, so the 650 rule doesn't apply.
+o.s|Rinse the dates, pit them with scissors, and simmer with the dried longan and water over low heat for about 10 minutes.
+o.s|Stir in the brown sugar until fully dissolved. Once the dates are soft, pour in the milk and warm on the lowest heat for 1 minute. Don't use high heat or cook it long.

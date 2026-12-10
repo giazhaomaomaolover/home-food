@@ -1,0 +1,213 @@
+{
+ "id": "burger-bowl",
+ "zh": "汉堡碗",
+ "en": "Burger bowl",
+ "cuisine": "西式",
+ "type": "M",
+ "creator": "@bodyinnovator",
+ "url": "https://www.instagram.com/bodyinnovator/reel/DEVTYWpsWEb/",
+ "src": "DEVTYWpsWEb",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "去掉面包的汉堡：瘦牛肉、烤土豆、番茄黄瓜和自制汉堡酱。",
+ "basenote": "原文是 4 款碗的食材清单，没写步骤，下面按食材整理。",
+ "hero": [
+  "ground-beef",
+  "potato",
+  "cherry-tomatoes"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "ground-beef",
+      "瘦牛肉碎",
+      250,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "potato",
+      "土豆",
+      300,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "cherry-tomatoes",
+      "番茄",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "burger-sauce",
+      "自制汉堡酱",
+      2,
+      "tbsp",
+      "pantry",
+      "a|原文没写配方，按蛋黄酱+番茄酱+酸黄瓜算"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "土豆切块烤 25 分钟到金黄。",
+   "牛肉碎煎成肉饼或炒散，盐和胡椒调味。",
+   "装碗：土豆、牛肉、番茄和黄瓜，淋汉堡酱。"
+  ],
+  "nnote": "",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "ground_beef_93",
+     250
+    ],
+    [
+     "potato",
+     300
+    ],
+    [
+     "tomato",
+     80
+    ],
+    [
+     "cucumber",
+     80
+    ],
+    [
+     "burger_sauce",
+     30
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "牛肉",
+    "250 g → 180 g",
+    "蛋白质仍有约 40 g"
+   ],
+   [
+    "土豆",
+    "300 g → 250 g",
+    ""
+   ],
+   [
+    "汉堡酱",
+    "蛋黄酱底 → 希腊酸奶底（加芥末、番茄酱、酸黄瓜碎）",
+    "汉堡酱的酸甜还在"
+   ],
+   [
+    "加蔬菜",
+    "+ 生菜一把",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "ground-beef",
+      "瘦牛肉碎",
+      180,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "potato",
+      "土豆",
+      250,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "cherry-tomatoes",
+      "番茄",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "lettuce",
+      "生菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "burger-sauce",
+      "酸奶汉堡酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "土豆切块烤 25 分钟。",
+   "牛肉煎熟调味。",
+   "希腊酸奶加芥末、少许番茄酱和酸黄瓜碎调成酱。",
+   "装碗淋酱。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "ground_beef_93",
+     180
+    ],
+    [
+     "potato",
+     250
+    ],
+    [
+     "tomato",
+     80
+    ],
+    [
+     "cucumber",
+     80
+    ],
+    [
+     "salad_greens",
+     30
+    ],
+    [
+     "light_burger_sauce",
+     30
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "id": "steamed-garlic-prawn-noodles",
+ "zh": "蒜蓉粉丝蒸龙虾（或大虾）",
+ "en": "Steamed lobster noodles",
+ "cuisine": "粤菜",
+ "type": "M",
+ "creator": "@verorocherr",
+ "url": "https://www.instagram.com/verorocherr/reel/C9R4dR8yQPD/",
+ "src": "C9R4dR8yQPD",
+ "base": 1,
+ "time": "20 分钟",
+ "blurb": "粉丝垫底，铺大虾或龙虾尾和青菜，淋热油激过的蒜蓉酱，蒸 7–8 分钟。",
+ "hero": [
+  "shrimp",
+  "vermicelli",
+  "garlic"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "vermicelli",
+      "粉丝（干），泡软沥干",
+      30,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "shrimp",
+      "大虾",
+      6,
+      "只",
+      "meat",
+      "|或 1 条龙虾尾，约 120 g"
+     ],
+     [
+      "bok-choy",
+      "小白菜或喜欢的青菜",
+      150,
+      "g",
+      "veg",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "蒜蓉酱",
+    [
+     [
+      "garlic",
+      "蒜，切细末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "garlic-stem",
+      "蒜苗，切细",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "ginger",
+      "姜，切细丝",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "oil",
+      "油（微波 20 秒）",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oyster-sauce",
+      "蚝油",
+      0.75,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "cilantro",
+      "香菜",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "油放微波炉加热 20 秒，浇在蒜、蒜苗和姜上激出香味，再加蚝油、酱油、糖和香油拌匀。",
+   "盘里铺泡软的粉丝，放大虾或龙虾尾，青菜放旁边，淋上蒜蓉酱。",
+   "上锅蒸 7–8 分钟。",
+   "撒香菜就可以吃。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "glass_noodles_dry",
+     30
+    ],
+    [
+     "shrimp_raw",
+     120
+    ],
+    [
+     "bok_choy",
+     150
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "ginger",
+     8
+    ],
+    [
+     "oil",
+     9
+    ],
+    [
+     "oyster_sauce",
+     13
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ]
+  }
+ }
+}

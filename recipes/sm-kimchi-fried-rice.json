@@ -1,0 +1,334 @@
+{
+ "id": "sm-kimchi-fried-rice",
+ "zh": "泡菜炒饭",
+ "en": "Kimchi fried rice (김치 볶음밥)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-kimchi-fried-rice",
+ "base": 4,
+ "time": "25–35 分钟",
+ "blurb": "先煎蛋，培根和蒜煎脆，用培根油炒葱和老泡菜，再拌进米饭、麻油和鱼露，每碗盖一个蛋。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 248–249 页（从 Sohn-mat 网站整理）。4 人份。",
+ "hero": [
+  "kimchi",
+  "rice",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "oil",
+      "植物油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "大鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "bacon",
+      "烟熏培根",
+      4,
+      "片",
+      "meat",
+      ""
+     ],
+     [
+      "kimchi",
+      "泡菜（最好是老泡菜）",
+      1.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，切碎",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "rice",
+      "熟短粒米饭",
+      4,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "平底锅中火热油，煎蛋到蛋白凝固、蛋黄按喜好，盛出。",
+   "培根和泡菜切小块。大火煎培根 1–2 分钟，加蒜煎到培根脆，培根和蒜盛到厨房纸上，锅里留油。",
+   "用培根油炒大部分葱花，加泡菜炒 3–5 分钟，拌入米饭、麻油和鱼露。",
+   "培根和蒜倒回去拌匀，分碗，撒剩下的葱花和芝麻，每碗放一个煎蛋。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "oil",
+     20
+    ],
+    [
+     "egg",
+     200
+    ],
+    [
+     "bacon_raw",
+     110
+    ],
+    [
+     "kimchi",
+     225
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "green_onion",
+     60
+    ],
+    [
+     "rice_cooked",
+     640
+    ],
+    [
+     "sesame_oil",
+     13
+    ],
+    [
+     "fish_sauce",
+     3
+    ],
+    [
+     "sesame_seeds",
+     9
+    ]
+   ]
+  },
+  "nnote": "煎蛋的油按一半吸进去算；培根按生重 110 g、出油后约一半。"
+ },
+ "light": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "oil",
+      "植物油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "大鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "turkey-bacon",
+      "火鸡培根",
+      4,
+      "片",
+      "meat",
+      ""
+     ],
+     [
+      "kimchi",
+      "老泡菜",
+      2,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "rice",
+      "熟短粒米饭",
+      3,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "edamame",
+      "毛豆或豌豆",
+      1,
+      "cup",
+      "frozen",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "不粘锅用 1 小匙油煎蛋，盛出。",
+   "火鸡培根切小块煎香，加蒜，盛出。",
+   "剩下 1 小匙油炒葱和泡菜 3–5 分钟，加毛豆、米饭、麻油和鱼露炒匀。",
+   "培根倒回，分碗，每碗一个蛋。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "oil",
+     9
+    ],
+    [
+     "egg",
+     200
+    ],
+    [
+     "turkey_bacon",
+     60
+    ],
+    [
+     "kimchi",
+     300
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "green_onion",
+     60
+    ],
+    [
+     "rice_cooked",
+     480
+    ],
+    [
+     "edamame",
+     150
+    ],
+    [
+     "sesame_oil",
+     9
+    ],
+    [
+     "fish_sauce",
+     3
+    ],
+    [
+     "sesame_seeds",
+     3
+    ]
+   ]
+  },
+  "changes": [
+   [
+    "培根",
+    "烟熏培根 → 火鸡培根",
+    ""
+   ],
+   [
+    "米饭",
+    "4 杯 → 3 杯 + 1 杯毛豆",
+    ""
+   ],
+   [
+    "油",
+    "2 汤匙 → 2 小匙，麻油减到 2 小匙",
+    ""
+   ],
+   [
+    "泡菜",
+    "1½ → 2 杯",
+    "更多体积，味道更足"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "id": "tiramisu-cups",
+ "zh": "提拉米苏杯",
+ "en": "Tiramisu cups",
+ "cuisine": "甜点",
+ "type": "D",
+ "creator": "@moribyan",
+ "url": "https://moribyan.com/tiramisu-cups/",
+ "src": "C71_WTgRm67",
+ "base": 12,
+ "time": "约 1 小时 + 冷藏 4 小时",
+ "blurb": "蛋黄和糖打发，拌马斯卡彭和打发奶油，手指饼干快速蘸加了红糖的冷浓缩咖啡，分层装进 12 个小杯。",
+ "basenote": "作者网站食谱，12 杯。生蛋黄，介意的话用巴氏杀菌蛋。",
+ "hero": [
+  "coffee",
+  "cream",
+  "cocoa"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "奶油馅",
+    [
+     [
+      "egg",
+      "蛋黄",
+      5,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      0.67,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "heavy-cream",
+      "淡奶油",
+      1.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "mascarpone",
+      "马斯卡彭",
+      16,
+      "oz",
+      "dairy",
+      ""
+     ],
+     [
+      "vanilla",
+      "香草精",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "组合",
+    [
+     [
+      "ladyfingers",
+      "手指饼干",
+      14,
+      "oz",
+      "pantry",
+      "|2 包 × 7 oz"
+     ],
+     [
+      "espresso",
+      "冷浓缩咖啡",
+      1.5,
+      "cup",
+      "other",
+      ""
+     ],
+     [
+      "brown-sugar",
+      "红糖",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cocoa",
+      "可可粉或巧克力碎（装饰）",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "蛋黄和糖打到变稠发白。",
+   "淡奶油加香草打到硬性发泡。",
+   "马斯卡彭拌进蛋黄糊到顺滑，再轻轻翻拌进打发奶油。",
+   "红糖拌进冷咖啡化开。手指饼干快速蘸一下，湿透但不要软塌。",
+   "杯里一层饼干一层奶油，最后一层是奶油。",
+   "盖好冷藏至少 4 小时或过夜，吃前撒可可粉。"
+  ],
+  "calc": {
+   "div": 12,
+   "items": [
+    [
+     "egg",
+     85
+    ],
+    [
+     "sugar",
+     133
+    ],
+    [
+     "heavy_cream",
+     317
+    ],
+    [
+     "mascarpone",
+     454
+    ],
+    [
+     "ladyfingers",
+     397
+    ],
+    [
+     "brown_sugar",
+     36
+    ],
+    [
+     "cocoa",
+     6
+    ]
+   ]
+  },
+  "nnote": "甜点，不套 650 规则。蛋黄按 17 g/个。"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "sm-beef-radish-soup",
+ "zh": "牛肉萝卜汤（mu guk）",
+ "en": "Beef and radish soup (무우국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-beef-radish-soup",
+ "base": 4,
+ "time": "35–45 分钟",
+ "blurb": "牛小排薄片泡水去血，和萝卜片、洋葱、蒜、鱼露、盐和麻油先炒到变色，加水煮 15–20 分钟到萝卜软。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 331–332 页（从 Sohn-mat 网站整理）。4 人份。配米饭（不含在热量里）。",
+ "hero": [
+  "beef",
+  "radish",
+  "broth"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "short-rib",
+      "牛小排边角肉，切 0.5 cm 薄片",
+      0.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "daikon",
+      "韩国白萝卜，去皮",
+      0.75,
+      "lb",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丝",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "海盐",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，切 1 寸段",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水：泡肉 1 杯 + 煮汤 5 杯",
+      6,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉泡冷水 10–15 分钟，冲洗擦干。萝卜切 1 寸见方、约 0.5 cm 厚的片放进锅里。",
+   "萝卜上加洋葱、牛肉、蒜、鱼露、盐、麻油和胡椒，大火炒到牛肉不再粉红；加 5 杯水煮 15–20 分钟到萝卜软，撇掉浮油。",
+   "盛碗，撒葱段。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "beef_trim",
+     227
+    ],
+    [
+     "daikon",
+     340
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "fish_sauce",
+     9
+    ],
+    [
+     "sesame_oil",
+     7
+    ],
+    [
+     "green_onion",
+     30
+    ]
+   ]
+  }
+ }
+}

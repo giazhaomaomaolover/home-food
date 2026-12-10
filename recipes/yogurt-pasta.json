@@ -1,0 +1,384 @@
+{
+ "id": "yogurt-pasta",
+ "zh": "酸奶意面配杏仁鸡肉碎",
+ "en": "Yogurt pasta with chicken & almonds",
+ "cuisine": "中东",
+ "type": "M",
+ "creator": "@chefkla",
+ "url": "https://www.instagram.com/chefkla/reel/DfxW9h0NV41/",
+ "src": "DfxW9h0NV41",
+ "base": 3,
+ "time": "约 25 分钟",
+ "blurb": "冷的蒜香柠檬酸奶拌热意面，上面铺烟熏红椒炒的鸡肉碎和杏仁。",
+ "basenote": "原文没写几人份：半盒意面配 8 oz 鸡肉按 3 人份算。",
+ "hero": [
+  "greek-yogurt-2",
+  "ground-chicken",
+  "almonds"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "酸奶意面",
+    [
+     [
+      "pasta-dry",
+      "意面（干）",
+      0.5,
+      "盒",
+      "grain",
+      "|约 227 g"
+     ],
+     [
+      "salt",
+      "盐（煮面用）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "greek-yogurt-2",
+      "原味希腊酸奶",
+      1,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "pasta-water",
+      "煮面水",
+      0.5,
+      "cup",
+      "other",
+      "x|⅓–½ cup"
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "杏仁鸡肉碎",
+    [
+     [
+      "olive-oil",
+      "橄榄油",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion-granules",
+      "洋葱粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "smoked-paprika",
+      "红椒粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ground-chicken",
+      "鸡肉碎",
+      8,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "smoked-paprika",
+      "烟熏红椒粉",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "almonds",
+      "杏仁片",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒、盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱，切细（可选）",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "大锅盐水烧开，意面煮到 al dente，留 ½ cup 面水后沥干。",
+   "大碗里把酸奶、蒜末、盐、调料和柠檬汁搅匀，分次加面水调稀。趁热放入意面拌匀备用。",
+   "平底锅中大火热橄榄油，下鸡肉碎和洋葱粉、蒜粉、黑胡椒、盐，炒 3–4 分钟，加生杏仁片再炒 7–10 分钟到上色，最后拌入烟熏红椒粉。",
+   "酸奶意面装盘，铺上鸡肉杏仁碎，撒葱花。"
+  ],
+  "nnote": "原文没写份数。按 3 人份约 630，按 2 人份约 950。3 tbsp 橄榄油按全部吃进去算。",
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "pasta_dry",
+     227
+    ],
+    [
+     "greek_yogurt_2",
+     245
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "olive_oil",
+     40.5
+    ],
+    [
+     "spices",
+     7
+    ],
+    [
+     "ground_chicken",
+     227
+    ],
+    [
+     "almonds",
+     27
+    ],
+    [
+     "green_onion",
+     10
+    ]
+   ],
+   "alt": {
+    "div": 2
+   }
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "意面",
+    "半盒 → 150 g",
+    "酱汁和鸡肉碎的比例更高，口味更足"
+   ],
+   [
+    "鸡肉",
+    "8 oz → 12 oz，选瘦鸡肉碎",
+    "蛋白质从约 27 g 提到约 40 g"
+   ],
+   [
+    "橄榄油",
+    "3 tbsp → 1 tbsp",
+    "不粘锅炒鸡肉碎够用，红椒和杏仁的香味照样出来"
+   ],
+   [
+    "杏仁",
+    "¼ cup → 2 tbsp",
+    ""
+   ],
+   [
+    "加蔬菜",
+    "+ 菠菜 150 g",
+    "最后拌进热意面里烫软"
+   ]
+  ],
+  "groups": [
+   [
+    "酸奶意面",
+    [
+     [
+      "pasta-dry",
+      "意面（干）",
+      150,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "greek-yogurt-2",
+      "原味希腊酸奶",
+      1,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "pasta-water",
+      "煮面水",
+      0.5,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      150,
+      "g",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "杏仁鸡肉碎",
+    [
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion-granules",
+      "洋葱粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ground-chicken",
+      "瘦鸡肉碎",
+      12,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "smoked-paprika",
+      "烟熏红椒粉",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "almonds",
+      "杏仁片",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱，切细",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "意面煮到 al dente，留 ½ cup 面水。关火前 30 秒放菠菜一起烫，沥干。",
+   "大碗里把酸奶、蒜末、盐和柠檬汁搅匀，加面水调稀，拌入意面和菠菜。",
+   "不粘锅中大火热 1 tbsp 橄榄油，炒鸡肉碎和洋葱粉 3–4 分钟，加杏仁片再炒 5–7 分钟上色，拌入烟熏红椒粉。",
+   "意面装盘，铺鸡肉杏仁碎，撒葱花。"
+  ],
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "pasta_dry",
+     150
+    ],
+    [
+     "greek_yogurt_2",
+     245
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "spinach",
+     150
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "spices",
+     7
+    ],
+    [
+     "ground_chicken",
+     340
+    ],
+    [
+     "almonds",
+     14
+    ],
+    [
+     "green_onion",
+     10
+    ]
+   ]
+  }
+ }
+}

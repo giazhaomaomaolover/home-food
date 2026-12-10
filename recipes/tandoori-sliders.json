@@ -1,0 +1,215 @@
+{
+ "id": "tandoori-sliders",
+ "zh": "坦都里鸡肉小汉堡",
+ "en": "Tandoori chicken sliders",
+ "cuisine": "印度",
+ "type": "M",
+ "creator": "@maryamzekria",
+ "url": "https://www.instagram.com/maryamzekria/reel/C9SaqnYpZWu/",
+ "src": "C9SaqnYpZWu",
+ "base": 4,
+ "time": "约 30 分钟",
+ "blurb": "鸡胸切小丁用酸奶和坦都里香料腌，煎到微焦，夹进刷了香菜黄油的小面包烤一下，配黄瓜、紫洋葱和青酱。",
+ "basenote": "原文没写面包数量和份数：按一盘 12 个小面包、4 人份（每人 3 个）。",
+ "hero": [
+  "chicken-breast",
+  "garam-masala",
+  "slider-bun"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "腌鸡",
+    [
+     [
+      "chicken-breast",
+      "鸡胸肉，切很小的丁",
+      2,
+      "块",
+      "meat",
+      "|约 500 g"
+     ],
+     [
+      "garam-masala",
+      "garam masala",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-powder",
+      "辣椒粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cumin",
+      "孜然粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "spice",
+      "盐、姜粉、蒜粉、洋葱粉、咖喱粉（可选）、姜黄各 1 tsp",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "yogurt",
+      "原味酸奶",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "oil",
+      "油",
+      1,
+      "tbsp",
+      "pantry",
+      "a|原文写“一点”"
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "paprika",
+      "红椒粉（代替红色素）",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "组装",
+    [
+     [
+      "slider-bun",
+      "小餐包",
+      12,
+      "个",
+      "grain",
+      "a"
+     ],
+     [
+      "butter",
+      "黄油（融化）",
+      2,
+      "tbsp",
+      "dairy",
+      "a"
+     ],
+     [
+      "cilantro",
+      "香菜碎",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      0.5,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "red-onion",
+      "紫洋葱",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "green-chutney",
+      "印度青酱 green chutney",
+      3,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 375°F（190°C）。",
+   "鸡丁加所有香料、酸奶、油、柠檬汁和红椒粉拌匀。",
+   "热锅把鸡肉炒到表面微焦，盛出。",
+   "融化黄油里加香菜，刷在小面包切面上。",
+   "每个面包放一勺鸡肉（想加芝士就现在放），盖上顶，表面再刷黄油。",
+   "烤 5–10 分钟到表面金黄。",
+   "掀开顶加黄瓜、紫洋葱和青酱。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "chicken_breast",
+     500
+    ],
+    [
+     "spices",
+     25
+    ],
+    [
+     "plain_yogurt",
+     80
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "lemon_juice",
+     20
+    ],
+    [
+     "slider_bun",
+     336
+    ],
+    [
+     "butter",
+     28
+    ],
+    [
+     "cucumber",
+     100
+    ],
+    [
+     "red_onion",
+     60
+    ],
+    [
+     "green_chutney",
+     45
+    ]
+   ]
+  }
+ }
+}

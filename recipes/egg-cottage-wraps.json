@@ -1,0 +1,113 @@
+{
+ "id": "egg-cottage-wraps",
+ "zh": "备餐蛋饼卷",
+ "en": "Meal-prep egg wraps",
+ "cuisine": "美式",
+ "type": "B",
+ "creator": "@mad_about_food",
+ "url": "https://www.instagram.com/mad_about_food/reel/DEZ-dNDu_4Y/",
+ "src": "DEZ-dNDu_4Y",
+ "base": 6,
+ "time": "约 35 分钟",
+ "blurb": "鸡蛋和茅屋奶酪打匀烤成一大片，切块包进 lavash 薄饼加奶酪煎脆，可以冷冻备餐。",
+ "hero": [
+  "egg",
+  "cottage-cheese",
+  "lavash"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "烤蛋",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      9,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "cottage-cheese",
+      "茅屋奶酪",
+      2,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒、蒜粉",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "卷饼",
+    [
+     [
+      "lavash",
+      "lavash 薄饼",
+      6,
+      "张",
+      "grain",
+      ""
+     ],
+     [
+      "cheddar",
+      "奶酪",
+      6,
+      "片",
+      "dairy",
+      "a"
+     ],
+     [
+      "cooking-spray",
+      "少许油",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 350°F（175°C），9×13 寸烤盘抹油。",
+   "鸡蛋、茅屋奶酪、盐、黑胡椒和蒜粉用料理机打匀，倒进烤盘烤 20 分钟。",
+   "切成 6 块长方形。",
+   "每块放在 lavash 上加奶酪包好，封口朝下放进抹了少许油的锅里煎到奶酪融化，翻面煎上色。",
+   "复热：微波炉盖湿厨房纸转 1 分 30 秒，再用空气炸锅 375°F（190°C）烤几分钟让外皮变脆。"
+  ],
+  "nnote": "每卷约 380 kcal、蛋白质约 26 g。",
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "egg",
+     450
+    ],
+    [
+     "cottage_cheese",
+     452
+    ],
+    [
+     "lavash",
+     270
+    ],
+    [
+     "cheddar",
+     120
+    ],
+    [
+     "oil",
+     6
+    ]
+   ]
+  }
+ }
+}

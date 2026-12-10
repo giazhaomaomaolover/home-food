@@ -1,0 +1,171 @@
+{
+ "id": "freezer-breakfast-sandwiches",
+ "zh": "冷冻备餐早餐汉堡",
+ "en": "Freezer breakfast sandwiches",
+ "cuisine": "美式",
+ "type": "B",
+ "creator": "@moribyan",
+ "url": "https://moribyan.com/freezer-breakfast-sandwiches/",
+ "src": "C6T833SuXAG",
+ "base": 5,
+ "time": "约 1 小时",
+ "blurb": "牛肉和火鸡肉末加鼠尾草、百里香调成早餐肠饼，夹煎蛋和芝士进英式松饼，包好冷冻，早上微波 90 秒。",
+ "basenote": "作者网站食谱，做 5 个，冷冻可放 3–4 个月。",
+ "hero": [
+  "egg",
+  "muffin",
+  "sausage"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "肠饼",
+    [
+     [
+      "ground-beef",
+      "牛肉末（85/15）",
+      0.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "ground-turkey",
+      "火鸡肉末",
+      0.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "brown-sugar",
+      "红糖",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thyme",
+      "百里香、鼠尾草、红椒粉各 1 小匙",
+      3,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉、洋葱粉、黑胡椒各 ½ 小匙",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "butter",
+      "黄油",
+      1,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "egg",
+      "大鸡蛋",
+      5,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "cheddar",
+      "切达或美式芝士片",
+      5,
+      "片",
+      "dairy",
+      ""
+     ],
+     [
+      "english-muffin",
+      "英式松饼，切开抹黄油烤",
+      5,
+      "个",
+      "grain",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "肉末和调料拌匀，分 5 份压成比松饼稍大的薄饼。",
+   "平底锅中火化油和黄油，分批每面煎 3–4 分钟到熟。",
+   "松饼切开，350°F 烤 6–8 分钟到金黄。",
+   "鸡蛋在抹了油的锅里煎（有蛋圈可以煎成圆形），撒盐胡椒，盖盖焖到凝固。",
+   "组合：底层松饼、芝士、肠饼、蛋、上层松饼。",
+   "每个用三明治纸包好装袋冷冻。吃时连纸微波约 90 秒到热透芝士化。"
+  ],
+  "calc": {
+   "div": 5,
+   "items": [
+    [
+     "ground_beef_85",
+     227
+    ],
+    [
+     "ground_turkey_93",
+     227
+    ],
+    [
+     "brown_sugar",
+     12
+    ],
+    [
+     "spices",
+     8
+    ],
+    [
+     "olive_oil",
+     14
+    ],
+    [
+     "butter",
+     24
+    ],
+    [
+     "egg",
+     250
+    ],
+    [
+     "cheddar",
+     100
+    ],
+    [
+     "english_muffin",
+     285
+    ]
+   ]
+  },
+  "nnote": "含烤松饼抹的约 10 g 黄油。"
+ }
+}

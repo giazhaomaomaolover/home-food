@@ -1,0 +1,208 @@
+{
+ "id": "shrimp-hand-rolls",
+ "zh": "虾仁手卷寿司",
+ "en": "Shrimp hand rolls",
+ "cuisine": "日式",
+ "type": "M",
+ "creator": "@taylorjackzen",
+ "url": "https://www.instagram.com/taylorjackzen/reel/C9ND7weRf_k/",
+ "src": "C9ND7weRf_k",
+ "base": 4,
+ "time": "约 40 分钟",
+ "blurb": "半张海苔放寿司饭、黄瓜、牛油果和蛋黄酱拌虾仁，卷成甜筒形，挤是拉差蛋黄酱。",
+ "basenote": "原文写 1 cup 寿司米，按生米算（够卷 20 个）；1 lb 虾按 4 人份，每人约 5 个。",
+ "hero": [
+  "shrimp",
+  "nori",
+  "avocado"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "手卷",
+    [
+     [
+      "nori",
+      "海苔，对半切",
+      1,
+      "包",
+      "pantry",
+      "|约 10 张"
+     ],
+     [
+      "rice",
+      "寿司米（生）",
+      1,
+      "cup",
+      "grain",
+      "a"
+     ],
+     [
+      "rice-vinegar",
+      "寿司醋",
+      2,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "shrimp",
+      "虾仁（去壳去肠）",
+      1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "kewpie",
+      "丘比蛋黄酱",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱末",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜，切丝",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果，切片",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "sprouts",
+      "芽菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "是拉差蛋黄酱",
+    [
+     [
+      "kewpie",
+      "丘比蛋黄酱",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "寿司米煮好拌寿司醋放凉。冷冻虾先解冻。",
+   "平底锅中大火热香油，虾撒盐每面煎 2–3 分钟到变红，切小块。",
+   "虾加蛋黄酱、米醋、葱末和芝麻拌匀。",
+   "海苔对半切，黄瓜切丝，牛油果切片。",
+   "海苔亮面朝下、长边对着自己，在下半部铺一点米饭，留边。",
+   "放黄瓜、牛油果和一勺虾，加芽菜。",
+   "从左下角开始卷成甜筒形，边缘用几粒米饭粘住。",
+   "蛋黄酱和是拉差拌匀挤在手卷上，撒芝麻。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "rice_dry",
+     200
+    ],
+    [
+     "sugar",
+     8
+    ],
+    [
+     "shrimp_raw",
+     454
+    ],
+    [
+     "sesame_oil",
+     13.5
+    ],
+    [
+     "kewpie",
+     63
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "sesame_seeds",
+     5
+    ],
+    [
+     "cucumber",
+     250
+    ],
+    [
+     "avocado",
+     150
+    ],
+    [
+     "bean_sprouts",
+     40
+    ],
+    [
+     "nori",
+     25
+    ],
+    [
+     "gochujang",
+     17
+    ]
+   ]
+  }
+ }
+}

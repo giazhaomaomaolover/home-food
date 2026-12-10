@@ -1,0 +1,167 @@
+{
+ "id": "honey-chipotle-quesadillas",
+ "zh": "蜂蜜烟熏辣椒鸡肉芝士饼",
+ "en": "Honey chipotle chicken quesadillas",
+ "cuisine": "墨西哥",
+ "type": "M",
+ "creator": "@fairfiteats",
+ "url": "https://www.instagram.com/fairfiteats/reel/C82RVDsghAZ/",
+ "src": "C82RVDsghAZ",
+ "base": 6,
+ "time": "约 35 分钟",
+ "blurb": "茅屋芝士和恩奇拉达酱、烟熏辣椒、蜂蜜打成酱拌鸡肉，夹脱脂马苏里拉，高蛋白版芝士饼。",
+ "basenote": "做 6 个，每人 1 个。原文食材表漏了鸡肉，我按作者标的每个 60 g 蛋白质反推，约 1½ lb 鸡胸。原文只有食材，步骤是我按常规做法整理的。",
+ "hero": [
+  "chicken-breast",
+  "chipotle",
+  "tortilla"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡肉",
+    [
+     [
+      "chicken-breast",
+      "鸡胸肉",
+      1.5,
+      "lb",
+      "meat",
+      "a"
+     ],
+     [
+      "garlic-salt",
+      "蒜盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "onion-powder",
+      "洋葱粉",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "smoked-paprika",
+      "烟熏红椒粉",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "酱",
+    [
+     [
+      "cottage-cheese",
+      "茅屋芝士",
+      1.5,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "enchilada-sauce",
+      "红色恩奇拉达酱",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "chipotle",
+      "罐头烟熏辣椒 chipotle in adobo",
+      1,
+      "罐",
+      "pantry",
+      "|约 7 oz，怕辣先放一半"
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "组装",
+    [
+     [
+      "mozzarella",
+      "脱脂马苏里拉碎",
+      4,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "tortilla",
+      "低卡墨西哥饼",
+      6,
+      "张",
+      "grain",
+      ""
+     ],
+     [
+      "cilantro",
+      "香菜（可选）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡胸撒蒜盐、洋葱粉和烟熏红椒粉，烤或空气炸熟，撕成丝。",
+   "茅屋芝士、恩奇拉达酱、烟熏辣椒和蜂蜜用料理机打成顺滑的酱。",
+   "鸡丝拌入酱里。",
+   "饼皮一半铺马苏里拉，放鸡肉和香菜，再撒一层芝士，对折。",
+   "平底锅中火每面煎 2–3 分钟到金黄、芝士化开（或空气炸 400°F 约 6 分钟），切块。"
+  ],
+  "nnote": "作者标的是每个 375 kcal / 60 g 蛋白。我加上补的鸡胸算出来略高一点。",
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "chicken_breast",
+     680
+    ],
+    [
+     "cottage_cheese",
+     340
+    ],
+    [
+     "enchilada_sauce",
+     120
+    ],
+    [
+     "chipotle_adobo",
+     198
+    ],
+    [
+     "honey",
+     42
+    ],
+    [
+     "mozzarella_ff",
+     448
+    ],
+    [
+     "tortilla_lowcal",
+     270
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "yogurt-cheesecake",
+ "zh": "希腊酸奶低卡“芝士蛋糕”",
+ "en": "80-calorie cheesecake dupe",
+ "cuisine": "烘焙",
+ "type": "D",
+ "bakery": true,
+ "creator": "@wholebody_pilates",
+ "url": "https://www.instagram.com/wholebody_pilates/reel/C7kCHQXPD3y/",
+ "src": "C7kCHQXPD3y",
+ "base": 8,
+ "time": "约 55 分钟",
+ "blurb": "只用希腊酸奶、鸡蛋、玉米淀粉和代糖，吐司模烤出像芝士蛋糕的口感，一块约 80 kcal。",
+ "basenote": "一个吐司模切 8 块。",
+ "hero": [
+  "greek-yogurt",
+  "egg",
+  "cornstarch"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "greek-yogurt",
+      "希腊酸奶",
+      1.5,
+      "cup",
+      "dairy",
+      "a|按 2% 算"
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "cornstarch",
+      "玉米淀粉",
+      5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "vanilla",
+      "纯香草精",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "monkfruit",
+      "代糖（原文用罗汉果糖）",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "berries",
+      "新鲜莓果（装饰）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "希腊酸奶和鸡蛋搅匀。",
+   "加入玉米淀粉、香草精和代糖拌匀。",
+   "倒进吐司模，325°F（165°C）烤 40–50 分钟；看烤箱，可能要 350°F。",
+   "放凉，铺新鲜莓果。"
+  ],
+  "nnote": "烘焙甜点，不套 650 规则。作者说每块 80 kcal，我按 2% 希腊酸奶算约 90；用 0% 的就是 80 左右。",
+  "calc": {
+   "div": 8,
+   "items": [
+    [
+     "greek_yogurt_2",
+     340
+    ],
+    [
+     "egg",
+     200
+    ],
+    [
+     "cornstarch",
+     40
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "id": "butternut-gnocchi",
+ "zh": "南瓜奶油香肠意式团子",
+ "en": "Butternut squash gnocchi",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@revolve",
+ "url": "https://www.instagram.com/revolve/reel/DB4sTyQT_Rv/",
+ "src": "DB4sTyQT_Rv",
+ "base": 4,
+ "time": "约 50 分钟",
+ "blurb": "烤南瓜、洋葱和整颗蒜打成泥，和意式香肠、奶油、鼠尾草一起煮 gnocchi。",
+ "basenote": "原文没写份数：按 4 人份；南瓜泥只用约 1½ cup，剩下的留着。",
+ "hero": [
+  "butternut",
+  "gnocchi",
+  "italian-sausage"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "南瓜泥",
+    [
+     [
+      "butternut",
+      "南瓜 butternut squash，去皮切块",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱（小）",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "整颗蒜",
+      1,
+      "头",
+      "veg",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1.5,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "主料",
+    [
+     [
+      "italian-sausage",
+      "意式香肠",
+      12,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "gnocchi",
+      "gnocchi 意式团子",
+      16,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      2,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "stock",
+      "鸡高汤",
+      0.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      1,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "sage",
+      "新鲜鼠尾草",
+      0.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "thyme",
+      "新鲜百里香",
+      0.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油（煎香肠）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "parmesan",
+      "帕尔玛干酪",
+      4,
+      "tbsp",
+      "dairy",
+      "a|每人约 1 tbsp"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 425°F（220°C）。南瓜去皮切块（另一半留着），洋葱粗切，整颗蒜切掉顶部，放烤盘淋橄榄油、撒盐和胡椒拌匀，烤 30 分钟到南瓜软。",
+   "烤好的南瓜、洋葱和挤出来的蒜放进料理机打成泥。",
+   "大平底锅中大火热油，香肠切段煎 5 分钟到熟透上色，加 gnocchi 和蒜末再煎 1 分钟。",
+   "倒入高汤和奶油，煮开后盖盖中火焖 5 分钟。",
+   "开盖拌匀，加约 1½ cup 南瓜泥（剩下的留着），撒黑胡椒、鼠尾草和百里香。装盘撒帕尔玛和香草。"
+  ],
+  "nnote": "香肠和 1 cup 淡奶油是热量大头。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "butternut",
+     300
+    ],
+    [
+     "onion",
+     60
+    ],
+    [
+     "garlic",
+     24
+    ],
+    [
+     "olive_oil",
+     12
+    ],
+    [
+     "italian_sausage",
+     340
+    ],
+    [
+     "gnocchi",
+     454
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "chicken_stock",
+     180
+    ],
+    [
+     "heavy_cream",
+     238
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "parmesan",
+     20
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "香肠",
+    "意式猪肉香肠 → 意式鸡肉香肠",
+    "茴香和香草调味一样，口味很接近"
+   ],
+   [
+    "奶油",
+    "1 cup → ⅓ cup，高汤加到 1¼ cup",
+    "南瓜泥本身就很绵滑"
+   ],
+   [
+    "gnocchi",
+    "16 oz → 12 oz",
+    ""
+   ],
+   [
+    "加蔬菜",
+    "+ 菠菜 150 g",
+    "最后拌进去"
+   ]
+  ],
+  "groups": [
+   [
+    "南瓜泥",
+    [
+     [
+      "butternut",
+      "南瓜 butternut squash，去皮切块",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱（小）",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "整颗蒜",
+      1,
+      "头",
+      "veg",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1.5,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "主料",
+    [
+     [
+      "italian-sausage",
+      "意式鸡肉香肠",
+      12,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "gnocchi",
+      "gnocchi",
+      12,
+      "oz",
+      "grain",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      2,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "stock",
+      "鸡高汤",
+      1.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      0.33,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      150,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "sage",
+      "鼠尾草",
+      0.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "thyme",
+      "百里香",
+      0.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "parmesan",
+      "帕尔玛干酪",
+      2,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "同原版烤南瓜、洋葱和蒜，打成泥。",
+   "1 tsp 油煎鸡肉香肠 5 分钟，加 gnocchi 和蒜煎 1 分钟。",
+   "倒入高汤和奶油，盖盖焖 5 分钟。",
+   "拌入 1½ cup 南瓜泥和菠菜，撒香草，少量帕尔玛。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "butternut",
+     300
+    ],
+    [
+     "onion",
+     60
+    ],
+    [
+     "garlic",
+     24
+    ],
+    [
+     "olive_oil",
+     12
+    ],
+    [
+     "chicken_sausage",
+     340
+    ],
+    [
+     "gnocchi",
+     340
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "chicken_stock",
+     300
+    ],
+    [
+     "heavy_cream",
+     80
+    ],
+    [
+     "spinach",
+     150
+    ],
+    [
+     "olive_oil",
+     4.5
+    ],
+    [
+     "parmesan",
+     10
+    ]
+   ]
+  }
+ }
+}

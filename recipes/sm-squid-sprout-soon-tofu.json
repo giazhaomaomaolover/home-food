@@ -1,0 +1,171 @@
+{
+ "id": "sm-squid-sprout-soon-tofu",
+ "zh": "鱿鱼豆芽嫩豆腐锅",
+ "en": "Squid and soybean sprout soon tofu (오징어 콩나물 순두부)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-squid-sprout-soon-tofu",
+ "base": 1,
+ "time": "30–40 分钟",
+ "blurb": "鱿鱼块、黄豆芽和蔬菜在辣汤里煮 10–15 分钟，再分三次下嫩豆腐。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 101–103 页（从 Sohn-mat 网站整理）。一锅一人份，不含米饭。",
+ "hero": [
+  "tofu",
+  "squid",
+  "sprouts"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "beef-broth",
+      "牛肉高汤（自制或买的）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi，按口味增减）",
+      2,
+      "tbsp",
+      "pantry",
+      "|书里的基础酱：粗辣椒粉、蒜、盐等调成，可用 1:1 韩式辣椒粉 + 蒜泥代替"
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "squid",
+      "鱿鱼，洗净切小块",
+      0.5,
+      "cup",
+      "meat",
+      ""
+     ],
+     [
+      "mixed-veg",
+      "综合蔬菜（西葫芦、洋葱、蘑菇、白萝卜）",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soybean-sprouts",
+      "黄豆芽，洗净",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soft-tofu",
+      "特嫩豆腐（11 oz 一盒）",
+      1,
+      "盒",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（收尾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "小鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "小砂锅大火，一半高汤加辣椒酱和蒜泥，大滚约 5 分钟。",
+   "放鱿鱼、蔬菜、豆芽和剩下的高汤，滚 10–15 分钟到菜软。",
+   "分三次下豆腐：先放半盒豆腐和剩下的高汤，用勺子划成大块，沿锅底轻轻推；撇掉浮沫。滚起来后放 ¼ 盒，再滚起来放最后 ¼ 盒。",
+   "大火滚到锅中心冒大泡，约 10 分钟。淋一点麻油、撒葱花，打一个蛋别搅，等蛋白凝固，连锅垫着上桌配饭。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "beef_broth",
+     240
+    ],
+    [
+     "dadaegi",
+     34
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "soft_tofu",
+     312
+    ],
+    [
+     "sesame_oil",
+     4
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "egg",
+     44
+    ],
+    [
+     "squid",
+     60
+    ],
+    [
+     "zucchini",
+     20
+    ],
+    [
+     "onion",
+     15
+    ],
+    [
+     "mushroom",
+     10
+    ],
+    [
+     "daikon",
+     15
+    ],
+    [
+     "bean_sprouts",
+     35
+    ]
+   ]
+  }
+ }
+}

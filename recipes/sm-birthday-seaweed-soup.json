@@ -1,0 +1,122 @@
+{
+ "id": "sm-birthday-seaweed-soup",
+ "zh": "牛肉海带汤（生日汤）",
+ "en": "Birthday seaweed soup (미역국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-birthday-seaweed-soup",
+ "base": 7,
+ "time": "45–55 分钟 + 泡发",
+ "blurb": "盐渍海带泡软冲洗，和牛肉末、蒜、鱼露、麻油先煮到水快收干，再分两次加水煮到海带软。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 321–322 页（从 Sohn-mat 网站整理）。原书 6–8 人份，按 7 人算。配米饭（不含在热量里）。",
+ "hero": [
+  "seaweed",
+  "beef",
+  "broth"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "wakame",
+      "盐渍海带（两包各 10 oz）",
+      20,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "ground-beef",
+      "牛肉末",
+      0.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "海盐（按口味加）",
+      2.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水：1 杯 + 8 杯 + 7 杯（另备泡海带的水）",
+      16,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "盐渍海带用大碗水泡约 1 小时，冲洗。",
+   "海带、牛肉末、蒜、鱼露、麻油、盐、胡椒和第一份 1 杯水下锅大火煮约 10 分钟，到水差不多收干。",
+   "加 8 杯水煮 10 分钟，再加 7 杯水煮 20–30 分钟到海带软；尝味调盐，配饭。"
+  ],
+  "calc": {
+   "div": 7,
+   "items": [
+    [
+     "wakame_salted",
+     567
+    ],
+    [
+     "ground_beef_85",
+     227
+    ],
+    [
+     "garlic",
+     23
+    ],
+    [
+     "fish_sauce",
+     36
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ]
+  }
+ }
+}

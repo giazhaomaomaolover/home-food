@@ -1,0 +1,375 @@
+{
+ "id": "buffalo-chicken",
+ "zh": "脆皮水牛城辣鸡配快手酸黄瓜",
+ "en": "Crispy buffalo chicken with quick pickles",
+ "cuisine": "美式",
+ "type": "M",
+ "creator": "@donaldo_cooks",
+ "url": "https://www.instagram.com/donaldo_cooks/reel/DEhqi96JwGe/",
+ "src": "DEhqi96JwGe",
+ "base": 3,
+ "time": "约 30 分钟 + 腌 1 小时",
+ "blurb": "鸡肉裹玉米片空气炸，淋黄油辣酱加蒜香蘸酱做的水牛城酱，配自己腌的酸黄瓜。",
+ "basenote": "原文没写鸡肉用量：按 1½ lb 鸡腿或鸡胸、3 人份算。",
+ "hero": [
+  "chicken-thigh",
+  "hot-sauce",
+  "cucumber"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "空气炸鸡",
+    [
+     [
+      "chicken-thigh",
+      "鸡腿肉或鸡胸",
+      1.5,
+      "lb",
+      "meat",
+      "a"
+     ],
+     [
+      "flour",
+      "面粉",
+      0.33,
+      "cup",
+      "pantry",
+      "a"
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      1,
+      "个",
+      "meat",
+      "a"
+     ],
+     [
+      "corn-flakes",
+      "玉米片（压碎）",
+      3,
+      "cup",
+      "grain",
+      "a|约 90 g"
+     ],
+     [
+      "cooking-spray",
+      "喷油",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "水牛城酱",
+    [
+     [
+      "butter",
+      "无盐黄油",
+      3,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "hot-sauce",
+      "0 卡辣酱",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-dip",
+      "Toom 蒜香蘸酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "快手酸黄瓜",
+    [
+     [
+      "cucumber",
+      "黄瓜，切片",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "vinegar",
+      "醋",
+      1,
+      "cup",
+      "pantry",
+      "a"
+     ],
+     [
+      "water",
+      "水",
+      1,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "cup",
+      "pantry",
+      "|大部分留在腌汁里"
+     ],
+     [
+      "herbs",
+      "喜欢的调料",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡肉先裹面粉，再裹蛋液，最后裹压碎的玉米片。",
+   "放进空气炸锅喷一层油，385°F（约 195°C）炸 16 分钟，中心温度到 165°F（74°C）。",
+   "锅里放黄油、辣酱和 1 tbsp 蒜香蘸酱，加热搅到顺滑浓稠，淋在鸡肉上。",
+   "黄瓜切片配调料；水和醋 1:1 加糖加热到糖化开（别煮滚），倒在黄瓜上至少腌 1 小时。",
+   "想更香可以再蘸一点蒜香蘸酱。"
+  ],
+  "nnote": "酸黄瓜的糖按每人吃进约 10 g 算。",
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "thigh_skinless",
+     680
+    ],
+    [
+     "flour",
+     40
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "corn_flakes",
+     90
+    ],
+    [
+     "oil",
+     6
+    ],
+    [
+     "butter",
+     42
+    ],
+    [
+     "garlic_dip",
+     15
+    ],
+    [
+     "cucumber",
+     300
+    ],
+    [
+     "sugar",
+     30
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "黄油",
+    "3 tbsp → 1 tbsp",
+    "辣酱本身 0 卡，酸辣味不变，只是没那么浓"
+   ],
+   [
+    "鸡肉",
+    "每人约 225 g → 170 g，用鸡胸",
+    ""
+   ],
+   [
+    "玉米片",
+    "3 cup → 2 cup",
+    "薄裹一层也够脆"
+   ],
+   [
+    "加蔬菜",
+    "+ 西芹、胡萝卜条各一把",
+    "水牛城鸡翅的经典配菜"
+   ]
+  ],
+  "groups": [
+   [
+    "空气炸鸡",
+    [
+     [
+      "chicken-breast",
+      "鸡胸",
+      1.1,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "flour",
+      "面粉",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "corn-flakes",
+      "玉米片（压碎）",
+      2,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "cooking-spray",
+      "喷油",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "水牛城酱",
+    [
+     [
+      "butter",
+      "无盐黄油",
+      1,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "hot-sauce",
+      "0 卡辣酱",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-dip",
+      "Toom 蒜香蘸酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配菜",
+    [
+     [
+      "cucumber",
+      "快手酸黄瓜",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜条",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "celery",
+      "西芹条",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡胸切条，依次裹面粉、蛋液和玉米片。",
+   "空气炸锅喷油，195°C 炸 14–16 分钟。",
+   "黄油、辣酱和蒜香蘸酱加热成酱，淋在鸡肉上。",
+   "配酸黄瓜、胡萝卜和西芹条。"
+  ],
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "chicken_breast",
+     500
+    ],
+    [
+     "flour",
+     30
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "corn_flakes",
+     60
+    ],
+    [
+     "oil",
+     6
+    ],
+    [
+     "butter",
+     14
+    ],
+    [
+     "garlic_dip",
+     15
+    ],
+    [
+     "cucumber",
+     300
+    ],
+    [
+     "sugar",
+     30
+    ],
+    [
+     "carrot",
+     120
+    ],
+    [
+     "zucchini",
+     80
+    ]
+   ]
+  }
+ }
+}

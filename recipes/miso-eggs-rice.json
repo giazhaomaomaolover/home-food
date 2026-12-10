@@ -1,0 +1,172 @@
+{
+ "id": "miso-eggs-rice",
+ "zh": "味噌炒蛋拌饭",
+ "en": "Miso scrambled eggs on furikake rice",
+ "cuisine": "日式",
+ "type": "B",
+ "creator": "@nomtasticfoods",
+ "url": "https://www.instagram.com/nomtasticfoods/reel/DchcX4Ev7pK/",
+ "src": "DchcX4Ev7pK",
+ "base": 2,
+ "time": "约 10 分钟",
+ "blurb": "蛋液里加一点味噌和糖，用香油小火炒嫩，铺在撒了香松的米饭上。",
+ "basenote": "4 个蛋按 2 人份算。",
+ "hero": [
+  "egg",
+  "miso",
+  "rice"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "炒蛋",
+    [
+     [
+      "egg",
+      "鸡蛋（大）",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "miso",
+      "白味噌",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      2,
+      "tsp",
+      "other",
+      "x"
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "米饭与配料",
+    [
+     [
+      "rice",
+      "白米（生）",
+      120,
+      "g",
+      "grain",
+      "a|原文说配米饭；每人 60 g ≈ 熟饭 1 碗"
+     ],
+     [
+      "furikake",
+      "日式香松 furikake",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱，切花",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "shichimi",
+      "七味粉",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "laver",
+      "烤海苔，切丝",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "黑芝麻",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡蛋打进碗里，加糖搅匀。",
+   "小碗里把味噌和水调开，倒进蛋液再搅匀。",
+   "锅里放香油，小火倒入蛋液。",
+   "像平常一样炒，蛋刚刚凝固就离火，保持嫩滑。",
+   "米饭撒香松，铺上炒蛋，撒七味粉、黑芝麻、葱花，放上海苔丝。"
+  ],
+  "nnote": "含一碗饭。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "egg",
+     200
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "miso",
+     12
+    ],
+    [
+     "sesame_oil",
+     9
+    ],
+    [
+     "furikake",
+     6
+    ],
+    [
+     "green_onion",
+     10
+    ],
+    [
+     "nori",
+     2
+    ],
+    [
+     "sesame_seeds",
+     3
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ }
+}

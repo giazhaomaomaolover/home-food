@@ -1,0 +1,158 @@
+{
+ "id": "silky-egg-shrimp-rice",
+ "zh": "滑蛋虾仁饭",
+ "en": "Cantonese silky egg & shrimp rice",
+ "cuisine": "粤菜",
+ "type": "M",
+ "creator": "@daigasikfaan",
+ "url": "https://daigasikfaan.co/cantonese-silky-scrambled-eggs-shrimp/",
+ "src": "DCja3-eshke",
+ "base": 2,
+ "time": "约 15 分钟",
+ "blurb": "蛋液加鸡粉、白胡椒和生粉水，虾仁先炒熟拌进蛋液，大火推到半凝固就出锅，盖在饭上。",
+ "basenote": "作者网站食谱，2 人份。原文没写油和米饭的量，按每人一碗饭、共 1 汤匙油算。",
+ "hero": [
+  "egg",
+  "shrimp",
+  "rice"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "蛋液",
+    [
+     [
+      "egg",
+      "鸡蛋，打散",
+      3,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "chicken-powder",
+      "鸡粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cornstarch",
+      "生粉 + 1 小匙水",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "white-pepper",
+      "白胡椒粉",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，葱白葱绿分开切",
+      2,
+      "根",
+      "veg",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "虾",
+    [
+     [
+      "shrimp",
+      "虾仁，去肠，背上划开",
+      100,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cornstarch",
+      "生粉和白胡椒（腌虾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "oil",
+      "油",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "rice",
+      "白饭",
+      2,
+      "碗",
+      "grain",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "蛋液里加鸡粉、白胡椒、生粉水和葱绿拌匀。",
+   "虾擦干，背上划开，用盐、白胡椒和一点生粉抓匀。",
+   "中大火热油，虾和葱白炒到刚熟，盛出拌进蛋液。",
+   "转大火，需要就再补一点油，倒入蛋液，约 5 秒后用铲子从边缘往中间推，让生蛋液流到空位。",
+   "推到柔滑半凝固马上出锅，盖在热饭上。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "egg",
+     150
+    ],
+    [
+     "spices",
+     3
+    ],
+    [
+     "cornstarch",
+     6
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "shrimp_raw",
+     100
+    ],
+    [
+     "oil",
+     14
+    ],
+    [
+     "rice_cooked",
+     400
+    ]
+   ]
+  }
+ }
+}

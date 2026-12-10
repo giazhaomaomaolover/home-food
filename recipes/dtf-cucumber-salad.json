@@ -1,0 +1,128 @@
+{
+ "id": "dtf-cucumber-salad",
+ "zh": "鼎泰丰风味凉拌黄瓜",
+ "en": "Din Tai Fung–style cucumber salad",
+ "cuisine": "台湾",
+ "type": "S",
+ "creator": "@cj.eats_",
+ "url": "https://cjeatsrecipes.com/din-tai-fung-cucumber-salad/",
+ "src": "C8FKTCfJODN",
+ "base": 4,
+ "time": "约 40 分钟",
+ "blurb": "黄瓜切段先用盐杀水，冲洗擦干，拌酱油、米醋、糖、蒜、辣油和麻油，冷藏入味。",
+ "basenote": "作者网站食谱，4 人份配菜。",
+ "hero": [
+  "cucumber",
+  "garlic",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "cucumber",
+      "英国黄瓜或小黄瓜",
+      1,
+      "lb",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "海盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "低钠酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，磨泥",
+      2,
+      "瓣",
+      "veg",
+      "a"
+     ],
+     [
+      "chili-oil",
+      "辣油（或辣椒碎）",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "黄瓜切成约 1 cm 厚的段（或拍开），撒盐拌匀放 20–30 分钟杀水。",
+   "酱油、米醋、糖、蒜、辣油和麻油搅到糖化开。",
+   "黄瓜冷水冲掉盐，擦干，倒入酱汁拌匀。",
+   "至少腌 20 分钟，最好 2 小时，冷着吃。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "cucumber",
+     454
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "chili_oil",
+     4.5
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ]
+  },
+  "nnote": "配菜，不套 650 规则。"
+ }
+}

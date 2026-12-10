@@ -1,0 +1,185 @@
+{
+ "id": "chicken-dahl",
+ "zh": "烤鸡胸配椰香扁豆糊",
+ "en": "Grilled chicken with dahl & veggies",
+ "cuisine": "印度",
+ "type": "M",
+ "creator": "@wernou",
+ "url": "https://www.instagram.com/wernou/p/BtZHf7VlVMB/",
+ "src": "BtZHf7VlVMB",
+ "base": 2,
+ "time": "约 35 分钟",
+ "blurb": "红扁豆和番茄、咖喱粉、姜黄煮成浓稠的 dahl，加一点椰奶，配烤鸡胸和蔬菜。",
+ "basenote": "原文只写了 dahl 的做法、没有用量：按 2 人份、红扁豆 120 g、鸡胸 300 g 整理；鸡肉和蔬菜的做法是我补的。",
+ "hero": [
+  "red-lentils",
+  "chicken-breast",
+  "coconut-milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "Dahl",
+    [
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion",
+      "洋葱，切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      2,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "turmeric",
+      "姜黄粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "curry-powder",
+      "咖喱粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-powder",
+      "辣椒粉",
+      null,
+      "",
+      "pantry",
+      "|一点"
+     ],
+     [
+      "tomato",
+      "番茄，去皮切丁",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "red-lentils",
+      "红扁豆（干）",
+      120,
+      "g",
+      "grain",
+      "a"
+     ],
+     [
+      "coconut-milk",
+      "椰奶",
+      3,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "鸡肉和蔬菜",
+    [
+     [
+      "chicken-breast",
+      "鸡胸肉",
+      300,
+      "g",
+      "meat",
+      "a"
+     ],
+     [
+      "broccoli",
+      "西兰花或其他蔬菜",
+      300,
+      "g",
+      "veg",
+      "a"
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "红扁豆洗净，加 2½ 倍水煮 15 分钟到软烂（原文用的是提前煮好的）。",
+   "锅里放橄榄油，洋葱丁和蒜炒到微焦，加姜黄、咖喱粉和一点辣椒粉炒香。",
+   "加番茄丁煮 15 分钟到软。",
+   "倒入煮好的扁豆、椰奶、盐和胡椒，再煮 5 分钟让味道融合。",
+   "鸡胸撒盐胡椒，平底锅或烤架每面 5–6 分钟到熟；蔬菜烤或焯熟，和 dahl 一起装盘。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "olive_oil",
+     18
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "spices",
+     4
+    ],
+    [
+     "tomato",
+     240
+    ],
+    [
+     "red_lentils_dry",
+     120
+    ],
+    [
+     "coconut_milk_full",
+     45
+    ],
+    [
+     "chicken_breast",
+     300
+    ],
+    [
+     "broccoli",
+     300
+    ]
+   ]
+  }
+ }
+}

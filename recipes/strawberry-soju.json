@@ -1,0 +1,116 @@
+{
+ "id": "strawberry-soju",
+ "zh": "草莓烧酒气泡鸡尾酒",
+ "en": "Strawberry soju cocktail",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@amandamaehome",
+ "url": "https://www.instagram.com/amandamaehome/reel/C_HIoxLSFYI/",
+ "src": "C_HIoxLSFYI",
+ "base": 1,
+ "time": "约 5 分钟",
+ "blurb": "杯口沾冻干草莓糖，加冰倒草莓烧酒，用莓果气泡柠檬水补满，放新鲜草莓。",
+ "basenote": "气泡柠檬水原文没写量，按 4 oz 算。含酒精。",
+ "hero": [
+  "soju",
+  "strawberry",
+  "lemonade"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "soju",
+      "草莓味烧酒",
+      4,
+      "oz",
+      "pantry",
+      ""
+     ],
+     [
+      "lemonade",
+      "莓果气泡柠檬水",
+      4,
+      "oz",
+      "pantry",
+      "a"
+     ],
+     [
+      "freeze-dried-strawberry",
+      "冻干草莓，压碎",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "syrup",
+      "糖浆（沾杯口）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "strawberry",
+      "新鲜草莓（装饰）",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "ice",
+      "冰块",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "冻干草莓压碎和糖拌匀。",
+   "杯口抹一圈糖浆，在草莓糖里滚一下。",
+   "杯里加冰，倒 4 oz 烧酒。",
+   "用气泡柠檬水补满，放新鲜草莓装饰。"
+  ],
+  "nnote": "饮品，不套 650 规则。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "flavored_soju",
+     120
+    ],
+    [
+     "sparkling_lemonade",
+     120
+    ],
+    [
+     "freeze_dried_strawberry",
+     4
+    ],
+    [
+     "sugar",
+     6
+    ],
+    [
+     "strawberry",
+     25
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "kimchi-shrimp-kelp-noodles",
+ "zh": "泡菜辣酱虾仁海带面",
+ "en": "Kimchi gochujang shrimp kelp noodles",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "@careeseeats",
+ "url": "https://www.instagram.com/careeseeats/reel/DFIQRHeuguq/",
+ "src": "DFIQRHeuguq",
+ "base": 1,
+ "time": "约 10 分钟",
+ "blurb": "低卡海带面拌韩式辣酱和泡菜，铺虾仁和黄瓜。",
+ "basenote": "原文只列了食材，步骤是按食材整理的常规做法。",
+ "hero": [
+  "kelp-noodles",
+  "kimchi",
+  "shrimp"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "kelp-noodles",
+      "海带面",
+      150,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "shrimp",
+      "冷冻虾仁",
+      8,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "kimchi",
+      "发酵泡菜",
+      4,
+      "oz",
+      "pantry",
+      ""
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜（小），切丝",
+      2,
+      "oz",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "海带面冲洗沥干，用温水泡几分钟变软。",
+   "虾仁解冻，下锅煎或焯熟。",
+   "海带面拌辣酱、香油和切碎的泡菜。",
+   "铺上虾仁和黄瓜丝，撒芝麻。"
+  ],
+  "nnote": "作者标的是 326 kcal、蛋白质 40 g，和我的估算接近。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "kelp_noodles",
+     150
+    ],
+    [
+     "shrimp_raw",
+     227
+    ],
+    [
+     "kimchi",
+     113
+    ],
+    [
+     "gochujang",
+     30
+    ],
+    [
+     "sesame_oil",
+     2.3
+    ],
+    [
+     "cucumber",
+     57
+    ],
+    [
+     "sesame_seeds",
+     3
+    ]
+   ]
+  }
+ }
+}

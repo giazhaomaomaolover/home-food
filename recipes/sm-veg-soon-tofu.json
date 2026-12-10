@@ -1,0 +1,143 @@
+{
+ "id": "sm-veg-soon-tofu",
+ "zh": "蔬菜嫩豆腐锅",
+ "en": "Vegetable soon tofu (야채 순두부)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-veg-soon-tofu",
+ "base": 1,
+ "time": "25–35 分钟",
+ "blurb": "清水加辣椒酱煮开，放西葫芦、洋葱、蘑菇和白萝卜，分三次下嫩豆腐。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 104–105 页（从 Sohn-mat 网站整理）。一锅一人份，不含米饭。",
+ "hero": [
+  "tofu",
+  "zucchini",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "water",
+      "水",
+      1,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi，按口味增减）",
+      2.25,
+      "tbsp",
+      "pantry",
+      "|书里的基础酱：粗辣椒粉、蒜、盐等调成，可用 1:1 韩式辣椒粉 + 蒜泥代替"
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "mixed-veg",
+      "综合蔬菜（西葫芦、洋葱、蘑菇、韩国白萝卜，切 1 寸块）",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soft-tofu",
+      "特嫩豆腐（11 oz 一盒）",
+      1,
+      "盒",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（收尾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "小鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "大火，一半的水加辣椒酱和蒜泥搅开，滚 5 分钟。",
+   "放蔬菜和剩下的水，滚 4–6 分钟到萝卜软。",
+   "分三次下豆腐：先放半盒豆腐和剩下的高汤，用勺子划成大块，沿锅底轻轻推；撇掉浮沫。滚起来后放 ¼ 盒，再滚起来放最后 ¼ 盒。",
+   "大火滚到锅中心冒大泡，约 10 分钟。淋一点麻油、撒葱花，打一个蛋别搅，等蛋白凝固，连锅垫着上桌配饭。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "dadaegi",
+     38
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "zucchini",
+     40
+    ],
+    [
+     "onion",
+     30
+    ],
+    [
+     "mushroom",
+     20
+    ],
+    [
+     "daikon",
+     30
+    ],
+    [
+     "soft_tofu",
+     312
+    ],
+    [
+     "sesame_oil",
+     4
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "egg",
+     44
+    ]
+   ]
+  }
+ }
+}

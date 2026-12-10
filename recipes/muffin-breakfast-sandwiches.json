@@ -1,0 +1,120 @@
+{
+ "id": "muffin-breakfast-sandwiches",
+ "zh": "英式松饼早餐三明治（冷冻备餐）",
+ "en": "Meal-prep English muffin breakfast sandwiches",
+ "cuisine": "美式",
+ "type": "B",
+ "creator": "@nutritionbykylie",
+ "url": "https://www.instagram.com/nutritionbykylie/reel/DACYLd9o_92/",
+ "src": "DACYLd9o_92",
+ "base": 12,
+ "time": "约 35 分钟",
+ "blurb": "12 个蛋加蔬菜一整盘烤，用杯口压成圆片，夹香肠和奶酪进英式松饼，冷冻一个月，早上微波 1 分钟。",
+ "basenote": "一次做 12 个，按每人 1 个算。",
+ "hero": [
+  "english-muffin",
+  "egg",
+  "sausage"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      12,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "milk",
+      "牛奶",
+      2,
+      "tbsp",
+      "dairy",
+      "a|一点"
+     ],
+     [
+      "bell-pepper",
+      "切碎的蔬菜（彩椒、菠菜等）",
+      2,
+      "cup",
+      "veg",
+      "a"
+     ],
+     [
+      "sausage",
+      "早餐香肠饼（原文用 Beyond 植物肉）",
+      12,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "english-muffin",
+      "英式松饼",
+      12,
+      "个",
+      "grain",
+      ""
+     ],
+     [
+      "cheddar",
+      "切达或美式奶酪片",
+      12,
+      "片",
+      "dairy",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡蛋、牛奶、盐和胡椒打匀，倒进铺了烘焙纸的半张烤盘，撒上蔬菜。",
+   "香肠排在另一个烤盘上，两盘一起放进 350°F（175°C）烤箱烤约 17 分钟，到蛋液凝固。",
+   "放凉后用杯口压出 12 片圆蛋饼。",
+   "每个松饼依次放蛋、香肠、奶酪，合上，用烘焙纸包好。",
+   "马上吃：350°F 烤 6 分钟到奶酪化。冷藏 5 天、冷冻 1 个月。冷冻的前一晚放冷藏解冻，去纸包厨房纸，微波高火 60 秒，静置 2 分钟。"
+  ],
+  "calc": {
+   "div": 12,
+   "items": [
+    [
+     "egg",
+     600
+    ],
+    [
+     "whole_milk",
+     30
+    ],
+    [
+     "bell_pepper",
+     200
+    ],
+    [
+     "plant_sausage",
+     600
+    ],
+    [
+     "english_muffin",
+     684
+    ],
+    [
+     "cheddar",
+     240
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "sm-soy-bbq-chicken",
+ "zh": "酱烤鸡",
+ "en": "Soy-marinated BBQ chicken (양념 닭고기 구이)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-soy-bbq-chicken",
+ "base": 5,
+ "time": "20–30 分钟 + 腌 5 小时到过夜",
+ "blurb": "去骨鸡腿或鸡胸片用酱油、糖、蒜、糖浆、米酒和麻油的腌汁腌至少 5 小时，大火烤到焦糖色、中心 165°F。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 299–300 页（从 Sohn-mat 网站整理）。原书 4–6 人份，按 5 人算。腌汁只算吸进去的部分（约三成）。",
+ "hero": [
+  "chicken",
+  "soy",
+  "garlic"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-thigh",
+      "去骨去皮鸡腿或鸡胸",
+      2,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "酱油",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "corn-syrup",
+      "玉米糖浆",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-wine",
+      "料理米酒",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.75,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      1,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "oil",
+      "植物油（刷烤架）",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "水、酱油、糖、蒜、糖浆、米酒、麻油、胡椒和姜拌匀。鸡胸的话横剖成两片薄的。鸡肉裹匀，冷藏至少 5 小时或过夜。",
+   "烤架大火预热刷油，每面烤 4–6 分钟到焦糖色，最厚处 165°F。平底锅版：中火加少许油两面煎上色，转小火煎 8–12 分钟到熟。"
+  ],
+  "calc": {
+   "div": 5,
+   "items": [
+    [
+     "thigh_skinless",
+     907
+    ],
+    [
+     "light_soy",
+     40
+    ],
+    [
+     "sugar",
+     35
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "corn_syrup",
+     13
+    ],
+    [
+     "sesame_oil",
+     5
+    ],
+    [
+     "oil",
+     5
+    ]
+   ]
+  }
+ }
+}

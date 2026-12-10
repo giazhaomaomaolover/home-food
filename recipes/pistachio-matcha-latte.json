@@ -1,0 +1,80 @@
+{
+ "id": "pistachio-matcha-latte",
+ "zh": "自制开心果奶抹茶拿铁",
+ "en": "Pistachio milk matcha latte",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@nekohama",
+ "url": "https://www.instagram.com/nekohama/reel/C9FL5lUsvKM/",
+ "src": "C9FL5lUsvKM",
+ "base": 2,
+ "time": "约 10 分钟",
+ "blurb": "开心果加水打 3 分钟过滤成植物奶，倒在冰上，再淋一层打好的抹茶。",
+ "basenote": "½ 杯开心果打出约 2 杯奶，按 2 杯饮料算；抹茶每杯 2 g。",
+ "hero": [
+  "pistachio",
+  "matcha",
+  "ice"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "pistachio",
+      "去壳开心果",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      2,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "matcha",
+      "抹茶粉（每杯 2 g，用 60 ml 热水打）",
+      4,
+      "g",
+      "pantry",
+      "a"
+     ],
+     [
+      "ice",
+      "冰块",
+      null,
+      "",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "开心果和水放进强力搅拌机，高速打 3 分钟。",
+   "过滤成开心果奶，冷藏一周内喝完。",
+   "杯里放冰，倒开心果奶。",
+   "抹茶打好倒在上面，放几颗开心果装饰。"
+  ],
+  "nnote": "饮品，不套 650 规则。过滤掉的渣按带走一半热量算。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "pistachios",
+     31
+    ],
+    [
+     "matcha",
+     4
+    ]
+   ]
+  }
+ }
+}

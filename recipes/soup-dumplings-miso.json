@@ -1,0 +1,171 @@
+{
+ "id": "soup-dumplings-miso",
+ "zh": "辣味噌汤包",
+ "en": "Soup dumplings in spicy miso sauce",
+ "cuisine": "中日融合",
+ "type": "M",
+ "creator": "@onehappybite",
+ "url": "https://www.instagram.com/onehappybite/reel/C9VJBQgv4Vl/",
+ "src": "C9VJBQgv4Vl",
+ "base": 2,
+ "time": "15 分钟",
+ "blurb": "冷冻小笼包直接放进味噌豆瓣高汤里盖盖焖熟，像在吃担担拉面。",
+ "basenote": "原文 8–12 个，按 12 个、2 人份算。",
+ "hero": [
+  "soup-dumplings",
+  "miso",
+  "doubanjiang"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "soup-dumplings",
+      "冷冻小笼包",
+      12,
+      "个",
+      "other",
+      "|按锅大小 8–12 个"
+     ],
+     [
+      "oil",
+      "油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "ginger",
+      "姜末",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱，葱白葱绿分开",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "stock",
+      "鸡高汤",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "miso",
+      "味噌",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "doubanjiang",
+      "豆瓣酱",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-oil",
+      "红油（可选）",
+      null,
+      "",
+      "pantry",
+      "a|按 1 tsp 算"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "小锅放 1 tbsp 油，炒香蒜、姜和葱白。",
+   "加鸡高汤、味噌、豆瓣酱、酱油和香油搅匀，煮到微滚。",
+   "放冷冻小笼包，盖盖煮约 10 分钟到熟透。",
+   "开盖撒葱绿，淋几滴红油。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "soup_dumplings",
+     300
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "ginger",
+     3
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "chicken_stock",
+     240
+    ],
+    [
+     "miso",
+     17
+    ],
+    [
+     "doubanjiang",
+     9
+    ],
+    [
+     "light_soy",
+     5
+    ],
+    [
+     "sesame_oil",
+     2.3
+    ],
+    [
+     "chili_oil",
+     4.5
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "sm-soybean-sprout-soup",
+ "zh": "黄豆芽汤",
+ "en": "Soybean sprout soup (콩나물국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-soybean-sprout-soup",
+ "base": 4,
+ "time": "15–20 分钟",
+ "blurb": "鳀鱼高汤加黄豆芽、洋葱、蒜和盐大火煮，鱼露和胡椒调味，豆芽软了就好，撒葱花。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 316–317 页（从 Sohn-mat 网站整理）。4 人份。清汤，适合配饭配菜。",
+ "hero": [
+  "sprouts",
+  "broth",
+  "green-onion"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "anchovy-broth",
+      "鳀鱼昆布高汤",
+      8,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "soybean-sprouts",
+      "黄豆芽，洗净",
+      2,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丝",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "海盐（按口味加）",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒片（可选）",
+      2,
+      "片",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "高汤、豆芽、洋葱、蒜和盐大火煮开，加鱼露、胡椒和辣椒。5 分钟后试一根豆芽，还脆就再煮 1 分钟。",
+   "尝汤调盐，盛碗撒葱花。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "anchovy_broth",
+     1920
+    ],
+    [
+     "bean_sprouts",
+     140
+    ],
+    [
+     "onion",
+     115
+    ],
+    [
+     "garlic",
+     18
+    ],
+    [
+     "fish_sauce",
+     6
+    ],
+    [
+     "green_onion",
+     20
+    ]
+   ]
+  },
+  "nnote": "清汤，建议配一份蛋白质。"
+ }
+}

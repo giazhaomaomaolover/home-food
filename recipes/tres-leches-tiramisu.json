@@ -1,0 +1,181 @@
+{
+ "id": "tres-leches-tiramisu",
+ "zh": "三奶提拉米苏蛋糕",
+ "en": "Tres leches tiramisu",
+ "cuisine": "烘焙",
+ "type": "D",
+ "bakery": true,
+ "creator": "@celia_oeg",
+ "url": "https://www.instagram.com/celia_oeg/reel/C_DlTPFIk_p/",
+ "src": "C_DlTPFIk_p",
+ "base": 10,
+ "time": "约 45 分钟 + 冷藏 4 小时",
+ "blurb": "海绵蛋糕出炉就浇上加了咖啡的三奶，再盖一层马斯卡彭奶油，冷藏后切块。",
+ "basenote": "20 cm 模具，按 10 块算。",
+ "hero": [
+  "mascarpone",
+  "instant-coffee",
+  "condensed-milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "蛋糕",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      3,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "sugar",
+      "白砂糖",
+      50,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "flour",
+      "面粉",
+      90,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "vanilla",
+      "香草精",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "浸泡奶液",
+    [
+     [
+      "condensed-milk",
+      "甜炼乳",
+      1,
+      "罐",
+      "pantry",
+      "|约 397 g"
+     ],
+     [
+      "evaporated-milk",
+      "淡炼乳（无糖）",
+      1,
+      "罐",
+      "pantry",
+      "|约 354 ml"
+     ],
+     [
+      "cream",
+      "淡奶油",
+      200,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "instant-coffee",
+      "速溶咖啡粉",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "马斯卡彭奶油",
+    [
+     [
+      "mascarpone",
+      "马斯卡彭",
+      250,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "cream",
+      "冰淡奶油",
+      300,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "sugar",
+      "白砂糖",
+      25,
+      "g",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡蛋、糖和香草精打发到发白、体积变成三倍。",
+   "筛入面粉，轻轻拌匀。",
+   "倒进 20 cm 模具，160°C 烤约 25 分钟。",
+   "甜炼乳、淡炼乳、淡奶油和速溶咖啡混匀，蛋糕一出炉就整个浇上去。",
+   "马斯卡彭、冰淡奶油和糖一起打发到能挺立，铺在蛋糕上。",
+   "冷藏至少 4 小时再脱模切块。"
+  ],
+  "nnote": "烘焙甜点，不套 650 规则。",
+  "calc": {
+   "div": 10,
+   "items": [
+    [
+     "egg",
+     150
+    ],
+    [
+     "sugar",
+     50
+    ],
+    [
+     "flour",
+     90
+    ],
+    [
+     "condensed_milk",
+     397
+    ],
+    [
+     "evaporated_milk",
+     370
+    ],
+    [
+     "heavy_cream",
+     200
+    ],
+    [
+     "instant_coffee",
+     4
+    ],
+    [
+     "mascarpone",
+     250
+    ],
+    [
+     "heavy_cream",
+     300
+    ],
+    [
+     "sugar",
+     25
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "id": "three-cup-chicken",
+ "zh": "三杯鸡",
+ "en": "Three cup chicken",
+ "cuisine": "台湾",
+ "type": "M",
+ "creator": "@derekkchen",
+ "url": "https://www.instagram.com/derekkchen/reel/C9z7sOyv9hv/",
+ "src": "C9z7sOyv9hv",
+ "base": 4,
+ "time": "约 30 分钟",
+ "blurb": "香油、米酒、酱油三杯，加大量蒜和姜焖鸡腿，起锅前放九层塔。",
+ "basenote": "原文没写份数：2 lb 鸡腿按 4 人份，配米饭。",
+ "hero": [
+  "chicken-thigh",
+  "thai-basil",
+  "garlic"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-thigh",
+      "带皮鸡腿肉",
+      2,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      3,
+      "tbsp",
+      "pantry",
+      "|另加 1 tsp 起锅用"
+     ],
+     [
+      "ginger",
+      "姜片",
+      4,
+      "片",
+      "veg",
+      "|4–5 片"
+     ],
+     [
+      "garlic",
+      "蒜",
+      18,
+      "瓣",
+      "veg",
+      "|15–20 瓣"
+     ],
+     [
+      "thai-chili",
+      "泰国小辣椒",
+      3,
+      "个",
+      "veg",
+      "|3–4 个"
+     ],
+     [
+      "shaoxing",
+      "绍兴酒",
+      0.33,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "生抽",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rock-sugar",
+      "冰糖",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thai-basil",
+      "九层塔（泰国罗勒）",
+      1,
+      "把",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "白米（生）",
+      240,
+      "g",
+      "grain",
+      "a|每人 60 g ≈ 熟饭 1 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿切一口大小。",
+   "炒锅中火热 3 tbsp 香油，炒姜、蒜和辣椒 1–2 分钟到香。",
+   "下鸡肉炒 4–5 分钟到微微上色。",
+   "加绍兴酒、生抽、老抽和冰糖，转中小火盖盖焖 10–15 分钟。",
+   "开盖转中大火，翻炒到酱汁稍微收稠。",
+   "关火，淋 1 tsp 香油，拌入一把九层塔。配热米饭。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "thigh_skin",
+     907
+    ],
+    [
+     "sesame_oil",
+     45
+    ],
+    [
+     "ginger",
+     10
+    ],
+    [
+     "garlic",
+     54
+    ],
+    [
+     "red_chili",
+     10
+    ],
+    [
+     "shaoxing",
+     80
+    ],
+    [
+     "light_soy",
+     48
+    ],
+    [
+     "dark_soy",
+     18
+    ],
+    [
+     "sugar",
+     25
+    ],
+    [
+     "coriander",
+     15
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "鸡肉",
+    "带皮鸡腿 2 lb → 去皮鸡腿 1½ lb",
+    ""
+   ],
+   [
+    "加料",
+    "+ 杏鲍菇 250 g",
+    "台式三杯常见搭配，吸满酱汁"
+   ],
+   [
+    "香油",
+    "3 tbsp → 1 tbsp + 起锅 1 tsp",
+    "起锅那一下的香味保留"
+   ],
+   [
+    "冰糖",
+    "2 tbsp → 1 tbsp",
+    ""
+   ],
+   [
+    "米饭",
+    "每人 1 碗 → ¾ 碗",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chicken-thigh",
+      "去皮鸡腿肉",
+      1.5,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "king-oyster",
+      "杏鲍菇，切块",
+      250,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tbsp",
+      "pantry",
+      "|另加 1 tsp 起锅用"
+     ],
+     [
+      "ginger",
+      "姜片",
+      4,
+      "片",
+      "veg",
+      "|4–5 片"
+     ],
+     [
+      "garlic",
+      "蒜",
+      18,
+      "瓣",
+      "veg",
+      "|15–20 瓣"
+     ],
+     [
+      "thai-chili",
+      "泰国小辣椒",
+      3,
+      "个",
+      "veg",
+      "|3–4 个"
+     ],
+     [
+      "shaoxing",
+      "绍兴酒",
+      0.33,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "生抽",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "dark-soy",
+      "老抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rock-sugar",
+      "冰糖",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thai-basil",
+      "九层塔",
+      1,
+      "把",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "白米（生）",
+      180,
+      "g",
+      "grain",
+      "|每人 45 g ≈ 熟饭 ¾ 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿去皮切块，杏鲍菇切滚刀块。",
+   "1 tbsp 香油炒香姜蒜辣椒，下鸡肉和杏鲍菇炒 5 分钟。",
+   "加酒、酱油和冰糖，盖盖焖 10–15 分钟。",
+   "开盖收汁，关火淋 1 tsp 香油，拌九层塔，配 ¾ 碗饭。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "thigh_skinless",
+     680
+    ],
+    [
+     "king_oyster",
+     250
+    ],
+    [
+     "sesame_oil",
+     18
+    ],
+    [
+     "ginger",
+     10
+    ],
+    [
+     "garlic",
+     54
+    ],
+    [
+     "red_chili",
+     10
+    ],
+    [
+     "shaoxing",
+     80
+    ],
+    [
+     "light_soy",
+     48
+    ],
+    [
+     "dark_soy",
+     18
+    ],
+    [
+     "sugar",
+     12
+    ],
+    [
+     "coriander",
+     15
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     120
+    ]
+   ]
+  }
+ }
+}

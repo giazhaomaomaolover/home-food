@@ -1,0 +1,377 @@
+{
+ "id": "gochujang-salmon-bowl-zena",
+ "zh": "韩式辣酱三文鱼饭碗",
+ "en": "Gochujang salmon rice bowl",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "@zenaskitchen",
+ "url": "https://zenaskitchen.com/gochujang-salmon-rice-bowl/",
+ "src": "C9FBG5-NePy",
+ "base": 2,
+ "time": "约 15 分钟",
+ "blurb": "三文鱼切大块，拌韩式辣酱、酱油和蜂蜜空气炸 4 分钟，配寿司饭和芝麻油拌的四季豆毛豆。",
+ "basenote": "作者网站食谱，2 人份。米饭量原文没写，按每人一碗；辣酱蛋黄酱可选，算在里面。",
+ "hero": [
+  "salmon",
+  "rice",
+  "edamame"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "三文鱼",
+    [
+     [
+      "salmon",
+      "三文鱼排",
+      2,
+      "块",
+      "meat",
+      "|约 300 g"
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "生抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配菜",
+    [
+     [
+      "green-beans",
+      "冷冻四季豆和毛豆",
+      100,
+      "g",
+      "frozen",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "辣酱蛋黄酱（可选）",
+    [
+     [
+      "kewpie",
+      "丘比蛋黄酱",
+      50,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "水或泡菜汁",
+      2,
+      "tbsp",
+      "other",
+      "x"
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "rice",
+      "寿司饭",
+      2,
+      "碗",
+      "grain",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "空气炸锅铺锡纸，预热 200°C。",
+   "三文鱼切大块。",
+   "辣酱、酱油和蜂蜜拌匀，加三文鱼裹匀，炸 4 分钟。",
+   "冷冻蔬菜按包装煮熟沥干，拌芝麻、麻油和一点盐。",
+   "米饭分两碗，放三文鱼和蔬菜，配辣酱蛋黄酱（可加泡菜、海苔、牛油果）。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "salmon",
+     300
+    ],
+    [
+     "gochujang",
+     23
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "honey",
+     21
+    ],
+    [
+     "green_beans",
+     50
+    ],
+    [
+     "edamame",
+     50
+    ],
+    [
+     "sesame_seeds",
+     9
+    ],
+    [
+     "sesame_oil",
+     7
+    ],
+    [
+     "kewpie",
+     50
+    ],
+    [
+     "rice_cooked",
+     400
+    ]
+   ]
+  }
+ },
+ "light": {
+  "groups": [
+   [
+    "三文鱼",
+    [
+     [
+      "salmon",
+      "三文鱼排",
+      2,
+      "块",
+      "meat",
+      "|约 280 g"
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "生抽",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配菜",
+    [
+     [
+      "green-beans",
+      "冷冻四季豆和毛豆",
+      250,
+      "g",
+      "frozen",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜片",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "kimchi",
+      "泡菜",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "rice",
+      "寿司饭",
+      1,
+      "碗",
+      "grain",
+      "|两人分"
+     ],
+     [
+      "light-mayo",
+      "低脂蛋黄酱 + 1 小匙辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "三文鱼拌辣酱、酱油和 1 小匙蜂蜜，200°C 空气炸 4 分钟。",
+   "蔬菜加量煮熟，少量麻油芝麻拌匀。",
+   "每碗半碗饭，多放蔬菜、黄瓜和泡菜，三文鱼放上，淋一点低脂辣酱蛋黄酱。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "salmon",
+     280
+    ],
+    [
+     "gochujang",
+     23
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "honey",
+     7
+    ],
+    [
+     "green_beans",
+     125
+    ],
+    [
+     "edamame",
+     125
+    ],
+    [
+     "sesame_seeds",
+     3
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ],
+    [
+     "cucumber",
+     150
+    ],
+    [
+     "kimchi",
+     75
+    ],
+    [
+     "rice_cooked",
+     200
+    ],
+    [
+     "light_mayo",
+     15
+    ],
+    [
+     "gochujang",
+     5
+    ]
+   ]
+  },
+  "changes": [
+   [
+    "米饭",
+    "2 碗 → 1 碗（两人分）",
+    ""
+   ],
+   [
+    "蔬菜",
+    "100 g → 250 g，+ 黄瓜和泡菜",
+    ""
+   ],
+   [
+    "酱",
+    "50 g 丘比 → 1 汤匙低脂蛋黄酱",
+    ""
+   ]
+  ]
+ }
+}

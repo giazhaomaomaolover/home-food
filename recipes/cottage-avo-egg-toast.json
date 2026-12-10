@@ -1,0 +1,233 @@
+{
+ "id": "cottage-avo-egg-toast",
+ "zh": "茅屋奶酪牛油果鸡蛋吐司",
+ "en": "Cottage cheese, avocado & egg toast",
+ "cuisine": "西式",
+ "type": "B",
+ "creator": "@shutthekaleup",
+ "url": "https://www.instagram.com/shutthekaleup/reel/DFn1DdMSZB7/",
+ "src": "DFn1DdMSZB7",
+ "base": 1,
+ "time": "约 10 分钟",
+ "blurb": "酸面包抹茅屋奶酪，铺牛油果和鸡蛋，撒柠檬皮、盐和黑胡椒。",
+ "basenote": "原文只写了食材：按 1 人份、2 片面包、2 个蛋整理；蛋的做法原文没说，按煎蛋算。",
+ "hero": [
+  "sourdough",
+  "cottage-cheese",
+  "avocado"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "sourdough",
+      "酸面包",
+      2,
+      "片",
+      "grain",
+      ""
+     ],
+     [
+      "cottage-cheese",
+      "茅屋奶酪",
+      0.5,
+      "cup",
+      "dairy",
+      "a"
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      2,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬皮屑",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "oil",
+      "油（煎蛋）",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "酸面包烤到脆。",
+   "鸡蛋煎到你喜欢的熟度（或做成炒蛋、水波蛋）。",
+   "面包抹厚厚一层茅屋奶酪，铺牛油果片和蛋。",
+   "撒柠檬皮屑、盐和黑胡椒。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "sourdough",
+     100
+    ],
+    [
+     "cottage_cheese",
+     110
+    ],
+    [
+     "avocado",
+     70
+    ],
+    [
+     "egg",
+     100
+    ],
+    [
+     "oil",
+     4.5
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "面包",
+    "2 片 → 1 片厚切",
+    "茅屋奶酪铺厚一点，一样饱"
+   ],
+   [
+    "鸡蛋",
+    "煎蛋 → 水波蛋或不放油的炒蛋",
+    ""
+   ],
+   [
+    "牛油果",
+    "½ 个 → ¼ 个",
+    ""
+   ],
+   [
+    "加蔬菜",
+    "+ 一把小番茄或芝麻菜",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "sourdough",
+      "酸面包（厚切）",
+      1,
+      "片",
+      "grain",
+      ""
+     ],
+     [
+      "cottage-cheese",
+      "茅屋奶酪",
+      0.5,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      2,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "tomato",
+      "小番茄",
+      6,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬皮屑",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "面包烤脆。",
+   "鸡蛋做成水波蛋或用不粘锅不放油炒。",
+   "面包抹茅屋奶酪，铺牛油果、蛋和小番茄。",
+   "撒柠檬皮、盐和黑胡椒。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "sourdough",
+     60
+    ],
+    [
+     "cottage_cheese",
+     110
+    ],
+    [
+     "avocado",
+     35
+    ],
+    [
+     "egg",
+     100
+    ],
+    [
+     "tomato",
+     90
+    ]
+   ]
+  }
+ }
+}

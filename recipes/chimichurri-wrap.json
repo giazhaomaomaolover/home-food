@@ -1,0 +1,187 @@
+{
+ "id": "chimichurri-wrap",
+ "cover": "covers/chimichurri-wrap.jpg",
+ "hero": [
+  "chicken-breast",
+  "avocado",
+  "tortilla"
+ ],
+ "zh": "青酱鸡肉卷饼",
+ "en": "Chimichurri chicken wrap",
+ "cuisine": "南美风味",
+ "creator": "@tomjustcooks",
+ "url": "https://www.instagram.com/tomjustcooks/reel/DFGM66TM6Y1/",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "空气炸锅烤鸡胸，配新鲜香草青酱 chimichurri、牛油果和沙拉叶。",
+ "versions": {
+  "orig": {
+   "n": {
+    "kcal": "610",
+    "P": "41",
+    "C": "32",
+    "F": "35",
+    "Fib": "9"
+   },
+   "status": "ok",
+   "nnote": "作者自己标的是约 580 kcal（蛋白质 42 g），和我的估算接近。两个数字都保留，差别主要在鸡胸和橄榄油的取值。",
+   "groups": [
+    [
+     "鸡肉",
+     [
+      [
+       "chicken-breast",
+       "鸡胸肉（中等）",
+       150,
+       "g",
+       "meat"
+      ],
+      [
+       "olive-oil",
+       "橄榄油",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "smoked-paprika",
+       "烟熏红椒粉",
+       0.25,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "cumin",
+       "孜然粉",
+       0.25,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "onion-granules",
+       "洋葱粉",
+       0.25,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "mixed-herbs",
+       "混合香草",
+       0.25,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "salt",
+       "盐和黑胡椒",
+       null,
+       "",
+       "pantry"
+      ]
+     ]
+    ],
+    [
+     "Chimichurri 青酱",
+     [
+      [
+       "parsley",
+       "欧芹，切碎",
+       10,
+       "g",
+       "veg",
+       "|约一小把"
+      ],
+      [
+       "coriander",
+       "香菜，切碎",
+       10,
+       "g",
+       "veg",
+       "|约一小把"
+      ],
+      [
+       "garlic",
+       "蒜，擦泥",
+       2,
+       "瓣",
+       "veg"
+      ],
+      [
+       "red-chili",
+       "小红辣椒，切碎",
+       1,
+       "个",
+       "veg"
+      ],
+      [
+       "olive-oil",
+       "橄榄油",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "red-wine-vinegar",
+       "红酒醋",
+       1,
+       "tbsp",
+       "pantry"
+      ]
+     ]
+    ],
+    [
+     "卷饼",
+     [
+      [
+       "tortilla",
+       "全麦卷饼皮",
+       1,
+       "张",
+       "grain"
+      ],
+      [
+       "garlic-dip",
+       "蒜香蘸酱",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "avocado",
+       "牛油果",
+       0.25,
+       "个",
+       "veg",
+       "|约 50 g"
+      ],
+      [
+       "red-onion",
+       "紫洋葱，切细丝",
+       0.25,
+       "个",
+       "veg",
+       "|小个"
+      ],
+      [
+       "salad-greens",
+       "混合沙拉叶",
+       0.5,
+       "cup",
+       "veg"
+      ]
+     ]
+    ]
+   ],
+   "steps": [
+    "鸡胸片开成蝴蝶片，抹橄榄油，撒红椒粉、孜然、洋葱粉、香草、盐和胡椒。",
+    "空气炸锅 200°C（390°F）约 12 分钟，中心温度到 74°C（165°F）。静置几分钟再切片。",
+    "欧芹、香菜、蒜泥、辣椒、橄榄油和红酒醋拌匀，加盐和胡椒，就是 chimichurri。",
+    "卷饼皮抹蒜香蘸酱，加一勺青酱，铺沙拉叶、牛油果和紫洋葱，放鸡肉片，再淋一点青酱。",
+    "两边往里折，卷紧，可以对半切，马上吃。"
+   ]
+  }
+ },
+ "type": "M",
+ "fixed": true,
+ "src": "DFGM66TM6Y1"
+}

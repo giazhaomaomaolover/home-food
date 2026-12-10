@@ -1,0 +1,126 @@
+@shrimp-kelp-japchae
+blurb|A low-calorie japchae: kelp noodles instead of sweet potato noodles, stir-fried with shrimp, peppers, shiitake and spinach.
+basenote|The post only lists ingredients; the steps are a standard method based on them.
+o.nnote|The creator lists 326 kcal and 43 g protein, close to my estimate.
+o.s|Rinse the kelp noodles and soften in warm water.
+o.s|Heat the oil and stir-fry the onion, carrot, peppers and shiitake for 2–3 minutes.
+o.s|Add the shrimp and cook until pink, then add the spinach until wilted.
+o.s|Add the noodles with soy sauce, garlic powder and black pepper, toss well, and finish with sesame oil.
+@crispy-chilli-beef
+blurb|British Chinese takeaway style: coated beef strips fried crisp and tossed with peppers and onion in a soy, honey and sweet chili sauce.
+basenote|The post is written for 1 person without detailed steps; the steps below are based on the ingredients.
+o.nnote|The creator lists 550 kcal (38 g protein), probably without rice. With a bowl of rice I get about 740.
+o.s|Season the beef strips with paprika, cayenne, salt and pepper, dip in egg, then coat in cornstarch.
+o.s|Air-fry at 400°F (200°C) with a little spray oil for 10–12 minutes until crisp (or shallow-fry in a little oil).
+o.s|Stir-fry the peppers and onion for 2 minutes, add the soy sauce, honey, sweet chili sauce and ketchup, and cook until bubbling.
+o.s|Toss in the beef, sprinkle with chili flakes, and serve with rice.
+l.s|Season the beef strips, dip in egg white and coat thinly in cornstarch.
+l.s|Air-fry at 400°F (200°C) for 10–12 minutes.
+l.s|Stir-fry the peppers, onion and broccoli for 3 minutes, add the sauce and cook until bubbling.
+l.s|Toss in the beef and serve with ¾ bowl rice.
+l.c|Coating||Cornstarch 30 g → 15 g, egg white only||A thin coat still gets crisp
+l.c|Rice||1 bowl → ¾ bowl||
+l.c|Add vegetables||+ 100 g broccoli||Stir-fried with the peppers
+l.c|Beef||100 g → 130 g||Brings protein to about 45 g
+@buffalo-chicken
+blurb|Cornflake-crusted air-fried chicken in a buffalo sauce of butter, hot sauce and garlic dip, with quick homemade pickles.
+basenote|The post doesn't say how much chicken: counted as 1½ lb thighs or breast for 3 servings.
+o.nnote|Pickle sugar counted as about 10 g eaten per person.
+o.s|Coat the chicken in flour, then egg, then crushed cornflakes.
+o.s|Spray with oil and air-fry at 385°F (about 195°C) for 16 minutes, until the center reaches 165°F (74°C).
+o.s|Heat the butter, hot sauce and 1 tbsp garlic dip in a pan, stirring until smooth and thick, and pour over the chicken.
+o.s|Slice the cucumber and add seasonings; heat equal parts water and vinegar with the sugar until dissolved (don't boil), pour over the cucumber and pickle at least 1 hour.
+o.s|Dip in a little extra garlic dip if you like.
+l.s|Cut the chicken breast into strips and coat in flour, egg and cornflakes.
+l.s|Spray with oil and air-fry at 385°F (195°C) for 14–16 minutes.
+l.s|Heat the butter, hot sauce and garlic dip into a sauce and pour over the chicken.
+l.s|Serve with the pickles, carrot and celery sticks.
+l.c|Butter||3 tbsp → 1 tbsp||The hot sauce has no calories; it's just as tangy and spicy, a bit less rich
+l.c|Chicken||About 225 g → 170 g per person, breast||
+l.c|Cornflakes||3 cups → 2 cups||A thin coat is crunchy enough
+l.c|Add vegetables||+ a handful each of celery and carrot sticks||The classic buffalo wing sides
+@steamed-fish
+blurb|Steamed fish topped with ginger and scallion, soy dressing and a pour of sizzling hot oil.
+o.nnote|Includes a bowl of rice. About 650 with regular sea bass; about 830 with the creator's favorite Chilean sea bass (much oilier). All 3 tbsp of hot oil are counted.
+o.s|Rub the fish with a little salt and splash with Shaoxing wine.
+o.s|Peel the ginger and cut it into the finest strips you can; slice a few pieces for the bottom of the plate.
+o.s|Cut the scallions into 3-inch lengths, keep 4–5 pieces for the plate, and slice the rest into fine strips.
+o.s|Line the plate with the ginger slices and scallion pieces and set the fish on top.
+o.s|Steam over medium heat for 10–12 minutes. Meanwhile, mix the light soy, sugar, sesame oil and warm water into the soy dressing.
+o.s|Remove the fish, pour off the liquid on the plate, and top with the ginger and scallion strips.
+o.s|Pour over the soy dressing. Heat the oil until almost smoking.
+o.s|Pour the hot oil over the ginger and scallion so they sizzle, and serve with rice.
+l.s|Rub the fish with a little salt and splash with Shaoxing wine.
+l.s|Cut the ginger into fine strips plus a few slices for the plate; cut the scallions into lengths, some for the plate and the rest into fine strips.
+l.s|Line the plate with ginger slices and scallion pieces and set the fish on top.
+l.s|Steam over medium heat for 10–12 minutes. Put the gai lan on another plate and steam it for the last 4–5 minutes. Mix the soy dressing meanwhile.
+l.s|Remove the fish, pour off the liquid, top with the ginger and scallion strips, and pour over the dressing, with a little on the gai lan too.
+l.s|Heat 1 tbsp oil until almost smoking and pour over the ginger and scallion. Serve with ¾ bowl rice.
+l.c|Fish||Chilean sea bass → regular sea bass or cod||The flavor comes mostly from the ginger, scallion, soy and hot oil
+l.c|Hot oil||3 tbsp → 1 tbsp||1 tbsp is enough to make the ginger and scallion sizzle
+l.c|Rice||1 bowl → ¾ bowl per person||
+l.c|Add vegetables||+ gai lan, 150 g per person||Steamed alongside for 4–5 minutes, with a little dressing
+l.c|Sugar||1½ tsp → 1 tsp||
+@egg-cottage-wraps
+blurb|Eggs and cottage cheese blended and baked into one big sheet, cut and wrapped in lavash with cheese, then pan-crisped. Freezer-friendly.
+o.nnote|About 380 kcal and 26 g protein per wrap.
+o.s|Preheat the oven to 350°F (175°C) and grease a 9×13-inch pan.
+o.s|Blend the eggs, cottage cheese, salt, pepper and garlic powder, pour into the pan and bake 20 minutes.
+o.s|Cut into 6 rectangles.
+o.s|Wrap each piece in lavash with cheese and fry seam-side down in a lightly oiled pan until the cheese melts, then flip and brown.
+o.s|To reheat: microwave 1½ minutes under a damp paper towel, then air-fry at 375°F (190°C) for a few minutes to crisp the outside.
+@lemon-turmeric-bombs
+blurb|Lemon, fresh ginger, fresh turmeric and lemongrass blended and frozen into cubes; drop one in hot water.
+basenote|The post makes 10–12 cubes, counted as 12 cups.
+o.nnote|Drink, so the 650 rule doesn't apply. About 15 kcal per cup without honey.
+o.s|Blend everything, adding a little water if it's too thick.
+o.s|Pour into an ice cube tray (2-inch cubes make 10–12) and freeze at least 3 hours or overnight.
+o.s|To drink, put a cube in a mug, pour over boiling water and stir. Strain if you like, add a pinch of black pepper, and honey to taste.
+@braised-beef-noodle-soup
+blurb|Beef short rib braised with chili bean paste and ketchup into a rich, slightly tangy broth, with soft daikon and big chunks of beef.
+basenote|The post gives no servings and no noodles: 700 g beef counted as 4 servings, each with 100 g dry noodles and a handful of greens.
+o.nnote|Short rib is fatty: about 1,060 kcal per bowl. Chilling the broth and skimming off the solid fat cuts a lot.
+o.s|Put the star anise, Sichuan peppercorns and bay leaf in a spice bag. Wash the scallions, cut the carrot, daikon and onion into chunks, slice the ginger, and trim the garlic. Cut thin short rib into 5 cm strips and thick pieces into 3 cm chunks (they shrink).
+o.s|Heat the oil over medium and brown the beef on both sides, then set aside. Fry the onion, carrot, scallions, ginger and garlic until fragrant, then stir in the chili bean paste, ketchup, rock sugar and rice wine.
+o.s|Add the daikon, soy sauce and water to just cover, bring to a boil and skim the foam (don't skip this), then simmer on low 70–90 minutes.
+o.s|Remove the scallions, ginger and garlic and taste for salt. It's done when chopsticks go through the beef easily. Chilling the broth overnight makes it taste better.
+o.s|To serve, dilute the broth with an equal amount of hot water or stock (otherwise it's too salty), cook the noodles and greens, and top with beef and daikon.
+l.s|Prep as for the original; cut the beef shank into 3 cm chunks.
+l.s|Brown the shank in 1 tsp oil, fry the vegetables until fragrant, and stir in the chili bean paste, ketchup, rock sugar and rice wine.
+l.s|Add the daikon, soy sauce and water, bring to a boil and skim, then simmer 90–120 minutes (shank takes a bit longer than short rib).
+l.s|Cool and refrigerate overnight, then skim off the solid fat.
+l.s|Dilute the broth with an equal amount of hot water and serve with 70 g noodles and extra greens.
+l.c|Beef||Short rib → shank||Shank is the classic cut for Taiwanese beef noodle soup and stays chewy after long braising
+l.c|Oil for browning||1 tbsp → 1 tsp||
+l.c|Skim the fat||Chill the broth and remove the solid fat||The chili bean and tomato flavor isn't affected
+l.c|Noodles||100 g → 70 g per person||
+l.c|Greens||About 80 g → 150 g per person||
+@tj-shrimp-scampi-pasta
+blurb|Three ingredients: Trader Joe's frozen garlic butter shrimp brings its own sauce, tossed with angel hair and a squeeze of lemon.
+o.nnote|The TJ's shrimp scampi is estimated from typical package values; check the label on your bag.
+o.s|Cook the angel hair per the package and drain.
+o.s|Put the frozen shrimp scampi and 2 tbsp water in a pan, cover and cook 8–10 minutes, flipping a few times.
+o.s|Toss in the pasta and squeeze over a little lemon.
+l.s|Cook the angel hair.
+l.s|Cook the frozen shrimp scampi, raw shrimp and 2 tbsp water, covered, for 8–10 minutes.
+l.s|Wilt in the spinach, toss in the pasta and squeeze over lemon.
+l.c|Pasta||8 oz → 5 oz||Same bag of sauce, same flavor
+l.c|Add protein||+ 150 g raw shrimp||Cooked with the frozen shrimp
+l.c|Add vegetables||+ 150 g spinach or zucchini noodles||Tossed in for the last minute
+@butternut-gnocchi
+blurb|Roasted butternut squash, onion and a whole head of garlic blended into a purée, cooked with Italian sausage, cream, sage and gnocchi.
+basenote|The post doesn't give servings: counted as 4. Only about 1½ cups of the purée is used; keep the rest.
+o.nnote|The sausage and 1 cup of cream are most of the calories.
+o.s|Preheat the oven to 425°F (220°C). Peel and cube half the squash (save the other half), roughly chop the onion, cut the top off the garlic, toss on a tray with olive oil, salt and pepper, and roast 30 minutes until the squash is soft.
+o.s|Blend the roasted squash, onion and squeezed-out garlic into a purée.
+o.s|Heat the oil in a large skillet over medium-high heat, cook the sliced sausage 5 minutes until browned and cooked through, then add the gnocchi and minced garlic for 1 more minute.
+o.s|Pour in the stock and cream, bring to a boil, cover and simmer over medium heat for 5 minutes.
+o.s|Uncover, stir in about 1½ cups of the squash purée (save the rest), and add black pepper, sage and thyme. Serve with Parmesan and herbs.
+l.s|Roast and blend the squash, onion and garlic as for the original.
+l.s|Brown the chicken sausage in 1 tsp oil for 5 minutes, add the gnocchi and garlic for 1 minute.
+l.s|Pour in the stock and cream, cover and simmer 5 minutes.
+l.s|Stir in 1½ cups squash purée and the spinach, add the herbs and a little Parmesan.
+l.c|Sausage||Italian pork sausage → Italian chicken sausage||Same fennel and herb seasoning, very similar taste
+l.c|Cream||1 cup → ⅓ cup, stock up to 1¼ cups||The squash purée is creamy on its own
+l.c|Gnocchi||16 oz → 12 oz||
+l.c|Add vegetables||+ 150 g spinach||Stirred in at the end

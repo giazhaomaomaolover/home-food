@@ -1,0 +1,133 @@
+{
+ "id": "mayak-eggs-easy",
+ "zh": "韩式麻药鸡蛋（白糖简易版）",
+ "en": "Korean mayak eggs (easy version)",
+ "cuisine": "韩式",
+ "type": "S",
+ "creator": "@yourfriendalanna",
+ "url": "https://www.instagram.com/yourfriendalanna/reel/C98B_dDy65t/",
+ "src": "C98B_dDy65t",
+ "base": 3,
+ "time": "15 分钟 + 腌一夜",
+ "blurb": "更简单的一版：酱油、水、白糖、蒜和葱，煮 7 分钟的溏心蛋泡一夜，适合一周早餐备餐。",
+ "basenote": "6 个蛋按每人 2 个，3 人份。",
+ "hero": [
+  "egg",
+  "scallion",
+  "korean-chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      6,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "腌汁",
+    [
+     [
+      "water",
+      "水",
+      0.5,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "light-soy",
+      "生抽",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      2,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "korean-chili",
+      "韩国辣椒，切片",
+      3,
+      "个",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "腌汁材料全部混匀。",
+   "鸡蛋煮约 7 分钟，蛋黄还是软的。",
+   "剥壳后放进保鲜盒，倒入腌汁。",
+   "冷藏过夜。"
+  ],
+  "nnote": "小菜，不套 650 规则。热量按每人吃掉约四分之一的腌汁算。",
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "egg",
+     300
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "sugar",
+     13
+    ],
+    [
+     "sesame_seeds",
+     2.3
+    ],
+    [
+     "garlic",
+     2
+    ],
+    [
+     "green_onion",
+     8
+    ]
+   ]
+  }
+ }
+}

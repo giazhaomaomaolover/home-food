@@ -1,0 +1,398 @@
+{
+ "id": "crispy-chilli-beef",
+ "zh": "脆皮甜辣牛肉",
+ "en": "Crispy chilli beef",
+ "cuisine": "中式",
+ "type": "M",
+ "creator": "@carolineomcoaching",
+ "url": "https://www.instagram.com/carolineomcoaching/reel/DExknkKOpS0/",
+ "src": "DExknkKOpS0",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "英式中餐外卖味：牛肉条裹粉炸脆，和彩椒洋葱一起裹酱油蜂蜜甜辣酱。",
+ "basenote": "原文按 1 人份写，没写详细步骤，下面按食材整理。",
+ "hero": [
+  "steak-strips",
+  "sweet-chili",
+  "bell-pepper"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "牛肉",
+    [
+     [
+      "steak-strips",
+      "瘦牛排条",
+      100,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "cornstarch",
+      "玉米淀粉",
+      30,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "paprika",
+      "红椒粉、卡宴辣椒粉、盐、胡椒、辣椒碎",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "cooking-spray",
+      "喷油",
+      null,
+      "",
+      "pantry",
+      "a|按 1 tsp 算"
+     ]
+    ]
+   ],
+   [
+    "酱汁",
+    [
+     [
+      "light-soy",
+      "低盐酱油",
+      4.5,
+      "tbsp",
+      "pantry",
+      "|4–5 tbsp"
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sweet-chili",
+      "泰式甜辣酱",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "ketchup",
+      "番茄酱",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "彩椒",
+      1,
+      "个",
+      "veg",
+      "a"
+     ],
+     [
+      "onion",
+      "洋葱",
+      0.5,
+      "个",
+      "veg",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "印度香米（生）",
+      60,
+      "g",
+      "grain",
+      "a|原文说配饭；60 g ≈ 熟饭 1 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉条用红椒粉、卡宴、盐和胡椒调味，先裹蛋液，再裹玉米淀粉。",
+   "空气炸锅 200°C 喷少许油，炸 10–12 分钟到酥脆（或少油煎）。",
+   "锅里炒彩椒和洋葱 2 分钟，加酱油、蜂蜜、甜辣酱和番茄酱煮到冒泡。",
+   "倒入牛肉翻匀，撒辣椒碎，配米饭。"
+  ],
+  "nnote": "作者标的是 550 kcal（蛋白质 38 g），可能没算米饭。我含一碗饭算约 740。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "lean_steak",
+     100
+    ],
+    [
+     "cornstarch",
+     30
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "oil",
+     4.5
+    ],
+    [
+     "light_soy",
+     70
+    ],
+    [
+     "honey",
+     10
+    ],
+    [
+     "sweet_chili_sauce",
+     15
+    ],
+    [
+     "ketchup",
+     15
+    ],
+    [
+     "bell_pepper",
+     120
+    ],
+    [
+     "onion",
+     55
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "裹粉",
+    "玉米淀粉 30 g → 15 g，只用蛋清",
+    "薄薄一层照样炸脆"
+   ],
+   [
+    "米饭",
+    "1 碗 → ¾ 碗",
+    ""
+   ],
+   [
+    "加蔬菜",
+    "+ 西兰花 100 g",
+    "和彩椒一起炒"
+   ],
+   [
+    "牛肉",
+    "100 g → 130 g",
+    "蛋白质补到约 45 g"
+   ]
+  ],
+  "groups": [
+   [
+    "牛肉",
+    [
+     [
+      "steak-strips",
+      "瘦牛排条",
+      130,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "cornstarch",
+      "玉米淀粉",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋（只用蛋清）",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "paprika",
+      "红椒粉等调料",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "cooking-spray",
+      "喷油",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "酱汁",
+    [
+     [
+      "light-soy",
+      "低盐酱油",
+      4,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sweet-chili",
+      "泰式甜辣酱",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "ketchup",
+      "番茄酱",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "bell-pepper",
+      "彩椒",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "洋葱",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "broccoli",
+      "西兰花",
+      100,
+      "g",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "印度香米（生）",
+      45,
+      "g",
+      "grain",
+      "|≈ 熟饭 ¾ 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉条调味，裹蛋清再薄裹一层玉米淀粉。",
+   "空气炸锅 200°C 炸 10–12 分钟。",
+   "锅里炒彩椒、洋葱和西兰花 3 分钟，加酱汁煮到冒泡。",
+   "倒入牛肉翻匀，配 ¾ 碗饭。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "lean_steak",
+     130
+    ],
+    [
+     "cornstarch",
+     15
+    ],
+    [
+     "egg_white",
+     33
+    ],
+    [
+     "oil",
+     2
+    ],
+    [
+     "light_soy",
+     60
+    ],
+    [
+     "honey",
+     10
+    ],
+    [
+     "sweet_chili_sauce",
+     15
+    ],
+    [
+     "ketchup",
+     15
+    ],
+    [
+     "bell_pepper",
+     120
+    ],
+    [
+     "onion",
+     55
+    ],
+    [
+     "broccoli",
+     100
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     120
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "pistachio-froyo-cups",
+ "zh": "开心果冻酸奶杯",
+ "en": "Pistachio frozen yogurt cups",
+ "cuisine": "甜点",
+ "type": "D",
+ "creator": "@dietitianrose",
+ "url": "https://www.instagram.com/dietitianrose/reel/C9c-iJZIx0s/",
+ "src": "C9c-iJZIx0s",
+ "base": 8,
+ "time": "10 分钟 + 冷冻 3 小时",
+ "blurb": "希腊酸奶、开心果和蜂蜜打到顺滑，倒进纸杯模冷冻，吃的时候淋一点黑巧克力、撒开心果碎。",
+ "basenote": "做 6–8 个，按 8 个、每人 1 个算。做法在原文置顶评论里，这里按常规整理。",
+ "hero": [
+  "pistachio",
+  "greek-yogurt",
+  "honey"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "greek-yogurt",
+      "希腊酸奶",
+      500,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "pistachio",
+      "开心果（去壳）",
+      100,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜或枫糖浆",
+      1.5,
+      "tbsp",
+      "pantry",
+      "|1–2 tbsp"
+     ]
+    ]
+   ],
+   [
+    "可选",
+    [
+     [
+      "chocolate",
+      "黑巧克力，融化",
+      30,
+      "g",
+      "pantry",
+      "a"
+     ],
+     [
+      "pistachio",
+      "开心果碎",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "开心果（泡不泡都行）和希腊酸奶、蜂蜜用强力搅拌机打到顺滑。",
+   "分装进 6–8 个松饼纸杯，放在松饼模里。",
+   "冷冻至少 3 小时到变硬。",
+   "吃之前室温放 5 分钟，淋一点融化的黑巧克力，撒开心果碎。"
+  ],
+  "nnote": "甜点，不套 650 规则。用 2% 希腊酸奶计算。",
+  "calc": {
+   "div": 8,
+   "items": [
+    [
+     "greek_yogurt_2",
+     500
+    ],
+    [
+     "pistachios",
+     100
+    ],
+    [
+     "honey",
+     32
+    ],
+    [
+     "dark_chocolate",
+     30
+    ]
+   ]
+  }
+ }
+}

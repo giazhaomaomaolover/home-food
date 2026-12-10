@@ -1,0 +1,300 @@
+300|Red wine vinegar
+301|Wraps
+302|Whole-wheat tortillas
+303|Garlic dip
+304|Avocado
+305|Red onion, thinly sliced
+306|small
+307|Mixed salad greens
+308|Lean ground beef
+309|Potatoes
+310|Tomato
+311|Homemade burger sauce
+312|recipe not given; counted as mayo + ketchup + pickles
+313|Lettuce
+314|Yogurt burger sauce
+315|Chicken (raw)
+316|Greek yogurt (seasoned)
+317|Brown rice (uncooked)
+318|Bell peppers (sautéed)
+319|Cherry tomatoes
+320|Pinto beans
+321|Guacamole
+322|Taco seasoning
+323|Shredded lettuce
+324|Tomato, diced
+325|Shredded cheese
+326|counted as 30 g
+327|Salsa
+328|Ube condensed milk
+329|amount not given in the post
+330|Matcha powder
+331|3–4 oz
+332|Red dates (jujube)
+333|4–5 dates, about 15 g
+334|Dried longan
+335|Brown sugar (kokuto)
+336|about 15 g
+337|Bell pepper, cut in strips
+338|Shiitake mushrooms, sliced
+339|White onion, sliced
+340|Shrimp
+341|Garlic powder, black pepper
+342|Beef
+343|Lean steak strips
+344|Paprika, cayenne, salt, pepper, chili flakes
+345|Cooking spray
+346|counted as 1 tsp
+347|Low-sodium soy sauce
+348|4–5 tbsp
+349|Thai sweet chili sauce
+350|Ketchup
+351|Bell pepper
+352|Onion
+353|Basmati rice (uncooked)
+354|post says serve with rice; 60 g ≈ 1 bowl cooked
+355|Eggs (whites only)
+356|Paprika and other seasonings
+357|Broccoli
+358|≈ ¾ bowl cooked
+359|Air-fried chicken
+360|Chicken thighs or breast
+361|Flour
+362|Cornflakes (crushed)
+363|about 90 g
+364|Buffalo sauce
+365|Unsalted butter
+366|Zero-calorie hot sauce
+367|Toom garlic dip
+368|Quick pickles
+369|Cucumber, sliced
+370|Vinegar
+371|most of it stays in the brine
+372|Seasonings of choice
+373|Chicken breast
+374|Sides
+375|Carrot sticks
+376|Celery sticks
+377|Fish
+378|White fish fillets (the creator prefers Chilean sea bass)
+379|7 oz each
+380|Shaoxing wine
+381|a little
+382|Ginger and scallion
+383|Ginger
+384|Scallions
+385|Soy dressing
+386|Warm water
+387|Cooking oil (for the hot-oil pour)
+388|post says serve with rice; 60 g per person ≈ 1 bowl cooked
+389|White fish fillets (sea bass or cod)
+390|Gai lan (Chinese broccoli)
+391|Baked egg
+392|Cottage cheese
+393|Salt, black pepper, garlic powder
+394|Lavash flatbread
+395|Cheese
+396|a little oil
+397|Lemons, washed and cut in pieces
+398|3–4
+399|Fresh ginger
+400|about 6 inches
+401|Fresh turmeric
+402|or 1½ tbsp ground turmeric
+403|Lemongrass
+404|about 60 g
+405|add up to ½ cup more if needed
+406|Honey or agave (optional)
+407|Beef short rib
+408|about 200 g
+409|Carrot
+410|Daikon radish
+411|about 400 g
+412|Garlic
+413|Ginger slices
+414|Star anise
+415|Bay leaf
+416|Sichuan peppercorns
+417|15–20 peppercorns
+418|Seasoning (1 tbsp = 15 ml)
+419|Spicy doubanjiang (chili bean paste)
+420|Rock sugar
+421|Rice wine
+422|Oil (for searing the beef)
+423|Noodles
+424|Noodles (dry)
+425|100 g per person
+426|Leafy greens
+427|Beef shank
+428|Seasoning
+429|Oil
+430|70 g per person
+431|Trader Joe's frozen shrimp scampi
+432|counted as a 1 lb bag
+433|Capellini (angel hair)
+434|Lemon (optional)
+435|Trader Joe's frozen shrimp scampi
+436|Capellini
+437|Squash purée
+438|Butternut squash, peeled and cubed
+439|Yellow onion (small)
+440|Whole head of garlic
+441|Italian sausage
+442|Gnocchi
+443|Fresh sage
+444|Fresh thyme
+445|Olive oil (for the sausage)
+446|about 1 tbsp per person
+447|Chicken Italian sausage
+448|Gnocchi
+449|Sage
+450|Anchovy fish sauce (or regular fish sauce)
+451|Salmon
+452|Salmon fillets (4–6 oz)
+453|Coconut sugar
+454|Red curry paste
+455|Garlic powder
+456|plus a little for searing
+457|Curry sauce
+458|Sweet onion (small), roughly diced
+459|Bell pepper, roughly diced
+460|Fresh ginger, minced
+461|Full-fat coconut milk (13.5 oz)
+462|Fish sauce
+463|Lime juice
+464|Cilantro, roughly chopped
+465|Sweet onion, diced
+466|Bell pepper, diced
+467|3 tbsp for the eggs + 2 tbsp for the tomatoes
+468|Scallions, cut in lengths, whites and greens separated
+469|Tomatoes, cut in wedges
+470|White pepper
+471|MSG
+472|Egg whites
+473|Cocktail sausages
+474|10–12 in the post
+475|Onion, sliced
+476|Udon (vacuum-packed)
+477|Gochujang
+478|Gochugaru (Korean chili flakes)
+479|oat or soy milk also work
+480|or use more milk
+481|Scallions, chopped
+482|Mushrooms, sliced
+483|Bok choy
+484|about ⅔ pack per person
+485|2% milk
+486|Frozen chicken strips
+487|Ketchup (reduced sugar)
+488|Sriracha
+489|Garlic purée
+490|Chili
+491|Skin-on chicken thighs
+492|plus 1 tsp to finish
+493|4–5 slices
+494|15–20 cloves
+495|Thai bird's eye chilies
+496|Thai basil
+497|Skinless chicken thighs
+498|King oyster mushrooms, cut in chunks
+499|Thai basil
+500|Shrimp filling
+501|Shrimp (peeled, deveined)
+502|Scallions, minced
+503|Milk bread slices
+504|Oil for frying
+505|counted as about 2 tbsp absorbed
+506|Dipping sauce
+507|Kewpie mayo
+508|Sambal
+509|Cookies
+510|Butter (melted and cooled)
+511|Granulated sugar
+512|Vanilla extract
+513|All-purpose flour
+514|Baking powder
+515|Baking soda
+516|Mascarpone cream
+517|Mascarpone
+518|Powdered sugar
+519|Agave or honey
+520|Matcha powder (for dusting)
+521|Frozen mango
+522|counted as about 100 g
+523|0% Greek yogurt
+524|Banana
+525|Chia seeds
+526|Ground turmeric (optional)
+527|Coconut water
+528|post says "a splash"
+529|Cake
+530|Soaking milk
+531|Sweetened condensed milk
+532|about 397 g
+533|Evaporated milk (unsweetened)
+534|about 354 ml
+535|Instant coffee
+536|Cold heavy cream
+537|Patties
+538|Ground chicken
+539|Cilantro, chopped
+540|Ground coriander
+541|Garam masala
+542|Sumac
+543|Chili garlic sauce
+544|Ground turmeric
+545|Oil (for searing the patties)
+546|To assemble
+547|Burger buns
+548|Tomato slices
+549|Red onion slices
+550|Mayonnaise
+551|1 tbsp each
+552|Salmon fillets (6 oz)
+553|Teriyaki sauce
+554|Ginger paste
+555|Sweet chili mayo (optional)
+556|Sriracha
+557|Sweet chili sauce
+558|Jasmine rice (uncooked)
+559|Broccolini
+560|Chili crisp
+561|Salmon fillets (5 oz)
+562|Sweet chili yogurt sauce
+563|Turkish rolls (or ciabatta)
+564|about 240 g
+565|Cherry tomatoes
+566|Lemon (zest)
+567|Prosciutto, thinly sliced
+568|about 100 g
+569|Olive oil (for the bread)
+570|Vinaigrette
+571|Chives, chopped
+572|Basil leaves
+573|Burrata
+574|about 250 g
+575|Large eggs
+576|Marinade
+577|Onion, chopped
+578|Red chilies, chopped
+579|Korean green chili, chopped
+580|Rice syrup or honey
+581|White sesame seeds
+582|Filling
+583|Wonton wrappers
+584|about 45 wrappers
+585|Ground pork
+586|Homemade chili oil sauce
+587|Black vinegar
+588|Chili powder
+589|Hot oil
+590|Steak and shrimp
+591|Raw shrimp (peeled, deveined)
+592|Top sirloin, diced
+593|Marinade (one batch for each protein, combined)
+594|Garlic butter
+595|Unsalted butter (softened)
+596|Yum yum sauce
+597|Melted butter
+598|Fried rice
+599|Frozen peas and carrots

@@ -1,0 +1,387 @@
+{
+ "id": "tomato-egg",
+ "zh": "番茄炒蛋",
+ "en": "Tomato egg",
+ "cuisine": "中式",
+ "type": "M",
+ "creator": "@derekkchen",
+ "url": "https://www.instagram.com/derekkchen/reel/DAGwZ4xv4zs/",
+ "src": "DAGwZ4xv4zs",
+ "base": 2,
+ "time": "约 15 分钟",
+ "blurb": "蛋炒到半凝固先盛出，番茄煮出汁加番茄酱和蚝油，再把蛋放回去。",
+ "basenote": "原文没写份数：4 个蛋按 2 人份，配米饭。",
+ "hero": [
+  "tomato",
+  "egg",
+  "scallion"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "oil",
+      "食用油",
+      5,
+      "tbsp",
+      "pantry",
+      "|炒蛋 3 tbsp + 炒番茄 2 tbsp"
+     ],
+     [
+      "scallion",
+      "葱，切段分葱白葱绿",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "tomato",
+      "番茄，切块",
+      4,
+      "个",
+      "veg",
+      "|3–4 个"
+     ],
+     [
+      "water",
+      "水",
+      2,
+      "tbsp",
+      "other",
+      "x"
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oyster-sauce",
+      "蚝油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ketchup",
+      "番茄酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "white-pepper",
+      "白胡椒粉",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "msg",
+      "味精",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "白米（生）",
+      120,
+      "g",
+      "grain",
+      "a|每人 60 g ≈ 熟饭 1 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "葱切段，番茄切块。",
+   "鸡蛋打散，加一小撮盐。",
+   "炒锅中大火热 3 tbsp 油，倒蛋液炒到刚凝固还有点流动（30–45 秒），盛出。",
+   "同一锅再加 2 tbsp 油，炒香葱白 30 秒。",
+   "放番茄和一点水。",
+   "番茄煮软出汁后，加酱油、蚝油、糖、番茄酱、白胡椒和味精。",
+   "煮到汁变稠，放回炒蛋拌匀。",
+   "淋香油，撒葱绿。"
+  ],
+  "nnote": "原文用了 5 tbsp 油，一人约 300 kcal 来自油。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "egg",
+     200
+    ],
+    [
+     "oil",
+     68
+    ],
+    [
+     "green_onion",
+     30
+    ],
+    [
+     "tomato",
+     500
+    ],
+    [
+     "light_soy",
+     5
+    ],
+    [
+     "oyster_sauce",
+     12
+    ],
+    [
+     "sugar",
+     8
+    ],
+    [
+     "ketchup",
+     34
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     158
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "油",
+    "5 tbsp → 1½ tbsp",
+    "不粘锅炒蛋 1 tbsp 就够滑嫩"
+   ],
+   [
+    "鸡蛋",
+    "4 个 → 4 个 + 2 个蛋白",
+    "蛋白质更多，分量不变"
+   ],
+   [
+    "米饭",
+    "每人 1 碗 → ¾ 碗",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "egg",
+      "鸡蛋",
+      4,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "egg-white",
+      "蛋白",
+      2,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "oil",
+      "食用油",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "tomato",
+      "番茄",
+      4,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oyster-sauce",
+      "蚝油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ketchup",
+      "番茄酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "white-pepper",
+      "白胡椒粉",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "配餐",
+    [
+     [
+      "rice",
+      "白米（生）",
+      90,
+      "g",
+      "grain",
+      "|每人 45 g ≈ 熟饭 ¾ 碗"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "蛋和蛋白打散加盐。",
+   "不粘锅中大火热 1 tbsp 油，蛋液炒到半凝固盛出。",
+   "加 ½ tbsp 油炒葱白，放番茄和水煮出汁，加调味煮稠。",
+   "放回炒蛋，淋香油，撒葱绿，配 ¾ 碗饭。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "egg",
+     200
+    ],
+    [
+     "egg_white",
+     66
+    ],
+    [
+     "oil",
+     20
+    ],
+    [
+     "green_onion",
+     30
+    ],
+    [
+     "tomato",
+     500
+    ],
+    [
+     "light_soy",
+     5
+    ],
+    [
+     "oyster_sauce",
+     12
+    ],
+    [
+     "sugar",
+     8
+    ],
+    [
+     "ketchup",
+     34
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ],
+   "plate": [
+    [
+     "rice_cooked",
+     120
+    ]
+   ]
+  }
+ }
+}

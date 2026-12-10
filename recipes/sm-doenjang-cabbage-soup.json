@@ -1,0 +1,150 @@
+{
+ "id": "sm-doenjang-cabbage-soup",
+ "zh": "白菜大酱汤",
+ "en": "Soybean soup with cabbage (배추국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-doenjang-cabbage-soup",
+ "base": 4,
+ "time": "25–35 分钟",
+ "blurb": "鳀鱼高汤化开大酱和蒜，加白菜煮软，再放洋葱、鱼露，可加豆芽、辣椒粉和辣椒。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 319–320 页（从 Sohn-mat 网站整理）。4 人份。配米饭（不含在热量里）。",
+ "hero": [
+  "cabbage",
+  "doenjang",
+  "broth"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "anchovy-broth",
+      "鳀鱼昆布高汤",
+      6,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "doenjang",
+      "韩式大酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      4.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "napa",
+      "白菜，切 1 寸片",
+      2,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soybean-sprouts",
+      "黄豆芽（可选）",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丁",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      4.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "gochugaru",
+      "粗辣椒粉（可选）",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒片（可选）",
+      3,
+      "片",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "高汤大火煮开，拌入大酱和蒜滚 7–8 分钟。",
+   "放白菜滚 5 分钟，加洋葱、鱼露和可选的豆芽、辣椒粉、辣椒，再煮约 10 分钟到白菜软；放葱花上桌。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "anchovy_broth",
+     1440
+    ],
+    [
+     "doenjang",
+     36
+    ],
+    [
+     "garlic",
+     14
+    ],
+    [
+     "napa",
+     150
+    ],
+    [
+     "bean_sprouts",
+     70
+    ],
+    [
+     "onion",
+     80
+    ],
+    [
+     "fish_sauce",
+     27
+    ],
+    [
+     "green_onion",
+     25
+    ]
+   ]
+  },
+  "nnote": "清汤，建议配一份蛋白质。"
+ }
+}

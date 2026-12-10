@@ -1,0 +1,125 @@
+{
+ "id": "arayes-skewers",
+ "zh": "牛肉卷饼烤串（Arayes）",
+ "en": "Arayes skewers",
+ "cuisine": "中东",
+ "type": "M",
+ "creator": "@rachellikatz",
+ "url": "https://www.instagram.com/rachellikatz/reel/C7U8b83Pq91/",
+ "src": "C7U8b83Pq91",
+ "base": 4,
+ "time": "约 30 分钟",
+ "blurb": "薄薄一层调味牛肉末抹在卷饼上卷起，穿成串切段，烤到外脆里多汁。",
+ "basenote": "原文 4 张卷饼，按 4 人份；蘸酱不计。",
+ "hero": [
+  "ground-beef",
+  "tortilla",
+  "parsley"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "tortilla",
+      "10 寸卷饼",
+      4,
+      "张",
+      "grain",
+      ""
+     ],
+     [
+      "ground-beef",
+      "牛肉末",
+      1,
+      "lb",
+      "meat",
+      "a|按 85/15 算"
+     ],
+     [
+      "onion",
+      "洋葱，切很碎",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "新鲜欧芹碎",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ketchup",
+      "番茄酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉末、洋葱、欧芹、香料和番茄酱拌匀。",
+   "卷饼摊平，均匀抹一薄层肉馅。",
+   "卷成长条，其余卷饼一样做完。",
+   "几条并排放好，用 4–5 根签子穿起来，签子之间留宽一点。",
+   "用快刀在签子之间切开，变成一串串肉卷。",
+   "放烤架上每面烤到喜欢的熟度，配喜欢的蘸酱。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "flour_tortilla",
+     280
+    ],
+    [
+     "ground_beef_85",
+     454
+    ],
+    [
+     "onion",
+     75
+    ],
+    [
+     "parsley",
+     15
+    ],
+    [
+     "ketchup",
+     17
+    ]
+   ]
+  }
+ }
+}

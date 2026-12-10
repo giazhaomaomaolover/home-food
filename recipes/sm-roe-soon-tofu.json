@@ -1,0 +1,173 @@
+{
+ "id": "sm-roe-soon-tofu",
+ "zh": "鳕鱼子嫩豆腐锅",
+ "en": "Roe soon tofu (알 순두부)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-roe-soon-tofu",
+ "base": 1,
+ "time": "25–35 分钟 + 解冻过夜、冷冻 2 小时",
+ "blurb": "冷冻鳕鱼子先解冻、抹盐再冻硬，和蔬菜一起下辣汤，分三次加嫩豆腐。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 95–97 页（从 Sohn-mat 网站整理）。一锅一人份，不含米饭。",
+ "hero": [
+  "tofu",
+  "roe",
+  "zucchini"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "汤",
+    [
+     [
+      "beef-broth",
+      "牛肉高汤（不够可再加 ¼ 杯）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi，按口味增减）",
+      2,
+      "tbsp",
+      "pantry",
+      "|书里的基础酱：粗辣椒粉、蒜、盐等调成，可用 1:1 韩式辣椒粉 + 蒜泥代替"
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "mixed-veg",
+      "综合蔬菜（西葫芦、洋葱、蘑菇、白萝卜）",
+      0.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soft-tofu",
+      "特嫩豆腐（11 oz 一盒）",
+      1,
+      "盒",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（收尾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "小鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "腌鱼子",
+    [
+     [
+      "cod-roe",
+      "冷冻无盐鳕鱼子（或明太子）",
+      0.5,
+      "cup",
+      "frozen",
+      ""
+     ],
+     [
+      "salt",
+      "海盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鱼子放冰箱解冻一夜，冷水略冲擦干，切 1 寸段，四面抹盐，再冷冻至少 2 小时，要煮时才拿出来。",
+   "小砂锅大火，一半高汤加辣椒酱和蒜泥，大滚约 5 分钟。",
+   "放蔬菜、冻鱼子和剩下的高汤，轻轻拨开，滚到蔬菜软；鱼子吸汤太多就再加最多 ¼ 杯高汤。",
+   "分三次下豆腐，每次划成大块沿锅底推，滚起来再加下一份。",
+   "大火滚到锅中心冒大泡，约 10 分钟。淋一点麻油、撒葱花，打一个蛋别搅，等蛋白凝固，连锅垫着上桌配饭。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "beef_broth",
+     240
+    ],
+    [
+     "dadaegi",
+     34
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "soft_tofu",
+     312
+    ],
+    [
+     "sesame_oil",
+     4
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "egg",
+     44
+    ],
+    [
+     "cod_roe",
+     80
+    ],
+    [
+     "zucchini",
+     20
+    ],
+    [
+     "onion",
+     15
+    ],
+    [
+     "mushroom",
+     10
+    ],
+    [
+     "daikon",
+     15
+    ]
+   ]
+  }
+ }
+}

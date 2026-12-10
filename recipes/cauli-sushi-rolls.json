@@ -1,0 +1,165 @@
+{
+ "id": "cauli-sushi-rolls",
+ "zh": "低碳花椰菜米寿司卷",
+ "en": "Low-carb Japanese sushi rolls",
+ "cuisine": "日式",
+ "type": "M",
+ "creator": "@fullgreen.official",
+ "url": "https://www.instagram.com/fullgreen.official/p/ByXT1vTp8ZL/",
+ "src": "ByXT1vTp8ZL",
+ "base": 1,
+ "time": "约 15 分钟",
+ "blurb": "用花椰菜米加亚麻籽代替寿司饭，卷牛油果、芒果和红椒。",
+ "basenote": "原文做 2 卷，按 1 人一餐算。",
+ "hero": [
+  "nori",
+  "avocado",
+  "mango"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "寿司卷",
+    [
+     [
+      "nori",
+      "海苔",
+      2,
+      "张",
+      "pantry",
+      ""
+     ],
+     [
+      "cauli-rice",
+      "花椰菜米",
+      1,
+      "包",
+      "veg",
+      "a|按 200 g 一包算"
+     ],
+     [
+      "tamari",
+      "tamari 酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "flaxseed",
+      "亚麻籽粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果，切片",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "mango",
+      "芒果，切条",
+      0.33,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "red-pepper",
+      "红椒，切条",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "coriander",
+      "香菜",
+      4,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "可选配料",
+    [
+     [
+      "pickled-ginger",
+      "寿司姜",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "wasabi",
+      "芥末",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差蛋黄酱",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "花椰菜米和 tamari、亚麻籽粉拌匀。",
+   "海苔铺在寿司帘上，铺一半花椰菜米，顶端留 2–3 cm。中间横放一条馅料，从下往上卷紧压实。",
+   "第二张海苔照做。",
+   "每卷切段，配寿司姜、芥末和 tamari 吃。"
+  ],
+  "nnote": "作者标的是每卷约 177 kcal，两卷约 350，和我的估算接近。蛋白质只有约 9 g，当一餐偏少，可以加一份三文鱼或毛豆。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "nori",
+     6
+    ],
+    [
+     "cauli_rice",
+     200
+    ],
+    [
+     "light_soy",
+     16
+    ],
+    [
+     "flaxseed",
+     7
+    ],
+    [
+     "avocado",
+     100
+    ],
+    [
+     "mango",
+     70
+    ],
+    [
+     "bell_pepper",
+     60
+    ],
+    [
+     "coriander",
+     5
+    ]
+   ]
+  }
+ }
+}

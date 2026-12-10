@@ -1,0 +1,165 @@
+{
+ "id": "meatball-glass-noodle-soup",
+ "zh": "猪肉丸粉丝白菜汤",
+ "en": "Meatball & glass noodle soup",
+ "cuisine": "中式",
+ "type": "M",
+ "creator": "@eatswithjamie",
+ "url": "https://www.instagram.com/eatswithjamie/reel/DFHFx5guO39/",
+ "src": "DFHFx5guO39",
+ "base": 2,
+ "time": "约 25 分钟",
+ "blurb": "日式鸡肉丸锅和狮子头汤的混合版：清汤煮猪肉丸、白菜、胡萝卜和粉丝，口味偏清淡。",
+ "basenote": "原文没写份数和步骤：按 2 人份，步骤按食材整理。",
+ "hero": [
+  "ground-pork",
+  "napa-cabbage",
+  "glass-noodles"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "汤",
+    [
+     [
+      "stock",
+      "鸡高汤",
+      4,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "napa-cabbage",
+      "大白菜叶，切段",
+      3,
+      "片",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜，切小块",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "glass-noodles",
+      "粉丝（泡软）",
+      0.5,
+      "把",
+      "grain",
+      "|约 50 g"
+     ]
+    ]
+   ],
+   [
+    "肉丸",
+    [
+     [
+      "ground-pork",
+      "猪肉碎",
+      150,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      2,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "bouillon",
+      "鸡精/高汤粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "cornstarch",
+      "玉米淀粉",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "猪肉碎加酱油、高汤粉、姜粉、盐和玉米淀粉，顺一个方向搅到起胶，团成小丸子。",
+   "高汤加酱油烧开，放胡萝卜煮 5 分钟。",
+   "转小火，下肉丸煮 6–8 分钟到浮起熟透。",
+   "放白菜和泡软的粉丝，再煮 3 分钟。尝味，按口味加盐。"
+  ],
+  "nnote": "作者说偏清淡，可以按口味加调味。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "chicken_stock",
+     946
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "napa",
+     120
+    ],
+    [
+     "carrot",
+     70
+    ],
+    [
+     "glass_noodles_dry",
+     50
+    ],
+    [
+     "ground_pork",
+     150
+    ],
+    [
+     "ginger",
+     2
+    ],
+    [
+     "cornstarch",
+     12
+    ]
+   ]
+  }
+ }
+}

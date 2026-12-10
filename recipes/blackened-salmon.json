@@ -1,0 +1,235 @@
+{
+ "id": "blackened-salmon",
+ "zh": "黑椒香料三文鱼配烤生菜和牛油果酱",
+ "en": "Blackened salmon with grilled lettuce & avocado cream",
+ "cuisine": "美式",
+ "type": "M",
+ "creator": "@thegoodbite",
+ "url": "https://www.instagram.com/thegoodbite/reel/C9SngDqojDP/",
+ "src": "C9SngDqojDP",
+ "base": 2,
+ "time": "约 25 分钟",
+ "blurb": "三文鱼裹烟熏红椒和牛至煎出焦香外壳，配烤过的罗马生菜、少量米饭和牛油果酸奶酱。",
+ "basenote": "原文只列了购物清单，步骤是我按常规做法整理的。原文煮 100 g 米但只用 100 g 熟饭，两人分。",
+ "hero": [
+  "salmon",
+  "avocado",
+  "lettuce"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "香料",
+    [
+     [
+      "smoked-paprika",
+      "烟熏红椒粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "oregano",
+      "干牛至",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-powder",
+      "温和辣椒粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "主料",
+    [
+     [
+      "rice",
+      "茉莉香米（生）",
+      100,
+      "g",
+      "grain",
+      "|只用 100 g 熟饭"
+     ],
+     [
+      "salmon",
+      "三文鱼排（110 g）",
+      2,
+      "块",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "特级初榨橄榄油",
+      0.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "lettuce",
+      "罗马生菜",
+      1,
+      "颗",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬角",
+      2,
+      "块",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "牛油果酱",
+    [
+     [
+      "avocado",
+      "熟牛油果",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "greek-yogurt",
+      "0% 希腊酸奶",
+      100,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "cilantro",
+      "香菜碎",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜",
+      1,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "冷水",
+      1,
+      "tbsp",
+      "other",
+      "x"
+     ],
+     [
+      "salt",
+      "盐",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "煮米饭。",
+   "香料混匀，均匀抹在三文鱼上。",
+   "平底锅中大火放橄榄油，三文鱼每面煎 3–4 分钟，外壳焦黑、里面刚熟。",
+   "生菜纵向对半切，切面朝下在热锅或烤盘上烤 1–2 分钟到有焦痕。",
+   "牛油果、酸奶、柠檬汁、香菜、蒜和一点盐打成顺滑的酱，太稠就加冷水。",
+   "盘里放生菜、三文鱼、一小份米饭，淋牛油果酱，配柠檬角。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "spices",
+     6
+    ],
+    [
+     "rice_cooked",
+     100
+    ],
+    [
+     "salmon",
+     220
+    ],
+    [
+     "olive_oil",
+     7
+    ],
+    [
+     "salad_greens",
+     300
+    ],
+    [
+     "avocado",
+     150
+    ],
+    [
+     "greek_yogurt_0",
+     100
+    ],
+    [
+     "lemon_juice",
+     20
+    ],
+    [
+     "coriander",
+     10
+    ],
+    [
+     "garlic",
+     3
+    ]
+   ]
+  }
+ }
+}

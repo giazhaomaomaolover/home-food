@@ -1,0 +1,118 @@
+{
+ "id": "sm-kimchi-soup",
+ "zh": "泡菜清汤（kimchi guk）",
+ "en": "Kimchi soup (김치국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-kimchi-soup",
+ "base": 4,
+ "time": "25–35 分钟",
+ "blurb": "老泡菜切细加泡菜汁和鳀鱼高汤大滚到泡菜透明，加洋葱和鱼露，比泡菜锅清淡。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 318 页（从 Sohn-mat 网站整理）。4 人份。配米饭（不含在热量里）。",
+ "hero": [
+  "kimchi",
+  "broth",
+  "onion"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "kimchi",
+      "老白菜泡菜，切细",
+      1.5,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "kimchi-brine",
+      "泡菜汁（汤色淡可再加 1 汤匙）",
+      3,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "anchovy-broth",
+      "鳀鱼昆布高汤",
+      6,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱丝",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      4.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "泡菜和泡菜汁先下锅，再加高汤和蒜；汤色太淡就再加 1 汤匙泡菜汁。",
+   "大滚 15–20 分钟到泡菜软而透明，加洋葱和鱼露再滚 5–10 分钟，边煮边撇沫；放葱花关火。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "kimchi",
+     225
+    ],
+    [
+     "anchovy_broth",
+     1440
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "onion",
+     115
+    ],
+    [
+     "fish_sauce",
+     27
+    ],
+    [
+     "green_onion",
+     20
+    ]
+   ]
+  },
+  "nnote": "清汤，建议配一份蛋白质。"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "avocado-sushi-boats",
+ "zh": "牛油果寿司船",
+ "en": "Avocado sushi boats",
+ "cuisine": "日式",
+ "type": "M",
+ "creator": "@alexawhatsfordinner",
+ "url": "https://www.instagram.com/alexawhatsfordinner/reel/C9Tcf6lvG9X/",
+ "src": "C9Tcf6lvG9X",
+ "base": 2,
+ "time": "约 30 分钟",
+ "blurb": "半个牛油果当船，填寿司饭淋酱油，再铺辣蛋黄酱拌金枪鱼丁，挤鳗鱼酱。",
+ "basenote": "2 个牛油果做 4 艘船，按 2 人份、每人 2 艘算。",
+ "hero": [
+  "tuna",
+  "avocado",
+  "rice"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "tuna",
+      "刺身级金枪鱼，切 1 cm 丁",
+      6,
+      "oz",
+      "meat",
+      ""
+     ],
+     [
+      "kewpie",
+      "丘比蛋黄酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "scallion",
+      "葱花",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜小丁",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "avocado",
+      "熟牛油果，对半去核",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "rice",
+      "寿司米（生）",
+      0.5,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "light-soy",
+      "酱油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "eel-sauce",
+      "鳗鱼酱",
+      null,
+      "",
+      "pantry",
+      "a|按 1 tbsp 算"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "寿司米按包装煮好。",
+   "金枪鱼丁加蛋黄酱和是拉差拌匀，再加约四分之三的葱花和黄瓜丁拌匀。",
+   "牛油果去核的凹洞里填寿司饭，淋酱油。",
+   "铺上金枪鱼，撒剩下的葱花和芝麻，挤鳗鱼酱。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "tuna_raw",
+     170
+    ],
+    [
+     "kewpie",
+     14
+    ],
+    [
+     "gochujang",
+     17
+    ],
+    [
+     "green_onion",
+     20
+    ],
+    [
+     "cucumber",
+     35
+    ],
+    [
+     "avocado",
+     300
+    ],
+    [
+     "rice_dry",
+     100
+    ],
+    [
+     "light_soy",
+     32
+    ],
+    [
+     "sesame_seeds",
+     3
+    ],
+    [
+     "eel_sauce",
+     20
+    ]
+   ]
+  }
+ }
+}

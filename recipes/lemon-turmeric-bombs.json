@@ -1,0 +1,111 @@
+{
+ "id": "lemon-turmeric-bombs",
+ "zh": "柠檬姜黄冰块茶",
+ "en": "Lemon turmeric tea bombs",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@caprililly",
+ "url": "https://www.instagram.com/caprililly/reel/DDiRCG2PxjS/",
+ "src": "DDiRCG2PxjS",
+ "base": 12,
+ "time": "10 分钟 + 冷冻 3 小时",
+ "blurb": "柠檬、鲜姜、鲜姜黄和香茅打碎冻成小冰块，每次取一块冲热水。",
+ "basenote": "原文做 10–12 块，按 12 杯算。",
+ "hero": [
+  "lemon",
+  "turmeric",
+  "lemongrass"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "lemon",
+      "柠檬，洗净切块",
+      3.5,
+      "个",
+      "veg",
+      "|3–4 个"
+     ],
+     [
+      "ginger",
+      "鲜姜",
+      55,
+      "g",
+      "veg",
+      "|约 6 英寸"
+     ],
+     [
+      "turmeric",
+      "鲜姜黄",
+      55,
+      "g",
+      "veg",
+      "|或姜黄粉 1½ tbsp"
+     ],
+     [
+      "lemongrass",
+      "香茅",
+      3,
+      "根",
+      "veg",
+      "|约 60 g"
+     ],
+     [
+      "water",
+      "水",
+      1.5,
+      "cup",
+      "other",
+      "x|需要时最多再加 ½ cup"
+     ],
+     [
+      "honey",
+      "蜂蜜或龙舌兰糖浆（可选）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      null,
+      "",
+      "pantry",
+      "|一小撮"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "所有材料放进料理机打碎，太稠就加一点水。",
+   "倒进冰格（2 寸的格子可做 10–12 块），冷冻至少 3 小时或过夜。",
+   "喝的时候取一块放进杯子，冲开水搅匀。想要就过滤，加一小撮黑胡椒，按口味加蜂蜜。"
+  ],
+  "nnote": "饮品，不套 650 规则。每杯不加蜂蜜约 15 kcal。",
+  "calc": {
+   "div": 12,
+   "items": [
+    [
+     "lemon_whole",
+     350
+    ],
+    [
+     "ginger",
+     55
+    ],
+    [
+     "ginger",
+     55
+    ],
+    [
+     "lemongrass",
+     60
+    ]
+   ]
+  }
+ }
+}

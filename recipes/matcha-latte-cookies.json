@@ -1,0 +1,204 @@
+{
+ "id": "matcha-latte-cookies",
+ "zh": "抹茶拿铁软饼干",
+ "en": "Matcha latte cookies",
+ "cuisine": "烘焙",
+ "type": "D",
+ "bakery": true,
+ "creator": "@sevilays_world",
+ "url": "https://www.instagram.com/sevilays_world/reel/DAY7L5rMC3P/",
+ "src": "DAY7L5rMC3P",
+ "base": 12,
+ "time": "约 30 分钟",
+ "blurb": "抹茶软饼干，上面挤一团马斯卡彭奶油，再筛一层抹茶粉。",
+ "basenote": "原文没写做几块：按 12 块算。步骤原文只写了烤温和时间，其余按常规饼干做法整理。",
+ "hero": [
+  "matcha",
+  "mascarpone",
+  "butter"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "饼干",
+    [
+     [
+      "butter",
+      "黄油（融化放凉）",
+      110,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "sugar",
+      "白砂糖",
+      200,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "鸡蛋（大）",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "vanilla",
+      "香草精",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "flour",
+      "中筋面粉",
+      200,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "baking-powder",
+      "泡打粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "baking-soda",
+      "小苏打",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "matcha",
+      "抹茶粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "马斯卡彭奶油",
+    [
+     [
+      "mascarpone",
+      "马斯卡彭",
+      200,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "vanilla",
+      "香草精",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "powdered-sugar",
+      "糖粉",
+      75,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "agave",
+      "龙舌兰糖浆或蜂蜜",
+      20,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      120,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "matcha",
+      "抹茶粉（筛面）",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "融化的黄油和砂糖搅匀，加鸡蛋和香草精。",
+   "面粉、泡打粉、小苏打、抹茶粉和盐过筛加入，拌成面团。",
+   "分成 12 份团圆压扁，放烤盘。",
+   "预热 180°C 上下火，烤 10–11 分钟，出炉放凉。",
+   "马斯卡彭、香草精、糖粉、龙舌兰糖浆和淡奶油打发到能挺立。",
+   "在饼干上挤一团奶油，筛抹茶粉。"
+  ],
+  "nnote": "烘焙甜点，不套 650 规则。每块（含奶油）约 330 kcal。",
+  "calc": {
+   "div": 12,
+   "items": [
+    [
+     "butter",
+     110
+    ],
+    [
+     "sugar",
+     200
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "flour",
+     200
+    ],
+    [
+     "matcha",
+     7
+    ],
+    [
+     "mascarpone",
+     200
+    ],
+    [
+     "powdered_sugar",
+     75
+    ],
+    [
+     "agave",
+     20
+    ],
+    [
+     "heavy_cream",
+     120
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "panzanella-burrata",
+ "zh": "面包番茄沙拉配脆火腿和布拉塔",
+ "en": "Panzanella with crispy prosciutto & burrata",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@recipesbyvictoria",
+ "url": "https://www.instagram.com/recipesbyvictoria/reel/C8WhtRfyeyM/",
+ "src": "C8WhtRfyeyM",
+ "base": 4,
+ "time": "约 45 分钟",
+ "blurb": "番茄撒盐滤出番茄水做油醋汁，拌烤脆的面包块，撒烤脆的帕尔玛火腿，最后撕开布拉塔。",
+ "basenote": "原文用 Bakers Delight 海盐土耳其面包；任何有嚼劲的面包都行。布拉塔没写量，按 2 球（250 g）。",
+ "hero": [
+  "cherry-tomato",
+  "burrata",
+  "prosciutto"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "turkish-bread",
+      "土耳其面包卷（或恰巴塔）",
+      2,
+      "个",
+      "grain",
+      "|约 240 g"
+     ],
+     [
+      "cherry-tomato",
+      "樱桃番茄",
+      400,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬（取皮）",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "prosciutto",
+      "帕尔玛火腿，薄片",
+      8,
+      "片",
+      "meat",
+      "|约 100 g"
+     ],
+     [
+      "olive-oil",
+      "橄榄油（烤面包）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "油醋汁",
+    [
+     [
+      "shallot",
+      "红葱头，切碎",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "chives",
+      "细香葱碎",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "oregano",
+      "干牛至",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "red-wine-vinegar",
+      "红酒醋",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "上桌",
+    [
+     [
+      "basil",
+      "罗勒叶",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "burrata",
+      "布拉塔奶酪",
+      2,
+      "球",
+      "dairy",
+      "a|约 250 g"
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "樱桃番茄对半切，放在架在碗上的滤网里，撒盐拌匀，静置 30 分钟让番茄水滴到碗里。",
+   "面包撕成 2 cm 小块铺烤盘，淋橄榄油、刨柠檬皮；火腿也放上烤盘，180°C 烤 10 分钟。",
+   "用滤出来的番茄水加红葱头、细香葱、牛至、红酒醋和蜂蜜，边搅边加橄榄油做成油醋汁。",
+   "番茄、面包、油醋汁和罗勒拌匀，把脆火腿捏碎撒上，布拉塔撕开铺匀。",
+   "撒黑胡椒就可以吃。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "turkish_bread",
+     240
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "prosciutto",
+     100
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "shallot",
+     20
+    ],
+    [
+     "red_wine_vinegar",
+     60
+    ],
+    [
+     "honey",
+     21
+    ],
+    [
+     "olive_oil",
+     54
+    ],
+    [
+     "burrata",
+     250
+    ]
+   ]
+  }
+ }
+}

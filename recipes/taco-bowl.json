@@ -1,0 +1,313 @@
+{
+ "id": "taco-bowl",
+ "zh": "塔可牛肉碗",
+ "en": "Taco bowl",
+ "cuisine": "墨西哥",
+ "type": "M",
+ "creator": "@bodyinnovator",
+ "url": "https://www.instagram.com/bodyinnovator/reel/DEVTYWpsWEb/",
+ "src": "DEVTYWpsWEb",
+ "base": 1,
+ "time": "约 25 分钟",
+ "blurb": "瘦牛肉碎加塔可调料，配糙米、牛油果、生菜番茄和奶酪。",
+ "basenote": "原文是 4 款碗的食材清单，没写步骤，下面按食材整理。",
+ "hero": [
+  "ground-beef",
+  "brown-rice",
+  "avocado"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "ground-beef",
+      "瘦牛肉碎",
+      200,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "brown-rice",
+      "糙米（生）",
+      50,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "taco-seasoning",
+      "塔可调料",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "lettuce",
+      "生菜丝",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "tomato",
+      "番茄，切丁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "洋葱，切丁",
+      0.25,
+      "个",
+      "veg",
+      "a"
+     ],
+     [
+      "cheddar",
+      "奶酪丝",
+      1,
+      "把",
+      "dairy",
+      "a|按 30 g 算"
+     ],
+     [
+      "greek-yogurt-2",
+      "希腊酸奶",
+      1,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "糙米煮熟。",
+   "不粘锅炒牛肉碎和洋葱，撒塔可调料炒匀。",
+   "碗里放糙米、牛肉，摆生菜、番茄、牛油果，撒奶酪，加一勺希腊酸奶。"
+  ],
+  "nnote": "奶酪\"一把\"按 30 g 算。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "ground_beef_93",
+     200
+    ],
+    [
+     "brown_rice_dry",
+     50
+    ],
+    [
+     "avocado",
+     100
+    ],
+    [
+     "spices",
+     5
+    ],
+    [
+     "salad_greens",
+     30
+    ],
+    [
+     "tomato",
+     60
+    ],
+    [
+     "onion",
+     30
+    ],
+    [
+     "cheddar",
+     30
+    ],
+    [
+     "greek_yogurt_2",
+     15
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "牛油果",
+    "½ 个 → ¼ 个",
+    ""
+   ],
+   [
+    "奶酪",
+    "一把（30 g）→ 15 g",
+    "塔可调料和莎莎酱撑起味道"
+   ],
+   [
+    "牛肉",
+    "200 g → 150 g",
+    "蛋白质仍有约 45 g"
+   ],
+   [
+    "糙米",
+    "50 g → 35 g",
+    ""
+   ],
+   [
+    "加料",
+    "+ 莎莎酱 3 tbsp、生菜番茄加量",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "ground-beef",
+      "瘦牛肉碎",
+      150,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "brown-rice",
+      "糙米（生）",
+      35,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "taco-seasoning",
+      "塔可调料",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "lettuce",
+      "生菜丝",
+      2,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "tomato",
+      "番茄，切丁",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "洋葱，切丁",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "cheddar",
+      "奶酪丝",
+      15,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "salsa",
+      "莎莎酱",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "greek-yogurt-2",
+      "希腊酸奶",
+      1,
+      "tbsp",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "糙米煮熟。",
+   "不粘锅炒牛肉碎和洋葱，撒塔可调料。",
+   "装碗，多放生菜番茄，加牛油果、奶酪、莎莎酱和希腊酸奶。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "ground_beef_93",
+     150
+    ],
+    [
+     "brown_rice_dry",
+     35
+    ],
+    [
+     "avocado",
+     50
+    ],
+    [
+     "spices",
+     5
+    ],
+    [
+     "salad_greens",
+     60
+    ],
+    [
+     "tomato",
+     120
+    ],
+    [
+     "onion",
+     30
+    ],
+    [
+     "cheddar",
+     15
+    ],
+    [
+     "salsa",
+     45
+    ],
+    [
+     "greek_yogurt_2",
+     15
+    ]
+   ]
+  }
+ }
+}

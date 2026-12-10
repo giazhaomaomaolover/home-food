@@ -1,0 +1,196 @@
+{
+ "id": "sm-braised-fish-radish",
+ "zh": "辣炖银鳕鱼萝卜",
+ "en": "Braised fish with radish and vegetables (생선조림)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-braised-fish-radish",
+ "base": 7,
+ "time": "40–50 分钟",
+ "blurb": "萝卜片垫底，铺上银鳕鱼块、辣椒、青椒仔和洋葱，淋辣腌酱和调味酱油，不盖盖边浇汁边煮到汤汁收一半。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 275–276 页（从 Sohn-mat 网站整理）。原书 6–8 人份，按 7 人算。酱汁按吃进一半算。",
+ "hero": [
+  "fish",
+  "radish",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鱼和菜",
+    [
+     [
+      "daikon",
+      "韩国白萝卜，去皮",
+      1,
+      "lb",
+      "veg",
+      ""
+     ],
+     [
+      "black-cod",
+      "银鳕鱼，处理干净（有鱼头可留）",
+      3,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "jalapeno",
+      "墨西哥辣椒，切片",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "shishito",
+      "青椒仔（shishito）",
+      2,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "中等黄洋葱，切 1 cm 片",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱，切 2 寸段",
+      1,
+      "把",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "炖汁",
+    [
+     [
+      "red-pepper-marinade",
+      "辣味腌酱（书里的基础酱：辣椒调味酱 + 糖浆 + 辣椒酱等）",
+      1.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "seasoned-soy",
+      "调味酱油（书里的基础酱油，可用酱油 + 少许糖和水代替）",
+      1.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2.5,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      4.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.5,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      0.5,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻（装饰）",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "萝卜切约 1 cm 厚、2 寸宽的片，单层铺锅底；上面放 2 寸鱼块，再放辣椒和青椒仔（太长的切半），最后铺洋葱和葱段。",
+   "辣腌酱、调味酱油、蒜、麻油、胡椒、姜和水拌匀，均匀淋上去。",
+   "大火煮开，不盖盖滚 20–30 分钟，不停舀汁浇在上面，直到汤汁收一半、鱼肉紧实熟透；撒芝麻。"
+  ],
+  "calc": {
+   "div": 7,
+   "items": [
+    [
+     "daikon",
+     454
+    ],
+    [
+     "black_cod",
+     1150
+    ],
+    [
+     "shishito",
+     120
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "green_onion",
+     80
+    ],
+    [
+     "red_pepper_marinade",
+     215
+    ],
+    [
+     "seasoned_soy",
+     215
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "sesame_oil",
+     20
+    ],
+    [
+     "sesame_seeds",
+     4
+    ]
+   ]
+  },
+  "nnote": "银鳕鱼按去骨可食约 1150 g 算。"
+ }
+}

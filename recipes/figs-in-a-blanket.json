@@ -1,0 +1,110 @@
+{
+ "id": "figs-in-a-blanket",
+ "zh": "生火腿裹无花果羊奶酪",
+ "en": "Figs in a blanket",
+ "cuisine": "地中海",
+ "type": "S",
+ "creator": "@crowded_kitchen",
+ "url": "https://www.instagram.com/crowded_kitchen/reel/C_Bjw03y4MP/",
+ "src": "C_Bjw03y4MP",
+ "base": 4,
+ "time": "约 25 分钟",
+ "blurb": "无花果对半挖一点心，填香草羊奶酪，用生火腿裹紧烤到底部酥脆，淋蜂蜜和意大利黑醋膏。",
+ "basenote": "做 12 个，4 人分。",
+ "hero": [
+  "fig",
+  "prosciutto",
+  "goat-cheese"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "fig",
+      "大无花果，对半切",
+      6,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "prosciutto",
+      "生火腿，纵向对半切",
+      6,
+      "片",
+      "meat",
+      ""
+     ],
+     [
+      "goat-cheese",
+      "香草羊奶酪",
+      0.25,
+      "cup",
+      "dairy",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "balsamic-glaze",
+      "意大利黑醋膏",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 375°F（190°C）。",
+   "无花果对半切，用小勺挖掉一点果肉（留着拌酸奶）。",
+   "每个凹洞填约 1 tsp 羊奶酪。",
+   "用半片生火腿紧紧裹住无花果，裹松了奶酪会流出来。",
+   "切面朝下放在不粘烤盘上，烤 15–18 分钟到底部火腿酥脆、无花果变软。",
+   "稍凉后装盘，淋蜂蜜和黑醋膏，磨黑胡椒，趁热吃。"
+  ],
+  "nnote": "小吃，不套 650 规则。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "fig",
+     300
+    ],
+    [
+     "prosciutto",
+     90
+    ],
+    [
+     "goat_cheese",
+     60
+    ],
+    [
+     "honey",
+     21
+    ],
+    [
+     "balsamic_glaze",
+     15
+    ]
+   ]
+  }
+ }
+}

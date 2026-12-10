@@ -1,0 +1,94 @@
+{
+ "id": "longan-date-milk",
+ "zh": "桂圆红枣热牛奶",
+ "en": "Longan & red date hot milk",
+ "cuisine": "饮品",
+ "type": "K",
+ "creator": "@yuyuan_hsu",
+ "url": "https://www.instagram.com/yuyuan_hsu/reel/DEHwtbSy8nG/",
+ "src": "DEHwtbSy8nG",
+ "base": 2,
+ "time": "约 15 分钟",
+ "blurb": "红枣桂圆干先煮出甜香，加黑糖，再兑牛奶小火温热。",
+ "basenote": "300 g 牛奶按 2 杯算。",
+ "hero": [
+  "red-dates",
+  "longan",
+  "milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "red-dates",
+      "红枣",
+      4,
+      "个",
+      "pantry",
+      "|4–5 个，约 15 g"
+     ],
+     [
+      "longan",
+      "桂圆干",
+      15,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "brown-sugar",
+      "黑糖",
+      1,
+      "tbsp",
+      "pantry",
+      "|约 15 g"
+     ],
+     [
+      "water",
+      "水",
+      150,
+      "g",
+      "other",
+      "x"
+     ],
+     [
+      "milk",
+      "牛奶",
+      300,
+      "g",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "红枣洗净，用剪刀去籽，和桂圆干、水一起小火煮约 10 分钟。",
+   "加黑糖搅到完全融化，红枣煮软后倒入牛奶，最小火加热 1 分钟即可。别开大火，也别久煮。"
+  ],
+  "nnote": "饮品，不套 650 规则。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "jujube_dried",
+     15
+    ],
+    [
+     "longan_dried",
+     15
+    ],
+    [
+     "brown_sugar",
+     15
+    ],
+    [
+     "whole_milk",
+     300
+    ]
+   ]
+  }
+ }
+}

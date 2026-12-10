@@ -1,0 +1,192 @@
+{
+ "id": "protein-breakfast-muffins",
+ "zh": "高蛋白早餐麦满分（备餐）",
+ "en": "High-protein breakfast muffins",
+ "cuisine": "英式",
+ "type": "B",
+ "creator": "@panaceapalm",
+ "url": "https://www.instagram.com/panaceapalm/reel/C5n9FLItoOx/",
+ "src": "C5n9FLItoOx",
+ "base": 6,
+ "time": "约 40 分钟",
+ "blurb": "蜂蜜烟熏辣椒牛肉饼、烤蛋片、低脂芝士片和是拉差蛋黄酱夹进英式松饼，包锡纸冷藏一周。",
+ "basenote": "做 6 个，作者标每个 381 kcal / 40 g 蛋白。原文只有食材和保存方法，做法是我按常规整理的。",
+ "hero": [
+  "ground-beef",
+  "egg",
+  "english-muffin"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "蜂蜜烟熏辣椒牛肉饼",
+    [
+     [
+      "ground-beef",
+      "瘦牛肉末",
+      720,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion-powder",
+      "洋葱粉",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "parsley",
+      "干欧芹",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chipotle",
+      "烟熏辣椒酱 chipotle paste",
+      20,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "honey",
+      "蜂蜜",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "蛋片",
+    [
+     [
+      "egg",
+      "大鸡蛋，打散",
+      6,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "chives",
+      "细香葱（可选）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ],
+   [
+    "是拉差蛋黄酱",
+    [
+     [
+      "mayo",
+      "超低脂蛋黄酱",
+      45,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差",
+      15,
+      "g",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "组装",
+    [
+     [
+      "english-muffin",
+      "英式松饼",
+      6,
+      "个",
+      "grain",
+      ""
+     ],
+     [
+      "cheese",
+      "低脂芝士片",
+      6,
+      "片",
+      "dairy",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉末加所有调味料、烟熏辣椒酱和蜂蜜拌匀，分 6 个压成比松饼大一点的饼。",
+   "喷一点油，每面煎 3–4 分钟到熟。",
+   "蛋液加盐和葱花倒进喷油的烤盘，180°C 烤 12–15 分钟到凝固，切成 6 块。",
+   "蛋黄酱和是拉差拌匀。",
+   "松饼对半切，抹酱，放牛肉饼、芝士片和蛋片，盖上。",
+   "用锡纸包好冷藏，最多 7 天。吃时拆掉锡纸，用湿厨房纸包着微波 2 分钟，中途翻面。"
+  ],
+  "calc": {
+   "div": 6,
+   "items": [
+    [
+     "ground_beef_93",
+     720
+    ],
+    [
+     "chipotle_adobo",
+     20
+    ],
+    [
+     "honey",
+     21
+    ],
+    [
+     "egg",
+     300
+    ],
+    [
+     "light_mayo",
+     45
+    ],
+    [
+     "gochujang",
+     15
+    ],
+    [
+     "english_muffin",
+     342
+    ],
+    [
+     "light_cheese_single",
+     120
+    ]
+   ]
+  }
+ }
+}

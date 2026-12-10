@@ -1,0 +1,345 @@
+{
+ "id": "creamy-shrimp-linguine",
+ "zh": "番茄奶油大虾扁意面",
+ "en": "Shrimp linguine",
+ "cuisine": "意大利",
+ "type": "M",
+ "creator": "@fooduice.pasta",
+ "url": "https://www.instagram.com/fooduice.pasta/p/C6BvjZ4I4Uu/",
+ "src": "C6BvjZ4I4Uu",
+ "base": 4,
+ "time": "约 30 分钟",
+ "blurb": "阿根廷红虾裹香料煎一下，蒜香黄油里加番茄酱和淡奶油煮成粉色酱汁，拌扁意面。",
+ "basenote": "原文没写份数，300 g 意面按 4 人份。",
+ "hero": [
+  "shrimp",
+  "cream",
+  "pasta"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "shrimp",
+      "阿根廷红虾",
+      400,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "butter",
+      "黄油",
+      3,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "tomato-sauce",
+      "番茄酱汁",
+      200,
+      "ml",
+      "pantry",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      500,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "pasta",
+      "扁意面 linguine",
+      300,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "spice",
+      "蒜粉、红椒粉、烟熏红椒粉、牛至各 1 tsp",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "虾去壳吸干，加各 1 tsp 香料拌匀。",
+   "锅里放橄榄油，虾每面煎 1–2 分钟，盛出。",
+   "加黄油和蒜末，小火煎到蒜金黄。",
+   "加番茄酱汁和淡奶油，放回虾，中火一起煮 10 分钟，再补一点香料。",
+   "拌入煮到弹牙的意面和欧芹碎。"
+  ],
+  "nnote": "500 ml 淡奶油约 1,700 kcal，是热量大头。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "shrimp_raw",
+     400
+    ],
+    [
+     "spices",
+     12
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "butter",
+     42
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "tomato_sauce",
+     200
+    ],
+    [
+     "heavy_cream",
+     500
+    ],
+    [
+     "pasta_dry",
+     300
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "淡奶油",
+    "500 ml → 150 ml 淡奶油 + 200 ml 2% 牛奶",
+    "番茄和奶油的粉色酱汁还在，稍稀一点"
+   ],
+   [
+    "黄油",
+    "3 tbsp → 1 tbsp",
+    ""
+   ],
+   [
+    "橄榄油",
+    "1 tbsp → 1 tsp",
+    ""
+   ],
+   [
+    "意面",
+    "300 g → 240 g",
+    ""
+   ],
+   [
+    "虾",
+    "400 g → 500 g",
+    ""
+   ],
+   [
+    "番茄酱汁",
+    "200 → 300 ml",
+    ""
+   ],
+   [
+    "加菜",
+    "+ 菠菜 150 g",
+    ""
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "shrimp",
+      "阿根廷红虾",
+      500,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "butter",
+      "黄油",
+      1,
+      "tbsp",
+      "dairy",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "tomato-sauce",
+      "番茄酱汁",
+      300,
+      "ml",
+      "pantry",
+      ""
+     ],
+     [
+      "cream",
+      "淡奶油",
+      150,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "milk",
+      "2% 牛奶",
+      200,
+      "ml",
+      "dairy",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      150,
+      "g",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "pasta",
+      "扁意面",
+      240,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "spice",
+      "蒜粉、红椒粉、烟熏红椒粉、牛至各 1 tsp",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "虾裹香料，1 tsp 油煎一下盛出。",
+   "1 tbsp 黄油炒蒜，加番茄酱汁、淡奶油和牛奶煮开，放回虾和菠菜煮 5 分钟。",
+   "拌意面和欧芹，太稠就加一点煮面水。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "shrimp_raw",
+     500
+    ],
+    [
+     "spices",
+     12
+    ],
+    [
+     "olive_oil",
+     4.5
+    ],
+    [
+     "butter",
+     14
+    ],
+    [
+     "garlic",
+     12
+    ],
+    [
+     "tomato_sauce",
+     300
+    ],
+    [
+     "heavy_cream",
+     150
+    ],
+    [
+     "milk_2pct",
+     200
+    ],
+    [
+     "spinach",
+     150
+    ],
+    [
+     "pasta_dry",
+     240
+    ]
+   ]
+  }
+ }
+}

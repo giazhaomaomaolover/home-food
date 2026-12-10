@@ -1,0 +1,169 @@
+{
+ "id": "sm-spicy-bbq-squid",
+ "zh": "辣烤鱿鱼",
+ "en": "Spicy BBQ squid (매운 오징어 구이)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-spicy-bbq-squid",
+ "base": 7,
+ "time": "15–25 分钟 + 腌 2 小时到过夜",
+ "blurb": "整只鱿鱼泡在糖、粗辣椒粉、辣酱、麻油、糖浆、蒜姜做的辣腌酱里，大火烤到刚变白，撒葱和芝麻。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 271–272 页（从 Sohn-mat 网站整理）。原书 6–8 人份，按 7 人算。腌汁只算吸进去的部分（约三成）。",
+ "hero": [
+  "squid",
+  "chili",
+  "sesame"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "sugar",
+      "白糖",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "gochugaru",
+      "粗韩式辣椒粉",
+      14,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      0.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      0.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "corn-syrup",
+      "玉米糖浆",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "酱油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      4,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      4,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "squid",
+      "整只鱿鱼，洗净（约 5–6 lb）",
+      6,
+      "只",
+      "meat",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "糖、辣椒粉、辣酱、麻油、糖浆、酱油、蒜、姜和黑胡椒拌成腌酱，鱿鱼裹匀，冷藏至少 2 小时或过夜。",
+   "烤架大火预热，鱿鱼烤 3–5 分钟翻一两次，刚变白就好；装盘撒葱花和芝麻。"
+  ],
+  "calc": {
+   "div": 7,
+   "items": [
+    [
+     "squid",
+     2500
+    ],
+    [
+     "sugar",
+     70
+    ],
+    [
+     "gochugaru",
+     30
+    ],
+    [
+     "gochujang",
+     70
+    ],
+    [
+     "sesame_oil",
+     50
+    ],
+    [
+     "corn_syrup",
+     50
+    ],
+    [
+     "garlic",
+     20
+    ],
+    [
+     "light_soy",
+     10
+    ],
+    [
+     "green_onion",
+     30
+    ]
+   ]
+  }
+ }
+}

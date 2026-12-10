@@ -1,0 +1,236 @@
+{
+ "id": "rice-cooker-bibimbap",
+ "zh": "电饭锅拌饭",
+ "en": "Rice cooker bibimbap",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "@carmenlyyy",
+ "url": "https://www.instagram.com/carmenlyyy/reel/C-QE6Y_PZff/",
+ "src": "C-QE6Y_PZff",
+ "base": 3,
+ "time": "约 40 分钟",
+ "blurb": "米、香菇和胡萝卜一起进电饭锅，煮好铺上菠菜、豆芽、黄瓜焖两分钟，加煎蛋和拌饭酱。",
+ "basenote": "原文 3–4 人份，按 3 人份算；原文写 1 个煎蛋，我按每人 1 个。",
+ "hero": [
+  "rice",
+  "gochujang",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "rice",
+      "短粒白米（泡过水）",
+      1.5,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      1.5,
+      "cup",
+      "other",
+      "x"
+     ],
+     [
+      "shiitake",
+      "香菇，切片（提前泡 1 小时）",
+      5,
+      "朵",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜，切丝",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜，切片",
+      0.5,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "bean-sprouts",
+      "豆芽",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "okra",
+      "秋葵，切片（可选）",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "egg",
+      "煎蛋",
+      3,
+      "个",
+      "meat",
+      "a"
+     ],
+     [
+      "oil",
+      "煎蛋用油",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "拌饭酱",
+    [
+     [
+      "gochujang",
+      "韩式辣酱",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜末",
+      1,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      1,
+      "tbsp",
+      "other",
+      "x"
+     ],
+     [
+      "sugar",
+      "白糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "香油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "米放进电饭锅洗干净，加水，水面比米稍高一点。",
+   "加 1 tbsp 香油拌匀，把胡萝卜丝和香菇片铺在米上，按煮饭键。",
+   "饭煮好后把菠菜、黄瓜、秋葵和豆芽铺在上面，保温状态盖盖焖 2 分钟。",
+   "每碗放一个煎蛋，淋拌饭酱，趁热拌着吃。"
+  ],
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "rice_dry",
+     280
+    ],
+    [
+     "shiitake",
+     75
+    ],
+    [
+     "carrot",
+     80
+    ],
+    [
+     "cucumber",
+     100
+    ],
+    [
+     "spinach",
+     60
+    ],
+    [
+     "bean_sprouts",
+     60
+    ],
+    [
+     "okra",
+     30
+    ],
+    [
+     "sesame_oil",
+     13.5
+    ],
+    [
+     "egg",
+     150
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "gochujang",
+     34
+    ],
+    [
+     "garlic",
+     9
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ]
+   ]
+  }
+ }
+}

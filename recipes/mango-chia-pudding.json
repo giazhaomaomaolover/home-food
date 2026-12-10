@@ -1,0 +1,95 @@
+{
+ "id": "mango-chia-pudding",
+ "zh": "芒果椰奶奇亚籽布丁",
+ "en": "Mango chia pudding",
+ "cuisine": "甜点",
+ "type": "D",
+ "creator": "@choosingchia",
+ "url": "https://www.instagram.com/choosingchia/reel/C9SibWgxyeh/",
+ "src": "C9SibWgxyeh",
+ "base": 2,
+ "time": "10 分钟 + 冷藏 3 小时",
+ "blurb": "椰奶和芒果打成顺滑的芒果奶，拌奇亚籽冷藏一夜，早餐或甜点都行。",
+ "hero": [
+  "chia",
+  "mango",
+  "coconut-milk"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "chia",
+      "奇亚籽",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "coconut-milk",
+      "罐装椰奶（全脂或淡椰奶都行）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "mango",
+      "大芒果，去皮切块",
+      1,
+      "个",
+      "veg",
+      "|约 1 cup"
+     ],
+     [
+      "maple",
+      "枫糖浆、蜂蜜或龙舌兰糖浆（可选）",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "vanilla",
+      "香草精",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "椰奶、芒果、糖浆和香草精放进料理机打到顺滑。",
+   "倒进装奇亚籽的碗里，搅 1–2 分钟到完全混匀。",
+   "盖好冷藏至少 3 小时或过夜让它凝固。",
+   "加新鲜芒果或喜欢的水果。"
+  ],
+  "nnote": "甜点，不套 650 规则。按全脂椰奶算；换淡椰奶每份约少 150 kcal。",
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "chia",
+     40
+    ],
+    [
+     "coconut_milk_full",
+     240
+    ],
+    [
+     "mango",
+     165
+    ],
+    [
+     "maple_syrup",
+     20
+    ]
+   ]
+  }
+ }
+}

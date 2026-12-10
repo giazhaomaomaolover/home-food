@@ -1,0 +1,164 @@
+{
+ "id": "churro-toast",
+ "zh": "吐司版吉事果卷",
+ "en": "Churro toast rolls",
+ "cuisine": "西式",
+ "type": "D",
+ "creator": "@ichomecafe",
+ "url": "https://www.instagram.com/ichomecafe/reel/DFzlZ8cTVpb/",
+ "src": "DFzlZ8cTVpb",
+ "base": 1,
+ "time": "约 15 分钟",
+ "blurb": "吐司擀平抹黄油卷起，蘸蛋奶液煎到金黄，滚肉桂糖，蘸巧克力酱。",
+ "basenote": "原文没写吐司几片：按 2 片、1 人份算。",
+ "hero": [
+  "bread",
+  "cinnamon",
+  "cocoa"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "吐司卷",
+    [
+     [
+      "bread",
+      "吐司",
+      2,
+      "片",
+      "grain",
+      "a"
+     ],
+     [
+      "butter",
+      "黄油",
+      2,
+      "tsp",
+      "dairy",
+      "a"
+     ],
+     [
+      "egg",
+      "鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "milk",
+      "牛奶",
+      30,
+      "g",
+      "dairy",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油（煎）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ],
+   [
+    "肉桂糖",
+    [
+     [
+      "sugar",
+      "白糖",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "cinnamon",
+      "肉桂粉",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "巧克力酱",
+    [
+     [
+      "cocoa",
+      "可可粉",
+      10,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      20,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "热水",
+      10,
+      "g",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "吐司用擀面杖擀平，抹黄油，卷起来，切掉两头。",
+   "鸡蛋加牛奶打匀，把吐司卷放进去泡一下。",
+   "锅里油烧热后转中火，吐司卷每面煎 40 秒到 1 分钟，翻面到全部金黄。",
+   "糖和肉桂粉混匀，吐司卷趁热滚一圈。",
+   "可可粉、糖和热水搅到溶解，做成巧克力酱。",
+   "装盘，蘸巧克力酱吃。"
+  ],
+  "nnote": "甜点，不套 650 规则。肉桂糖按粘上约 1 tbsp 算。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "white_bread",
+     60
+    ],
+    [
+     "butter",
+     10
+    ],
+    [
+     "egg",
+     50
+    ],
+    [
+     "whole_milk",
+     30
+    ],
+    [
+     "olive_oil",
+     13.5
+    ],
+    [
+     "sugar",
+     12
+    ],
+    [
+     "cocoa",
+     10
+    ],
+    [
+     "sugar",
+     20
+    ]
+   ]
+  }
+ }
+}

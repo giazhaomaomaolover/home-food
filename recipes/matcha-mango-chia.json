@@ -1,0 +1,109 @@
+{
+ "id": "matcha-mango-chia",
+ "zh": "抹茶芒果奇亚籽布丁",
+ "en": "Matcha mango chia pudding",
+ "cuisine": "甜点",
+ "type": "B",
+ "creator": "@kt.nutrition.pilates",
+ "url": "https://www.instagram.com/kt.nutrition.pilates/reel/C8ts4n7tw0l/",
+ "src": "C8ts4n7tw0l",
+ "base": 1,
+ "time": "10 分钟 + 冷藏 3 小时",
+ "blurb": "抹茶用热水化开，拌奇亚籽和抹茶蛋白粉冷藏凝固，铺压碎的芒果，再倒一点酸奶或豆浆。",
+ "basenote": "原文写全部约 312 大卡、蛋白 26 g，按 1 人份；牛奶或优格“少许”按 60 ml 算。",
+ "hero": [
+  "matcha",
+  "chia",
+  "mango"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "matcha",
+      "抹茶粉",
+      3,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "热水",
+      120,
+      "ml",
+      "other",
+      "x|原文没写量"
+     ],
+     [
+      "chia",
+      "奇亚籽",
+      30,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "protein-powder",
+      "抹茶蛋白粉",
+      20,
+      "g",
+      "pantry",
+      ""
+     ],
+     [
+      "mango",
+      "芒果",
+      0.33,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "milk",
+      "牛奶、豆浆或优格",
+      60,
+      "ml",
+      "dairy",
+      "a|少许"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "抹茶粉用热水化开。",
+   "加入奇亚籽拌匀。",
+   "稍凉后加入蛋白粉搅拌均匀。",
+   "冷藏 3 小时到凝固。",
+   "芒果压碎（用剪刀剪最快），铺在上面，再倒一点优格、牛奶或豆浆。"
+  ],
+  "nnote": "原文写 312 大卡，和我的估算接近。",
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "matcha",
+     3
+    ],
+    [
+     "chia",
+     30
+    ],
+    [
+     "protein_powder",
+     20
+    ],
+    [
+     "mango",
+     110
+    ],
+    [
+     "soy_milk",
+     60
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "id": "martini-pasta",
+ "cover": "covers/martini-pasta.jpg",
+ "hero": [
+  "castelvetrano",
+  "blue-cheese",
+  "mafaldine"
+ ],
+ "zh": "脏马天尼意面",
+ "en": "Dirty martini pasta",
+ "cuisine": "意大利",
+ "creator": "@honeyibaked",
+ "url": "https://www.instagram.com/honeyibaked/reel/DeflEmhJpCM/",
+ "base": 2,
+ "time": "约 25 分钟",
+ "blurb": "橄榄盐水的咸鲜，加蓝纹奶酪的冲味，配奶油酱。",
+ "versions": {
+  "orig": {
+   "n": {
+    "kcal": "610–770",
+    "P": "18–24",
+    "C": "57–90",
+    "F": "36",
+    "Fib": "4–6"
+   },
+   "status": "maybe",
+   "nnote": "原文只写\"2 份意面\"：按包装标准每人 56 g 干面约 610 kcal，按常见家常量每人 100 g 约 770 kcal。",
+   "groups": [
+    [
+     "主料",
+     [
+      [
+       "mafaldine",
+       "意面 mafaldine（干）",
+       2,
+       "份",
+       "grain",
+       "a|假设每份 56–100 g"
+      ],
+      [
+       "olive-oil",
+       "橄榄油",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "shallot",
+       "红葱头 shallot，切薄片",
+       1,
+       "个",
+       "veg"
+      ],
+      [
+       "garlic",
+       "蒜，切薄片",
+       5,
+       "瓣",
+       "veg"
+      ]
+     ]
+    ],
+    [
+     "酱汁",
+     [
+      [
+       "blue-cheese",
+       "蓝纹奶酪或 Gorgonzola",
+       2,
+       "tbsp",
+       "dairy"
+      ],
+      [
+       "parmesan",
+       "帕尔玛干酪（擦碎）",
+       0.25,
+       "cup",
+       "dairy",
+       "|另加上桌用量"
+      ],
+      [
+       "honey",
+       "蜂蜜",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "cream",
+       "淡奶油 heavy cream",
+       0.25,
+       "cup",
+       "dairy"
+      ],
+      [
+       "lemon",
+       "柠檬（取皮 ½ tsp、汁 1 tsp）",
+       1,
+       "个",
+       "veg"
+      ],
+      [
+       "castelvetrano",
+       "Castelvetrano 绿橄榄",
+       1,
+       "cup",
+       "pantry"
+      ],
+      [
+       "olive-brine",
+       "橄榄盐水（用罐里的）",
+       3,
+       "tbsp",
+       "pantry",
+       "x"
+      ],
+      [
+       "black-pepper",
+       "黑胡椒",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "pasta-water",
+       "煮面水",
+       1,
+       "cup",
+       "other",
+       "x|最多"
+      ]
+     ]
+    ],
+    [
+     "上桌",
+     [
+      [
+       "chives",
+       "细香葱",
+       null,
+       "",
+       "veg"
+      ],
+      [
+       "chili-flakes",
+       "红辣椒碎",
+       null,
+       "",
+       "pantry"
+      ],
+      [
+       "parmesan",
+       "帕尔玛干酪（上桌）",
+       2,
+       "tbsp",
+       "dairy",
+       "a|每人 1 份按 2 tbsp 算"
+      ]
+     ]
+    ]
+   ],
+   "steps": [
+    "煮意面，捞出前留 1 cup 煮面水。",
+    "中小火，用橄榄油把红葱头和蒜片炒软。",
+    "加 ¼ cup 面水，拌入蓝纹奶酪至融化。再加 ¼ cup 面水、淡奶油、蜂蜜和帕尔玛，搅到顺滑。",
+    "下意面，加柠檬汁、柠檬皮、黑胡椒、橄榄和橄榄盐水，翻拌到酱汁发亮、裹住面。太稠就加面水。",
+    "分碗，撒细香葱、辣椒碎和帕尔玛。"
+   ]
+  },
+  "light": {
+   "n": {
+    "kcal": "640",
+    "P": "44",
+    "C": "70",
+    "F": "21",
+    "Fib": "8"
+   },
+   "status": "ok",
+   "changes": [
+    [
+     "意面",
+     "2 份 → 每人 65 g 干面",
+     "酱汁不变，只是面少一些"
+    ],
+    [
+     "加蛋白质",
+     "+ 生虾仁，每人 100 g",
+     "虾和橄榄盐水的咸鲜很搭"
+    ],
+    [
+     "加蔬菜",
+     "+ 西兰花苗 broccolini，每人 150 g",
+     "和意面一起煮最后 2 分钟"
+    ],
+    [
+     "奶油",
+     "¼ cup → 1½ tbsp，另加无脂希腊酸奶 ¼ cup",
+     "蓝纹奶酪一点不减，奶香和冲味还在"
+    ],
+    [
+     "橄榄",
+     "1 cup → ⅔ cup",
+     "盐水 3 tbsp 不减"
+    ],
+    [
+     "油、蜂蜜、上桌帕尔玛",
+     "各减一半左右",
+     ""
+    ]
+   ],
+   "groups": [
+    [
+     "主料",
+     [
+      [
+       "pasta-dry",
+       "意面 mafaldine（干）",
+       130,
+       "g",
+       "grain"
+      ],
+      [
+       "shrimp",
+       "生虾仁",
+       200,
+       "g",
+       "meat"
+      ],
+      [
+       "broccolini",
+       "西兰花苗 broccolini",
+       300,
+       "g",
+       "veg"
+      ],
+      [
+       "olive-oil",
+       "橄榄油",
+       0.5,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "shallot",
+       "红葱头 shallot，切薄片",
+       1,
+       "个",
+       "veg"
+      ],
+      [
+       "garlic",
+       "蒜，切薄片",
+       5,
+       "瓣",
+       "veg"
+      ]
+     ]
+    ],
+    [
+     "酱汁",
+     [
+      [
+       "blue-cheese",
+       "蓝纹奶酪或 Gorgonzola",
+       2,
+       "tbsp",
+       "dairy"
+      ],
+      [
+       "parmesan",
+       "帕尔玛干酪（擦碎）",
+       3,
+       "tbsp",
+       "dairy"
+      ],
+      [
+       "honey",
+       "蜂蜜",
+       0.5,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "cream",
+       "淡奶油 heavy cream",
+       1.5,
+       "tbsp",
+       "dairy"
+      ],
+      [
+       "greek-yogurt",
+       "无脂希腊酸奶",
+       0.25,
+       "cup",
+       "dairy"
+      ],
+      [
+       "lemon",
+       "柠檬（取皮 ½ tsp、汁 1 tsp）",
+       1,
+       "个",
+       "veg"
+      ],
+      [
+       "castelvetrano",
+       "Castelvetrano 绿橄榄",
+       0.67,
+       "cup",
+       "pantry"
+      ],
+      [
+       "olive-brine",
+       "橄榄盐水（用罐里的）",
+       3,
+       "tbsp",
+       "pantry",
+       "x"
+      ],
+      [
+       "black-pepper",
+       "黑胡椒",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "pasta-water",
+       "煮面水",
+       1,
+       "cup",
+       "other",
+       "x|最多"
+      ]
+     ]
+    ],
+    [
+     "上桌",
+     [
+      [
+       "chives",
+       "细香葱",
+       null,
+       "",
+       "veg"
+      ],
+      [
+       "chili-flakes",
+       "红辣椒碎",
+       null,
+       "",
+       "pantry"
+      ],
+      [
+       "parmesan",
+       "帕尔玛干酪（上桌）",
+       1,
+       "tbsp",
+       "dairy",
+       "|每人约 ½ tbsp"
+      ]
+     ]
+    ]
+   ],
+   "steps": [
+    "煮意面，最后 2 分钟放入西兰花苗一起煮。捞出前留 1 cup 煮面水。",
+    "另起锅，用一半橄榄油把虾仁两面各煎 1 分钟到变色，盛出。",
+    "同一锅加剩下的油，中小火把红葱头和蒜片炒软。",
+    "加 ¼ cup 面水，拌入蓝纹奶酪至融化。再加 ¼ cup 面水、淡奶油、蜂蜜和帕尔玛，搅到顺滑。",
+    "关火，先拌入希腊酸奶（关火再加，避免遇热分离）。下意面、西兰花苗和虾仁，加柠檬汁、柠檬皮、黑胡椒、橄榄和盐水翻拌，太稠就加面水。",
+    "分碗，撒细香葱、辣椒碎和少量帕尔玛。"
+   ]
+  }
+ },
+ "type": "M",
+ "fixed": true,
+ "src": "DeflEmhJpCM"
+}

@@ -1,0 +1,210 @@
+{
+ "id": "sm-spicy-bbq-chicken",
+ "zh": "辣烤鸡",
+ "en": "Spicy BBQ chicken (매운 닭고기 구이)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-spicy-bbq-chicken",
+ "base": 4,
+ "time": "30–40 分钟 + 腌 5 小时到过夜",
+ "blurb": "鸡腿或鸡胸片泡在粗辣椒粉、糖、辣椒酱、辣椒调味酱、糖浆和蒜姜的辣汁里一夜，中大火烤到焦香，撒葱花芝麻。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 301–302 页（从 Sohn-mat 网站整理）。4 人份。腌汁只算吸进去的部分（约三成）。",
+ "hero": [
+  "chicken",
+  "chili",
+  "sesame"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "鸡和腌酱",
+    [
+     [
+      "gochugaru",
+      "粗韩式辣椒粉",
+      0.75,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "白糖",
+      0.5,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "酱油",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi）",
+      0.25,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "corn-syrup",
+      "玉米糖浆",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      1.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "ginger",
+      "姜泥",
+      0.75,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "chicken-thigh",
+      "去骨去皮鸡腿或鸡胸",
+      3,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      1.75,
+      "cup",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "烤和装饰",
+    [
+     [
+      "oil",
+      "植物油（刷烤架）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "熟芝麻",
+      null,
+      "",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "水和辣椒粉、糖、酱油、辣椒酱、辣椒调味酱、糖浆、蒜、麻油、胡椒和姜拌匀。鸡胸横剖成两片。鸡肉裹匀冷藏 5 小时或过夜。",
+   "烤架刷油中大火预热，一面烤到焦，翻面烤到最厚处 165°F，共约 20–30 分钟；撒葱花芝麻。平底锅版：中火两面上色，转小火 8–12 分钟。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "thigh_skinless",
+     1360
+    ],
+    [
+     "gochugaru",
+     25
+    ],
+    [
+     "sugar",
+     35
+    ],
+    [
+     "light_soy",
+     20
+    ],
+    [
+     "gochujang",
+     25
+    ],
+    [
+     "dadaegi",
+     20
+    ],
+    [
+     "corn_syrup",
+     20
+    ],
+    [
+     "garlic",
+     6
+    ],
+    [
+     "sesame_oil",
+     9
+    ],
+    [
+     "oil",
+     5
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "sesame_seeds",
+     4
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "id": "sm-combo-soon-tofu",
+ "zh": "综合嫩豆腐锅",
+ "en": "Combination soon tofu (섞어 순두부)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-combo-soon-tofu",
+ "base": 1,
+ "time": "50–65 分钟",
+ "blurb": "牛小排、花蛤和生蚝一起煮进辣汤，分三次下特嫩豆腐，最后打一个蛋。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 80–82 页（从 Sohn-mat 网站整理）。一锅一人份，不含米饭。",
+ "hero": [
+  "tofu",
+  "clam",
+  "egg"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "汤",
+    [
+     [
+      "beef-broth",
+      "牛肉高汤（自制或买的）",
+      1,
+      "cup",
+      "pantry",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi，按口味增减）",
+      2,
+      "tbsp",
+      "pantry",
+      "|书里的基础酱：粗辣椒粉、蒜、盐等调成，可用 1:1 韩式辣椒粉 + 蒜泥代替"
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "clams",
+      "小花蛤（最好 Manila）",
+      3,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "oysters",
+      "去壳小生蚝",
+      3,
+      "个",
+      "meat",
+      ""
+     ],
+     [
+      "soft-tofu",
+      "特嫩豆腐（11 oz 一盒）",
+      1,
+      "盒",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油（收尾）",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "小鸡蛋",
+      1,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ],
+   [
+    "腌牛肉",
+    [
+     [
+      "short-rib",
+      "牛小排边角肉，切小块",
+      0.25,
+      "cup",
+      "meat",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      0.125,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      0.125,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "海盐",
+      0.125,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "牛肉切小块，用蒜、麻油和盐抓匀，腌 20–30 分钟，同时准备其他材料。",
+   "锅放大火，先倒一半高汤，加辣椒酱、蒜泥和腌好的牛肉，煮滚到牛肉熟。",
+   "放花蛤和生蚝煮 4–6 分钟，花蛤开口、生蚝熟透；不开口的花蛤扔掉。",
+   "分三次下豆腐：先放半盒豆腐和剩下的高汤，用勺子划成大块，沿锅底轻轻推；撇掉浮沫。滚起来后放 ¼ 盒，再滚起来放最后 ¼ 盒。",
+   "大火滚到锅中心冒大泡，约 10 分钟。淋一点麻油、撒葱花，打一个蛋别搅，等蛋白凝固，连锅垫着上桌配饭。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "beef_broth",
+     240
+    ],
+    [
+     "dadaegi",
+     34
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "soft_tofu",
+     312
+    ],
+    [
+     "sesame_oil",
+     4
+    ],
+    [
+     "green_onion",
+     15
+    ],
+    [
+     "egg",
+     44
+    ],
+    [
+     "beef_trim",
+     40
+    ],
+    [
+     "clams",
+     30
+    ],
+    [
+     "oysters",
+     45
+    ]
+   ]
+  }
+ }
+}

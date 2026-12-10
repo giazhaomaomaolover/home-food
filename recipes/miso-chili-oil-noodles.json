@@ -1,0 +1,376 @@
+{
+ "id": "miso-chili-oil-noodles",
+ "zh": "味噌辣油拌面",
+ "en": "Miso chili oil noodles",
+ "cuisine": "中日融合",
+ "type": "M",
+ "creator": "@geniuseatss",
+ "url": "https://cookingwithgenius.com/miso-chili-noodles/",
+ "src": "C-XmbzIP5Ps",
+ "base": 2,
+ "time": "约 10 分钟",
+ "blurb": "味噌、辣油、酱油、米醋、麻油、糖和蒜姜调成酱，用一点煮面水化开，拌刀削面，撒葱花和花生碎。",
+ "basenote": "作者网站食谱，2 人份。面的量原文没写，按每人 100 g 干面算。",
+ "hero": [
+  "noodles",
+  "miso",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "酱",
+    [
+     [
+      "garlic",
+      "蒜末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "ginger",
+      "姜末",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "miso",
+      "味噌",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-oil",
+      "辣油",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "糖",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "water",
+      "煮面水",
+      2,
+      "tbsp",
+      "other",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "wheat-noodles",
+      "刀削面（干）",
+      200,
+      "g",
+      "grain",
+      "a"
+     ],
+     [
+      "green-onion",
+      "葱花",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "peanuts",
+      "花生碎",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "酱的材料在碗里拌匀。",
+   "面按包装煮熟。",
+   "沥面前舀 2 汤匙煮面水拌进酱里。",
+   "面倒进酱里拌到每根都裹上。",
+   "撒葱花、花生碎，想辣就再加辣油。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "garlic",
+     12
+    ],
+    [
+     "ginger",
+     3
+    ],
+    [
+     "miso",
+     34
+    ],
+    [
+     "chili_oil",
+     26
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "sesame_oil",
+     13
+    ],
+    [
+     "sugar",
+     12
+    ],
+    [
+     "wheat_noodles_dry",
+     200
+    ],
+    [
+     "green_onion",
+     10
+    ],
+    [
+     "peanut_butter",
+     0
+    ],
+    [
+     "almonds",
+     9
+    ]
+   ]
+  },
+  "nnote": "花生碎按 9 g 坚果估算。"
+ },
+ "light": {
+  "groups": [
+   [
+    "酱",
+    [
+     [
+      "garlic",
+      "蒜末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "ginger",
+      "姜末",
+      1,
+      "tsp",
+      "veg",
+      ""
+     ],
+     [
+      "miso",
+      "味噌",
+      2,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "chili-oil",
+      "辣油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "soy-sauce",
+      "酱油",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "rice-vinegar",
+      "米醋",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-oil",
+      "麻油",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sugar",
+      "糖",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "",
+    [
+     [
+      "wheat-noodles",
+      "刀削面（干）",
+      150,
+      "g",
+      "grain",
+      ""
+     ],
+     [
+      "ground-chicken",
+      "鸡肉末",
+      200,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "bok-choy",
+      "小白菜",
+      2,
+      "颗",
+      "veg",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "酱拌匀（辣油、麻油和糖都减量）。",
+   "鸡肉末在不粘锅里炒熟，加 1 汤匙酱炒匀。",
+   "面煮熟，最后 1 分钟放小白菜。",
+   "用 2 汤匙煮面水化开酱，拌面、菜和鸡肉，撒葱花。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "garlic",
+     12
+    ],
+    [
+     "ginger",
+     3
+    ],
+    [
+     "miso",
+     34
+    ],
+    [
+     "chili_oil",
+     13
+    ],
+    [
+     "light_soy",
+     15
+    ],
+    [
+     "sesame_oil",
+     4.5
+    ],
+    [
+     "sugar",
+     4
+    ],
+    [
+     "wheat_noodles_dry",
+     150
+    ],
+    [
+     "ground_chicken_lean",
+     200
+    ],
+    [
+     "bok_choy",
+     200
+    ],
+    [
+     "green_onion",
+     10
+    ]
+   ]
+  },
+  "changes": [
+   [
+    "面",
+    "200 g → 150 g",
+    ""
+   ],
+   [
+    "加蛋白质和菜",
+    "+ 200 g 鸡肉末、2 颗小白菜",
+    "原版几乎没有蛋白质"
+   ],
+   [
+    "油和糖",
+    "辣油 2 → 1 汤匙，麻油 1 汤匙 → 1 小匙，糖 1 汤匙 → 1 小匙，不放花生",
+    ""
+   ]
+  ]
+ }
+}

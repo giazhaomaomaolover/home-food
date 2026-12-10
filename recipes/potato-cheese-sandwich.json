@@ -1,0 +1,162 @@
+{
+ "id": "potato-cheese-sandwich",
+ "zh": "芝士土豆片“面包”三明治",
+ "en": "Cheesy potato crust sandwich",
+ "cuisine": "西式",
+ "type": "M",
+ "creator": "@stephifashion",
+ "url": "https://www.instagram.com/stephifashion/reel/C_fegmGtHhK/",
+ "src": "C_fegmGtHhK",
+ "base": 3,
+ "time": "约 45 分钟",
+ "blurb": "土豆切 2 mm 薄片叠成一片，撒奶酪烤到金黄当“面包”，夹牛油果酱、茅屋奶酪、番茄、黄瓜和水煮蛋。",
+ "basenote": "原文做 3 个三明治，按每人 1 个。",
+ "hero": [
+  "potato",
+  "cheese",
+  "avocado"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "土豆“面包”",
+    [
+     [
+      "potato",
+      "中等蜡质土豆",
+      2,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "oil",
+      "油（刷面）",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "cheese",
+      "奶酪碎",
+      100,
+      "g",
+      "dairy",
+      ""
+     ]
+    ]
+   ],
+   [
+    "馅",
+    [
+     [
+      "avocado",
+      "牛油果",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬汁",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "salt",
+      "盐、黑胡椒",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "cottage-cheese",
+      "茅屋奶酪",
+      1,
+      "盒",
+      "dairy",
+      "|约 200 g"
+     ],
+     [
+      "tomato",
+      "大番茄",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      0.5,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "egg",
+      "水煮蛋",
+      2,
+      "个",
+      "meat",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "土豆洗净切 2 mm 薄片（用刨片器最快）。",
+   "烤盘铺烘焙纸，土豆片每片重叠约 1/3 排成长方形，刷油，撒奶酪盖住所有接缝。",
+   "烤箱先 160°C 热风烤 10 分钟，再调到 180°C 烤到金黄。",
+   "稍放凉，翻面让奶酪面朝下，用厨房纸吸掉油，切成 6 片。",
+   "牛油果加柠檬汁、盐和胡椒压成泥。",
+   "一片土豆抹牛油果，铺茅屋奶酪、番茄、黄瓜和鸡蛋片，盖另一片。"
+  ],
+  "calc": {
+   "div": 3,
+   "items": [
+    [
+     "potato",
+     340
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "cheddar_grated",
+     100
+    ],
+    [
+     "avocado",
+     140
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "cottage_cheese",
+     200
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "cucumber",
+     150
+    ],
+    [
+     "egg",
+     100
+    ]
+   ]
+  }
+ }
+}

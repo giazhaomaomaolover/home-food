@@ -1,0 +1,278 @@
+{
+ "id": "salmon-bowl-feri",
+ "zh": "香煎三文鱼饭碗",
+ "en": "Pan-seared salmon bowl",
+ "cuisine": "美式日料",
+ "type": "M",
+ "creator": "@studiobyferi",
+ "url": "https://www.instagram.com/studiobyferi/reel/C7uf6kFSV3D/",
+ "src": "C7uf6kFSV3D",
+ "base": 1,
+ "time": "约 20 分钟",
+ "blurb": "白饭铺香煎三文鱼、黄瓜、毛豆、牛油果和发酵姜丝胡萝卜，挤是拉差，撒芝麻。",
+ "basenote": "原文只列了配料：按 1 人份、三文鱼 150 g 整理，做法是常规煎法。",
+ "hero": [
+  "salmon",
+  "avocado",
+  "edamame"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "rice",
+      "白饭",
+      1,
+      "碗",
+      "grain",
+      "a"
+     ],
+     [
+      "salmon",
+      "三文鱼",
+      150,
+      "g",
+      "meat",
+      "a"
+     ],
+     [
+      "oil",
+      "油",
+      1,
+      "tsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      0.5,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "edamame",
+      "毛豆仁",
+      0.33,
+      "cup",
+      "veg",
+      "a"
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.5,
+      "个",
+      "veg",
+      "a"
+     ],
+     [
+      "carrot",
+      "发酵姜丝胡萝卜（或腌胡萝卜）",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      "a"
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "三文鱼吸干水，撒盐，皮面朝下用一点油中大火煎 4 分钟，翻面再煎 2–3 分钟。",
+   "黄瓜切片、牛油果切片，毛豆煮熟。",
+   "碗里盛饭，铺三文鱼和所有配菜，挤是拉差，撒芝麻。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "rice_cooked",
+     200
+    ],
+    [
+     "salmon",
+     150
+    ],
+    [
+     "oil",
+     4.5
+    ],
+    [
+     "cucumber",
+     100
+    ],
+    [
+     "edamame",
+     50
+    ],
+    [
+     "avocado",
+     70
+    ],
+    [
+     "carrot",
+     30
+    ],
+    [
+     "sriracha",
+     15
+    ],
+    [
+     "sesame_seeds",
+     3
+    ]
+   ]
+  }
+ },
+ "light": {
+  "changes": [
+   [
+    "米饭",
+    "1 碗 → ½ 碗",
+    "多一根黄瓜补上分量"
+   ],
+   [
+    "牛油果",
+    "½ 个 → ¼ 个",
+    "是拉差和姜丝胡萝卜的味道够足"
+   ],
+   [
+    "煎鱼",
+    "1 tsp 油 → 不粘锅不放油",
+    "三文鱼本身的油就够"
+   ]
+  ],
+  "groups": [
+   [
+    "",
+    [
+     [
+      "rice",
+      "白饭",
+      0.5,
+      "碗",
+      "grain",
+      ""
+     ],
+     [
+      "salmon",
+      "三文鱼",
+      150,
+      "g",
+      "meat",
+      ""
+     ],
+     [
+      "cucumber",
+      "黄瓜",
+      1,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "edamame",
+      "毛豆仁",
+      0.33,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "avocado",
+      "牛油果",
+      0.25,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "carrot",
+      "发酵姜丝胡萝卜",
+      0.25,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "sriracha",
+      "是拉差辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "sesame-seeds",
+      "芝麻",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "三文鱼撒盐，不粘锅不放油，皮面朝下煎 4 分钟，翻面 2–3 分钟。",
+   "黄瓜和牛油果切片，毛豆煮熟。",
+   "½ 碗饭铺三文鱼和配菜，挤是拉差，撒芝麻。"
+  ],
+  "calc": {
+   "div": 1,
+   "items": [
+    [
+     "rice_cooked",
+     100
+    ],
+    [
+     "salmon",
+     150
+    ],
+    [
+     "cucumber",
+     200
+    ],
+    [
+     "edamame",
+     50
+    ],
+    [
+     "avocado",
+     35
+    ],
+    [
+     "carrot",
+     30
+    ],
+    [
+     "sriracha",
+     15
+    ],
+    [
+     "sesame_seeds",
+     3
+    ]
+   ]
+  }
+ }
+}

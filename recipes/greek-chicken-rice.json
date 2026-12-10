@@ -1,0 +1,250 @@
+{
+ "id": "greek-chicken-rice",
+ "zh": "希腊风味鸡腿配蔬菜饭",
+ "en": "Greek chicken bowl with \"sneaky\" veggie rice",
+ "cuisine": "地中海",
+ "type": "M",
+ "creator": "@michaeltchao",
+ "url": "https://www.instagram.com/michaeltchao/reel/DGPGrPYSBTN/",
+ "src": "DGPGrPYSBTN",
+ "base": 4,
+ "time": "腌 30 分钟 + 约 30 分钟",
+ "blurb": "芥末、牛至和百里香腌的鸡腿，配拌了胡萝卜、洋葱和菠菜的米饭。",
+ "hero": [
+  "chicken-thigh",
+  "rice-dry",
+  "spinach"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "腌鸡",
+    [
+     [
+      "chicken-thigh",
+      "去皮去骨鸡腿",
+      4,
+      "块",
+      "meat",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      4,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "oregano",
+      "干牛至",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "thyme",
+      "干百里香",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "mustard",
+      "黄芥末酱",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      1.5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "盐",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.25,
+      "tsp",
+      "pantry",
+      ""
+     ]
+    ]
+   ],
+   [
+    "蔬菜饭",
+    [
+     [
+      "rice-dry",
+      "印度香米 basmati（生）",
+      2,
+      "cup",
+      "grain",
+      ""
+     ],
+     [
+      "carrot",
+      "胡萝卜，切丁",
+      2,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "onion",
+      "洋葱，切丁",
+      0.5,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "shallot",
+      "红葱头，切末",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜，切末",
+      3,
+      "瓣",
+      "veg",
+      ""
+     ],
+     [
+      "spinach",
+      "菠菜（成株），切碎",
+      1,
+      "把",
+      "veg",
+      ""
+     ],
+     [
+      "sake",
+      "清酒或白葡萄酒",
+      null,
+      "",
+      "pantry",
+      "|一小勺"
+     ],
+     [
+      "oil",
+      "炒菜油",
+      1,
+      "tbsp",
+      "pantry",
+      "a|原文没写"
+     ]
+    ]
+   ],
+   [
+    "配餐建议",
+    [
+     [
+      "yogurt",
+      "希腊酸奶",
+      null,
+      "",
+      "dairy",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬",
+      null,
+      "",
+      "veg",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鸡腿和腌料抓匀，至少腌 30 分钟，腌一夜更入味。",
+   "米饭用电饭锅或锅煮好。鸡腿煎或烤熟（原文没写做法，煎烤都行）。",
+   "炒锅先下洋葱和胡萝卜炒约 5 分钟，再加红葱头和蒜炒 1 分钟，边炒边调味。",
+   "沿锅边淋一点清酒或白酒，加菠菜炒 30 秒关火。",
+   "蔬菜拌进米饭。配鸡腿、一勺希腊酸奶、挤柠檬汁，撒欧芹。可以配希腊沙拉或番茄黄瓜片。"
+  ],
+  "nnote": "2 cup 生米分 4 人，每人约 2 碗熟饭的量，所以热量偏高但还在 650 以内。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "thigh_skinless",
+     460
+    ],
+    [
+     "garlic",
+     21
+    ],
+    [
+     "herbs_dried",
+     2
+    ],
+    [
+     "mustard",
+     22
+    ],
+    [
+     "olive_oil",
+     20
+    ],
+    [
+     "rice_dry",
+     370
+    ],
+    [
+     "carrot",
+     120
+    ],
+    [
+     "onion",
+     55
+    ],
+    [
+     "shallot",
+     30
+    ],
+    [
+     "spinach",
+     340
+    ],
+    [
+     "oil",
+     13.5
+    ],
+    [
+     "shaoxing",
+     15
+    ]
+   ]
+  }
+ }
+}

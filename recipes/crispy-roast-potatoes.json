@@ -1,0 +1,109 @@
+{
+ "id": "crispy-roast-potatoes",
+ "zh": "超脆烤土豆",
+ "en": "Super crispy roasted potatoes",
+ "cuisine": "西式",
+ "type": "S",
+ "creator": "@maxiskitchen",
+ "url": "https://www.instagram.com/maxiskitchen/reel/C90O23OS4d9/",
+ "src": "C90O23OS4d9",
+ "base": 4,
+ "time": "约 1 小时",
+ "blurb": "水里加一点小苏打煮土豆，表面变得毛糙，拌油后烤出很厚的脆壳。",
+ "basenote": "原文没写份数，按 4 人份配菜算。",
+ "hero": [
+  "potato",
+  "olive-oil",
+  "parsley"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "potato",
+      "黄心或褐皮土豆，去皮切 1 寸块",
+      2,
+      "lb",
+      "veg",
+      ""
+     ],
+     [
+      "baking-soda",
+      "小苏打",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "olive-oil",
+      "橄榄油",
+      3,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic-powder",
+      "蒜粉",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "salt",
+      "粗盐",
+      1,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "black-pepper",
+      "黑胡椒",
+      0.5,
+      "tsp",
+      "pantry",
+      ""
+     ],
+     [
+      "parsley",
+      "新鲜欧芹碎",
+      3,
+      "tbsp",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "烤箱预热 450°F（230°C）。",
+   "一大锅盐水烧开，加小苏打和土豆，开盖煮 10 分钟到叉子能轻松插进去，沥干。",
+   "土豆放碗里，加橄榄油、蒜粉、盐和胡椒翻拌，拌到表面变得像土豆泥一样毛糙（这层会烤脆）。",
+   "铺在大烤盘上，彼此不要碰到。第一面烤 20 分钟别动，到深金黄色。",
+   "翻面再烤 15–25 分钟到另一面也金黄酥脆。撒欧芹。"
+  ],
+  "nnote": "配菜，不套 650 规则。",
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "potato",
+     907
+    ],
+    [
+     "olive_oil",
+     40.5
+    ],
+    [
+     "parsley",
+     10
+    ]
+   ]
+  }
+ }
+}

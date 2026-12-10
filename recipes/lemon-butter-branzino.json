@@ -1,0 +1,115 @@
+{
+ "id": "lemon-butter-branzino",
+ "zh": "柠檬黄油煎鲈鱼配烤土豆",
+ "en": "Lemon butter branzino with country potatoes",
+ "cuisine": "地中海",
+ "type": "M",
+ "creator": "@traderjoes5itemsorless",
+ "url": "https://www.instagram.com/traderjoes5itemsorless/reel/C4JYKUWy2NG/",
+ "src": "C4JYKUWy2NG",
+ "base": 2,
+ "time": "约 25 分钟",
+ "blurb": "Trader Joe’s 5 样食材：冷冻欧洲鲈鱼用黄油煎，乡村土豆干锅煎到焦脆，配柠檬芝麻菜罗勒沙拉包。",
+ "basenote": "原文没写份数：按 2 人份、鱼 2 片、土豆 1 袋的一半整理。",
+ "hero": [
+  "sea-bass",
+  "potato",
+  "lemon"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "sea-bass",
+      "冷冻欧洲鲈鱼片（branzino）",
+      2,
+      "片",
+      "meat",
+      "|约 300 g"
+     ],
+     [
+      "butter",
+      "黄油",
+      2.5,
+      "tbsp",
+      "dairy",
+      "|煎鱼 2 tbsp + 拌土豆一点"
+     ],
+     [
+      "potato",
+      "乡村土豆块（Country Potatoes）",
+      300,
+      "g",
+      "veg",
+      "a"
+     ],
+     [
+      "arugula",
+      "柠檬芝麻菜罗勒沙拉包",
+      1,
+      "袋",
+      "veg",
+      ""
+     ],
+     [
+      "lemon",
+      "柠檬",
+      1,
+      "个",
+      "veg",
+      ""
+     ],
+     [
+      "spices",
+      "盐、胡椒、蒜粉、红椒粉",
+      null,
+      "",
+      "pantry",
+      ""
+     ],
+     [
+      "parsley",
+      "欧芹（可选）",
+      null,
+      "",
+      "veg",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鲈鱼前一晚放冷藏解冻，或装密封袋泡冷水 30 分钟。吸干水，撒盐、胡椒、蒜粉和红椒粉。",
+   "锅里放 2 tbsp 黄油，鱼每面煎 3–4 分钟。",
+   "土豆另起一锅，大火不放油煎 7–10 分钟，出锅前拌一点黄油。",
+   "沙拉包拌好，鱼和土豆装盘，挤柠檬汁，放柠檬片，撒欧芹。"
+  ],
+  "calc": {
+   "div": 2,
+   "items": [
+    [
+     "sea_bass",
+     300
+    ],
+    [
+     "butter",
+     35
+    ],
+    [
+     "potato",
+     300
+    ],
+    [
+     "arugula_kit",
+     150
+    ],
+    [
+     "lemon_juice",
+     15
+    ]
+   ]
+  }
+ }
+}

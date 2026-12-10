@@ -1,0 +1,154 @@
+{
+ "id": "sm-spicy-squid-soup",
+ "zh": "辣鱿鱼萝卜汤",
+ "en": "Spicy squid soup (오징어국)",
+ "cuisine": "韩式",
+ "type": "M",
+ "creator": "Monica Lee《Sohn-mat》",
+ "url": "https://sohn-mat-kitchen.giaz.chatgpt.site/#recipes",
+ "src": "sohnmat-sm-spicy-squid-soup",
+ "base": 4,
+ "time": "30–40 分钟",
+ "blurb": "白萝卜块和辣椒调味酱、辣椒酱、蒜在水里煮开，加洋葱、鱿鱼和豆芽煮 8–10 分钟，鱼露和葱收尾。",
+ "basenote": "出自 Monica Lee《Sohn-mat》第 325–326 页（从 Sohn-mat 网站整理）。4 人份。配米饭（不含在热量里）。",
+ "hero": [
+  "squid",
+  "radish",
+  "chili"
+ ],
+ "orig": {
+  "groups": [
+   [
+    "",
+    [
+     [
+      "squid",
+      "整只鱿鱼，洗净",
+      2,
+      "lb",
+      "meat",
+      ""
+     ],
+     [
+      "daikon",
+      "韩国白萝卜（约 1 个）",
+      1,
+      "lb",
+      "veg",
+      ""
+     ],
+     [
+      "dadaegi",
+      "辣椒调味酱（dadaegi）",
+      5,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "garlic",
+      "蒜泥",
+      2,
+      "tbsp",
+      "veg",
+      ""
+     ],
+     [
+      "gochujang",
+      "韩式辣酱",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "onion",
+      "黄洋葱，切 1 寸片",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "soybean-sprouts",
+      "黄豆芽（可选）",
+      1,
+      "cup",
+      "veg",
+      ""
+     ],
+     [
+      "fish-sauce",
+      "鱼露",
+      1,
+      "tbsp",
+      "pantry",
+      ""
+     ],
+     [
+      "green-onion",
+      "葱花",
+      3,
+      "根",
+      "veg",
+      ""
+     ],
+     [
+      "water",
+      "水",
+      2.5,
+      "qt",
+      "other",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "steps": [
+   "鱿鱼划几刀切 1 寸块，萝卜也切 1 寸块。",
+   "水、萝卜、辣椒调味酱、蒜和辣椒酱大火煮开，加洋葱、鱿鱼和豆芽，滚 8–10 分钟到鱿鱼变白熟透。",
+   "加鱼露和葱花再滚 5–10 分钟到葱软，盛碗。"
+  ],
+  "calc": {
+   "div": 4,
+   "items": [
+    [
+     "squid",
+     907
+    ],
+    [
+     "daikon",
+     454
+    ],
+    [
+     "dadaegi",
+     85
+    ],
+    [
+     "garlic",
+     18
+    ],
+    [
+     "gochujang",
+     18
+    ],
+    [
+     "onion",
+     115
+    ],
+    [
+     "bean_sprouts",
+     70
+    ],
+    [
+     "fish_sauce",
+     18
+    ],
+    [
+     "green_onion",
+     30
+    ]
+   ]
+  }
+ }
+}

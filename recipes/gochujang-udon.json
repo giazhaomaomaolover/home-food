@@ -1,0 +1,297 @@
+{
+ "id": "gochujang-udon",
+ "cover": "covers/gochujang-udon.jpg",
+ "hero": [
+  "gochujang",
+  "cocktail-sausage",
+  "udon"
+ ],
+ "zh": "韩式奶油辣酱香肠乌冬",
+ "en": "Creamy gochujang sausage udon",
+ "cuisine": "韩式",
+ "creator": "@carmenlyyy",
+ "url": "https://www.instagram.com/carmenlyyy/reel/C_iW3poP_Zg/",
+ "base": 1,
+ "time": "约 15 分钟",
+ "blurb": "辣酱加牛奶和奶油做的\"rosé\"酱，裹着乌冬和迷你香肠。",
+ "versions": {
+  "orig": {
+   "n": {
+    "kcal": "1,070",
+    "P": "30",
+    "C": "77",
+    "F": "71",
+    "Fib": "4"
+   },
+   "status": "over",
+   "nnote": "热量主要来自 ⅓ cup 淡奶油（约 270）和 10–12 根迷你香肠（约 310）。",
+   "groups": [
+    [
+     "主料",
+     [
+      [
+       "cocktail-sausage",
+       "迷你香肠 cocktail sausage",
+       11,
+       "根",
+       "meat",
+       "|原文 10–12 根"
+      ],
+      [
+       "onion",
+       "洋葱，切丝",
+       0.5,
+       "个",
+       "veg"
+      ],
+      [
+       "udon",
+       "乌冬（真空包装）",
+       1,
+       "包",
+       "grain",
+       "a|按 200 g 一包算"
+      ],
+      [
+       "oil",
+       "食用油",
+       1,
+       "tsp",
+       "pantry",
+       "a"
+      ]
+     ]
+    ],
+    [
+     "酱汁",
+     [
+      [
+       "gochujang",
+       "韩式辣酱 gochujang",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "gochugaru",
+       "韩式辣椒粉 gochugaru",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "light-soy",
+       "酱油",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "black-pepper",
+       "黑胡椒",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "whole-milk",
+       "全脂牛奶",
+       1,
+       "cup",
+       "dairy",
+       "|也可换燕麦奶、豆奶"
+      ],
+      [
+       "cream",
+       "淡奶油 heavy cream",
+       0.33,
+       "cup",
+       "dairy",
+       "|也可换成更多牛奶"
+      ]
+     ]
+    ],
+    [
+     "上桌",
+     [
+      [
+       "scallion",
+       "葱，切葱花",
+       null,
+       "",
+       "veg"
+      ]
+     ]
+    ]
+   ],
+   "steps": [
+    "锅里放油，中火炒洋葱丝 2 分钟到出香味，加迷你香肠再炒 1 分钟。",
+    "加辣酱、辣椒粉、酱油和黑胡椒，翻炒均匀。",
+    "倒入牛奶和淡奶油，边搅边煮到微滚，约 2 分钟。滚了就下煮好的乌冬，翻拌到裹满酱汁。",
+    "撒葱花。"
+   ]
+  },
+  "light": {
+   "n": {
+    "kcal": "630",
+    "P": "49",
+    "C": "64",
+    "F": "21",
+    "Fib": "6"
+   },
+   "status": "ok",
+   "changes": [
+    [
+     "香肠",
+     "11 根 → 3 根，+ 生虾仁 130 g",
+     "留几根香肠保住烟熏咸香，虾补蛋白质"
+    ],
+    [
+     "淡奶油",
+     "⅓ cup → 2 tsp",
+     "靠辣酱和牛奶撑起 rosé 酱"
+    ],
+    [
+     "牛奶",
+     "全脂 → 2% 低脂",
+     "小火微滚，避免分离"
+    ],
+    [
+     "乌冬",
+     "1 包 → 约 ⅔ 包（130 g）",
+     ""
+    ],
+    [
+     "加蔬菜",
+     "+ 蘑菇 100 g、小白菜 100 g",
+     "蘑菇和洋葱一起炒，增加鲜味"
+    ]
+   ],
+   "groups": [
+    [
+     "主料",
+     [
+      [
+       "cocktail-sausage",
+       "迷你香肠 cocktail sausage",
+       3,
+       "根",
+       "meat"
+      ],
+      [
+       "shrimp",
+       "生虾仁",
+       130,
+       "g",
+       "meat"
+      ],
+      [
+       "onion",
+       "洋葱，切丝",
+       0.5,
+       "个",
+       "veg"
+      ],
+      [
+       "mushroom",
+       "蘑菇，切片",
+       100,
+       "g",
+       "veg"
+      ],
+      [
+       "bok-choy",
+       "小白菜 bok choy",
+       100,
+       "g",
+       "veg"
+      ],
+      [
+       "udon",
+       "乌冬（真空包装）",
+       130,
+       "g",
+       "grain",
+       "|每人约 ⅔ 包"
+      ],
+      [
+       "oil",
+       "食用油",
+       0.5,
+       "tsp",
+       "pantry"
+      ]
+     ]
+    ],
+    [
+     "酱汁",
+     [
+      [
+       "gochujang",
+       "韩式辣酱 gochujang",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "gochugaru",
+       "韩式辣椒粉 gochugaru",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "light-soy",
+       "酱油",
+       1,
+       "tbsp",
+       "pantry"
+      ],
+      [
+       "black-pepper",
+       "黑胡椒",
+       1,
+       "tsp",
+       "pantry"
+      ],
+      [
+       "milk-2",
+       "2% 低脂牛奶",
+       1,
+       "cup",
+       "dairy"
+      ],
+      [
+       "cream",
+       "淡奶油 heavy cream",
+       2,
+       "tsp",
+       "dairy"
+      ]
+     ]
+    ],
+    [
+     "上桌",
+     [
+      [
+       "scallion",
+       "葱，切葱花",
+       null,
+       "",
+       "veg"
+      ]
+     ]
+    ]
+   ],
+   "steps": [
+    "锅里放少许油，中火炒洋葱丝和蘑菇 3 分钟。加香肠和虾仁，炒 2 分钟到虾变色。",
+    "加辣酱、辣椒粉、酱油和黑胡椒，翻炒均匀。",
+    "倒入低脂牛奶和淡奶油，小火边搅边煮到微滚（低脂奶大火容易分离）。放小白菜煮 1 分钟，再下乌冬翻拌。",
+    "撒葱花。"
+   ]
+  }
+ },
+ "type": "M",
+ "fixed": true,
+ "src": "C_iW3poP_Zg"
+}
