@@ -993,6 +993,7 @@ const Sync = (() => {
     ]);
     const err = plan.error || checks.error || favs.error || mem.error || intake.error || health.error || foods.error || wins.error || upds.error || wos.error;
     if (err) { st.status = 'offline'; rerender(); return; }
+    S._pulled = new Set(weeks);
     for (const w of weeks) S.plans[w] = plan.data.filter(r => r.week_start === w && (r.kind === 'out' || RECIPES.some(x => x.id === r.recipe_id))).map(r => ({ uid: r.id, id: r.recipe_id, ver: r.ver, servings: r.servings, day: r.day, kind: r.kind || 'recipe', note: r.note || '', portion: +r.portion || 1, meal: r.meal || 'dinner', ...(r.auto_of ? { auto: r.auto_of } : {}) }));
     S.checked = Object.fromEntries(checks.data.map(r => [r.item_key, true]));
     st.members = mem.data; st.status = 'idle';
@@ -1105,7 +1106,7 @@ const T = {
     ready: n => `备好 ${n}`, assume: '假设', s2: '02 / At the stove · 开火', steps: '步骤', s3: '03 / Plan · 安排', addTitle: '加入本周', pickDay: '选哪天', addAgain: '再加一天', addFab: '加到某一天', addedFab: d => `已加入${d}`, pickDayQ: '加到哪一天？', nDish: n => `${n} 道`, planCancelS: '取消',
     addBtn: (d, v, s) => `加入${d} · ${v} · ${s} 人份`, added: d => `已加入${d}，采购单已更新。`,
     planEyebrow: 'This week · 本周', planH: '一周晚饭', planSub: '每道菜单独选份数和版本，采购单跟着变。', switchTo: v => `换成${v}`, del: '删除',
-    delAria: n => `从计划里删除${n}`, none: '没安排', weekend: ' · 周末', planFoot: '剩菜和外食不进采购单。外食那天可以在下面的「记一餐」里拍照或手动记一笔。', addLo: '+ 剩菜', updH: '更新', updSub: '做完觉得哪里要改？用量、步骤、换食材、口味心得都写在这里，我会按这些更新菜谱。', updPh: '比如：酱油少放一半；烤 15 分钟就够', updSend: '提交', updDone: '已更新', updOpen: '待更新', updSaved: '已提交，下次更新菜谱时会处理。', updDelA: '删除这条', addDish: '+ 加一道菜', pickFor: d => `正在给${d}选菜：点一道菜，再点「加到${d}」`, pickCancel: '取消', dinnerH: '晚饭计划', logFuture: '到了那天就能在这里记录吃了什么。', wkThis: '本周', moveT: '换到别的天', moveAria: n => `把${n}换到别的天`, moveQ: '换到哪一天？', moveHint: '那天原来的安排会换到这一天，相当于两天对调。', wkNext: '下周', wkLast: '上周', wkPrevA: '上一周', wkNextA: '下一周', editLog: '编辑', doneLog: '完成', nothingYet: '这天还没记。', portionsL: '份数', portionsS: '份', plTag: '计划', plAte: '吃了', loggedH: '已记录', addOut: '+ 外食', loOf: n => `剩菜 · ${n}`, loFrom: d => `${d}做的`, outT: '外食', outPh: '输入餐厅名搜索，或粘贴 Google Maps 链接', mapsBtn: 'Google Maps', mapsFind: '在 Google Maps 找', placeOk: '确认这家', placeOkTyped: '确认', placeAgain: '重新搜', placeEdit: '改', placeHint: '输入名字，点下面的结果就选好了；之后点名字会直接在 Google Maps 打开这家店。搜不到的话，输入名字或粘贴 Google Maps 分享链接，再点「确认」。', mapsHint: '在 Google Maps 里点「分享 → 复制链接」，粘贴到上面就行。', loPickH: '吃哪道的剩菜？', loPortion: '吃多少', portionX: p => `${p} 份`, loNone: '这周前几天还没安排菜。', cancelPick: '取消',
+    delAria: n => `从计划里删除${n}`, none: '没安排', weekend: ' · 周末', planFoot: '剩菜和外食不进采购单。外食那天可以在下面的「记一餐」里拍照或手动记一笔。', addLo: '+ 剩菜', updH: '更新', updSub: '做完觉得哪里要改？用量、步骤、换食材、口味心得都写在这里，我会按这些更新菜谱。', updPh: '比如：酱油少放一半；烤 15 分钟就够', updSend: '提交', updDone: '已更新', updOpen: '待更新', updSaved: '已提交，下次更新菜谱时会处理。', updDelA: '删除这条', addDish: '+ 加一道菜', pickFor: d => `正在给${d}选菜：点一道菜，再点「加到${d}」`, pickCancel: '取消', dinnerH: '晚饭计划', logFuture: '到了那天就能在这里记录吃了什么。', wkThis: '本周', moveT: '换到别的天', moveAria: n => `把${n}换到别的天`, moveQ: '换到哪一天？', moveHint: '那天原来的安排会换到这一天，相当于两天对调。', wkNext: '下周', wkLast: '上周', wkPrevA: '上一周', wkNextA: '下一周', editLog: '编辑', doneLog: '完成', nothingYet: '这天还没记。', portionsL: '份数', portionsS: '份', plTag: '计划', plAte: '吃了', loggedH: '已记录', addOut: '+ 外食', loOf: n => `剩菜 · ${n}`, loFrom: d => `${d}做的`, outT: '外食', outPh: '输入餐厅名搜索，或粘贴 Google Maps 链接', mapsBtn: 'Google Maps', mapsFind: '在 Google Maps 找', placeOk: '确认这家', placeOkTyped: '确认', placeAgain: '重新搜', placeEdit: '改', placeHint: '输入名字，点下面的结果就选好了；之后点名字会直接在 Google Maps 打开这家店。搜不到的话，输入名字或粘贴 Google Maps 分享链接，再点「确认」。', mapsHint: '在 Google Maps 里点「分享 → 复制链接」，粘贴到上面就行。', loPickH: '吃哪道的剩菜？', loBoth: (n, p) => `两人共 ${n} 份（每人 ${p} 份）`, loPortion: '吃多少', portionX: p => `${p} 份`, loNone: '这周前几天还没安排菜。', cancelPick: '取消',
     shopEyebrow: 'Shopping · 采购', shopH: '采购单', shopStats: (d, n, x) => `${d} 道菜 · ${n} 项 · 已买 ${x}`, range: '采购范围', week: '全周', weekdays: '工作日', weekendR: '周末',
     pantry: '常备品：买之前先看看家里有没有。', selectAll: '全部打勾', unselectAll: '全部取消', shopEmpty: '这个范围里还没安排菜。去「本周」加几道。',
     shopFoot: '同一种食材、同一种单位会自动加在一起；勺和杯会换算合并，但不会把体积换成重量。米饭按生米算。', sep: '、',
@@ -1132,7 +1133,7 @@ const T = {
     ready: n => `${n} ready`, assume: 'Assumed', s2: '02 / At the stove', steps: 'Method', s3: '03 / Plan', addTitle: 'Add to this week', pickDay: 'Pick a day', addAgain: 'add another day', addFab: 'Add to a day', addedFab: d => `Added to ${d}`, pickDayQ: 'Which day?', nDish: n => `${n} planned`, planCancelS: 'Cancel',
     addBtn: (d, v, s) => `Add to ${d} · ${v} · ${ser(s)}`, added: d => `Added to ${DAYS_LONG_EN[DAYS_I.en.indexOf(d)] || d}; shopping list updated.`,
     planEyebrow: 'This week', planH: 'Dinners this week', planSub: 'Pick servings and version for each dish; the shopping list follows.', switchTo: v => `Switch to ${v.toLowerCase()}`, del: 'Remove',
-    delAria: n => `Remove ${n} from the plan`, none: 'Nothing planned', weekend: ' · Weekend', planFoot: 'Leftovers and eating out don\u2019t add to the shopping list. On an eating-out day, log it below with a photo or by hand.', addLo: '+ Leftovers', updH: 'Update', updSub: 'Anything to change after cooking it? Amounts, steps, swaps, how it tasted: write it here and I’ll update the recipe.', updPh: 'e.g. half the soy sauce; 15 min in the oven is enough', updSend: 'Submit', updDone: 'Updated', updOpen: 'Waiting', updSaved: 'Submitted; it will be handled at the next recipe update.', updDelA: 'Delete this note', addDish: '+ Add a dish', pickFor: d => `Choosing a dish for ${d}: tap one, then “Add to ${d}”.`, pickCancel: 'Cancel', dinnerH: 'Dinner plan', logFuture: 'You can log what you ate here on the day.', wkThis: 'This week', moveT: 'Move to another day', moveAria: n => `Move ${n} to another day`, moveQ: 'Move to which day?', moveHint: 'Whatever is on that day comes here, so the two days swap.', wkNext: 'Next week', wkLast: 'Last week', wkPrevA: 'Previous week', wkNextA: 'Next week', editLog: 'Edit', doneLog: 'Done', nothingYet: 'Nothing logged for this day yet.', portionsL: 'Portions', portionsS: '×', plTag: 'planned', plAte: 'Ate it', loggedH: 'Logged', addOut: '+ Eating out', loOf: n => `Leftovers · ${n}`, loFrom: d => `Cooked ${d}`, outT: 'Eating out', outPh: 'Type a restaurant name, or paste a Maps link', mapsBtn: 'Google Maps', mapsFind: 'Find on Google Maps', placeOk: 'Confirm this place', placeOkTyped: 'Confirm', placeAgain: 'Search again', placeEdit: 'Change', placeHint: 'Type a name and tap a result to choose it; tapping the name later opens that place in Google Maps. If it isn\u2019t listed, type the name or paste a Google Maps share link and tap Confirm.', mapsHint: 'In Google Maps tap Share → Copy link and paste it above.', loPickH: 'Leftovers of which dish?', loPortion: 'How much', portionX: p => `${p} ${p === 1 ? 'portion' : 'portions'}`, loNone: 'Nothing planned earlier this week yet.', cancelPick: 'Cancel',
+    delAria: n => `Remove ${n} from the plan`, none: 'Nothing planned', weekend: ' · Weekend', planFoot: 'Leftovers and eating out don\u2019t add to the shopping list. On an eating-out day, log it below with a photo or by hand.', addLo: '+ Leftovers', updH: 'Update', updSub: 'Anything to change after cooking it? Amounts, steps, swaps, how it tasted: write it here and I’ll update the recipe.', updPh: 'e.g. half the soy sauce; 15 min in the oven is enough', updSend: 'Submit', updDone: 'Updated', updOpen: 'Waiting', updSaved: 'Submitted; it will be handled at the next recipe update.', updDelA: 'Delete this note', addDish: '+ Add a dish', pickFor: d => `Choosing a dish for ${d}: tap one, then “Add to ${d}”.`, pickCancel: 'Cancel', dinnerH: 'Dinner plan', logFuture: 'You can log what you ate here on the day.', wkThis: 'This week', moveT: 'Move to another day', moveAria: n => `Move ${n} to another day`, moveQ: 'Move to which day?', moveHint: 'Whatever is on that day comes here, so the two days swap.', wkNext: 'Next week', wkLast: 'Last week', wkPrevA: 'Previous week', wkNextA: 'Next week', editLog: 'Edit', doneLog: 'Done', nothingYet: 'Nothing logged for this day yet.', portionsL: 'Portions', portionsS: '×', plTag: 'planned', plAte: 'Ate it', loggedH: 'Logged', addOut: '+ Eating out', loOf: n => `Leftovers · ${n}`, loFrom: d => `Cooked ${d}`, outT: 'Eating out', outPh: 'Type a restaurant name, or paste a Maps link', mapsBtn: 'Google Maps', mapsFind: 'Find on Google Maps', placeOk: 'Confirm this place', placeOkTyped: 'Confirm', placeAgain: 'Search again', placeEdit: 'Change', placeHint: 'Type a name and tap a result to choose it; tapping the name later opens that place in Google Maps. If it isn\u2019t listed, type the name or paste a Google Maps share link and tap Confirm.', mapsHint: 'In Google Maps tap Share → Copy link and paste it above.', loPickH: 'Leftovers of which dish?', loBoth: (n, p) => `${n} portions for two (${p} each)`, loPortion: 'How much', portionX: p => `${p} ${p === 1 ? 'portion' : 'portions'}`, loNone: 'Nothing planned earlier this week yet.', cancelPick: 'Cancel',
     shopEyebrow: 'Shopping', shopH: 'Shopping list', shopStats: (d, n, x) => `${d} ${d === 1 ? 'dish' : 'dishes'} · ${n} items · ${x} bought`, range: 'Shopping range', week: 'Whole week', weekdays: 'Weekdays', weekendR: 'Weekend',
     pantry: 'Pantry staples: check what you already have before buying.', selectAll: 'Check all', unselectAll: 'Uncheck all', shopEmpty: 'Nothing planned in this range yet. Add a few dishes in This week.',
     shopFoot: 'The same ingredient in the same unit adds up automatically; spoons and cups are combined, but volume is never converted to weight. Rice is counted uncooked.', sep: ', ',
@@ -1301,13 +1302,18 @@ function dayLabel(i) { return LANG === 'en' ? DAYS_LONG_EN[i] : DAYS_I[LANG][i];
 // A dinner cooked for 4+ (two of us) leaves leftovers: put them on the next day's lunch automatically.
 function autoLeftover(e) {
   if (!e || !(isCook(e)) || (e.meal || 'dinner') !== 'dinner') return;
-  const want = (+e.servings || 0) >= 4 && e.day < 6;
+  const want = (+e.servings || 0) >= 4 && e.day < 6 && e.auto !== 'none';
   const cur = S.plan.find(x => x.auto === e.uid);
   if (want && !cur && !S.plan.some(x => x.kind === 'leftover' && x.id === e.id && x.day === e.day + 1 && (x.meal || 'dinner') === 'lunch')) {
     const lo = { uid: Sync.newId(), kind: 'leftover', id: e.id, ver: e.ver, servings: 2, portion: 1, day: e.day + 1, meal: 'lunch', auto: e.uid };
     S.plan.push(lo); Sync.op('plan_upsert', lo);
   } else if (cur && want) { if (cur.day !== e.day + 1 || cur.ver !== e.ver || cur.id !== e.id) { cur.day = e.day + 1; cur.ver = e.ver; cur.id = e.id; Sync.op('plan_upsert', cur); } }
   else if (cur && !want) { S.plan.splice(S.plan.indexOf(cur), 1); Sync.op('plan_delete', cur.uid); }
+}
+// Dinners planned before auto-leftovers existed (or added on the other phone) get theirs once this week's data is in.
+function reconcileAutoLo() {
+  if (Sync.enabled && !(S._pulled && S._pulled.has(viewWeekKey()))) return;
+  S.plan.filter(e => isCook(e) && (e.meal || 'dinner') === 'dinner').forEach(autoLeftover);
 }
 function planDate(i) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7 + i + 7 * (S.weekOff || 0)); return d; }
 function planEntryHtml(e, idx, i) {
@@ -1317,7 +1323,7 @@ function planEntryHtml(e, idx, i) {
   const r = byId(e.id), v = r.versions[e.ver] || r.versions.orig;
   if (e.kind === 'leftover') {
     const src = S.plan.find(x => isCook(x) && x.id === e.id && x.day < i);
-    return `<div class="entry kind-lo">${cover(r, 'thumb')}<div class="dl"><button class="dishlink" data-act="open" data-id="${r.id}"><span class="t">${esc(t('loOf', title(r)))}</span><span class="chev" aria-hidden="true">›</span></button><div class="s">${src ? esc(t('loFrom', dayLabel(src.day))) + ' · ' : ''}${t('portionX', +e.portion || 1)}</div></div>${delBtn(t('loOf', title(r)))}
+    return `<div class="entry kind-lo">${cover(r, 'thumb')}<div class="dl"><button class="dishlink" data-act="open" data-id="${r.id}"><span class="t">${esc(t('loOf', title(r)))}</span><span class="chev" aria-hidden="true">›</span></button><div class="s">${src ? esc(t('loFrom', dayLabel(src.day))) + ' · ' : ''}${t('loBoth', 2 * (+e.portion || 1), +e.portion || 1)}</div></div>${delBtn(t('loOf', title(r)))}
     <div class="ctl"><div class="seg sm" role="group" aria-label="${t('loPortion')}">${[0.5, 0.8, 1, 1.5].map(p => `<button data-act="pport" data-i="${idx}" data-p="${p}" aria-pressed="${(+e.portion || 1) === p}">${p}</button>`).join('')}</div></div></div>`;
   }
   return `<div class="entry">${cover(r, 'thumb')}<div class="dl"><button class="dishlink" data-act="open" data-id="${r.id}"><span class="t">${esc(title(r))}</span><span class="chev" aria-hidden="true">›</span></button><div class="s">${v.n.kcal} ${t('pp')} ${pill(v.status, r.type)}</div></div>${delBtn(title(r))}
@@ -1326,6 +1332,7 @@ function planEntryHtml(e, idx, i) {
 }
 // one day at a time, picked from a strip (or by swiping), like Cal AI; logging what you ate lives here too
 function viewPlan() {
+  reconcileAutoLo();
   const realToday = (new Date().getDay() + 6) % 7, off = S.weekOff || 0;
   const todayIdx = off === 0 ? realToday : off > 0 ? -1 : 7;   // days after todayIdx are "future" (no logging yet)
   if (S.planDay == null) S.planDay = off === 0 ? realToday : 0;
@@ -1504,7 +1511,7 @@ document.addEventListener('click', ev => {
   if (a === 'sheetx') S.addSheet = false;
   if (a === 'addto') { S.addDay = +b.dataset.d; S.addSheet = false; a = 'add'; }
   if (a === 'add') { const r = byId(S.recipe); const e = { uid: Sync.newId(), id: r.id, ver: r.versions.light ? S.ver : 'orig', servings: S.servings, day: S.addDay }; S.plan.push(e); Sync.op('plan_upsert', e); autoLeftover(e); S.addedDay = S.addDay; if (S.pickDay != null) { S.planDay = S.addDay; S.pickDay = null; S.tab = 'plan'; S.recipe = null; window.scrollTo(0, 0); } }
-  if (a === 'pserv') { const e = S.plan[+b.dataset.i]; e.servings = +b.dataset.s; Sync.op('plan_upsert', e); autoLeftover(e); }
+  if (a === 'pserv') { const e = S.plan[+b.dataset.i]; e.servings = +b.dataset.s; if (e.auto === 'none') delete e.auto; Sync.op('plan_upsert', e); autoLeftover(e); }
   if (a === 'pver') { const e = S.plan[+b.dataset.i]; e.ver = e.ver === 'light' ? 'orig' : 'light'; Sync.op('plan_upsert', e); autoLeftover(e); }
   if (a === 'plopen') { const k = b.dataset.day + ':' + (b.dataset.m || 'dinner'); S.loPick = S.loPick === k ? null : k; }
   if (a === 'plocancel') { S.loPick = null; }
@@ -1527,7 +1534,7 @@ document.addEventListener('click', ev => {
   if (a === 'pday') { S.logEdit = false; S.planDay = +b.dataset.d; S.loPick = null; S.logForm = null; S.logMsg = ''; }
   if (a === 'ppick') { S.pickDay = +b.dataset.day; S.addDay = S.pickDay; S.addedDay = null; S.tab = 'cook'; S.recipe = null; window.scrollTo(0, 0); }
   if (a === 'pickcancel') { S.pickDay = null; S.tab = 'plan'; S.recipe = null; }
-  if (a === 'pdel') { const [e] = S.plan.splice(+b.dataset.i, 1); Sync.op('plan_delete', e.uid); const lo = S.plan.find(x => x.auto === e.uid); if (lo) { S.plan.splice(S.plan.indexOf(lo), 1); Sync.op('plan_delete', lo.uid); } }
+  if (a === 'pdel') { const [e] = S.plan.splice(+b.dataset.i, 1); Sync.op('plan_delete', e.uid); if (e.auto && e.auto !== 'none') { const d = S.plan.find(x => x.uid === e.auto); if (d) { d.auto = 'none'; Sync.op('plan_upsert', d); } } const lo = S.plan.find(x => x.auto === e.uid); if (lo) { S.plan.splice(S.plan.indexOf(lo), 1); Sync.op('plan_delete', lo.uid); } }
   if (a === 'plpick') { placeConfirm(b); return; }
   if (a === 'plsx') { if (S.plSel) delete S.plSel[b.dataset.i]; }
   if (a === 'pok' && S.plSel && S.plSel[b.dataset.i]) {
