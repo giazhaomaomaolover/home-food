@@ -398,6 +398,12 @@ ul.log li:last-child { border-bottom: 0; }
 .seg.wrap { flex-wrap: wrap; align-self: flex-start; }
 .ci { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 8px; }
 .dcwrap { position: relative; }
+.addbar { position: fixed; left: 0; right: 0; bottom: calc(74px + env(safe-area-inset-bottom)); z-index: 6; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; }
+.addbar button { pointer-events: auto; width: 100%; max-width: 480px; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 999px; background: var(--ink, #111); color: #fff; font: 700 16px/1.1 inherit; box-shadow: 0 10px 24px rgba(0,0,0,.22); cursor: pointer; }
+.addbar button small { font-weight: 500; font-size: 12.5px; opacity: .7; margin-left: 2px; }
+.addbar button.done { background: #fff; color: #111; border: 1.5px solid #111; }
+.addbar button:active { transform: scale(.98); }
+main:has(.addbar) { padding-bottom: 96px; }
 .addfab { position: absolute; top: 12px; right: 12px; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 0; background: rgba(255,255,255,.94); color: #111; font: 600 14px/1 inherit; box-shadow: 0 2px 10px rgba(0,0,0,.15); cursor: pointer; }
 .addfab.done { background: #111; color: #fff; }
 .psug { display: flex; flex-direction: column; gap: 4px; } .psug:empty { display: none; }
@@ -974,7 +980,7 @@ const Sync = (() => {
     const since = new Date(); since.setDate(since.getDate() - 35);
     const since2 = new Date(); since2.setDate(since2.getDate() - 120);
     const [plan, checks, favs, mem, health, foods, intake, wins, upds, wos] = await Promise.all([
-      sb.from('plan_entries').select('id, week_start, day, recipe_id, ver, servings, kind, note, portion, meal').eq('household_id', h).in('week_start', weeks).order('updated_at'),
+      sb.from('plan_entries').select('id, week_start, day, recipe_id, ver, servings, kind, note, portion, meal, auto_of').eq('household_id', h).in('week_start', weeks).order('updated_at'),
       sb.from('shopping_checks').select('item_key').eq('household_id', h).eq('week_start', wk),
       sb.from('favorites').select('user_id, recipe_id, rating'),
       sb.from('members').select('user_id, display_name, kcal_goal, protein_goal, plan').eq('household_id', h),
@@ -987,7 +993,7 @@ const Sync = (() => {
     ]);
     const err = plan.error || checks.error || favs.error || mem.error || intake.error || health.error || foods.error || wins.error || upds.error || wos.error;
     if (err) { st.status = 'offline'; rerender(); return; }
-    for (const w of weeks) S.plans[w] = plan.data.filter(r => r.week_start === w && (r.kind === 'out' || RECIPES.some(x => x.id === r.recipe_id))).map(r => ({ uid: r.id, id: r.recipe_id, ver: r.ver, servings: r.servings, day: r.day, kind: r.kind || 'recipe', note: r.note || '', portion: +r.portion || 1, meal: r.meal || 'dinner' }));
+    for (const w of weeks) S.plans[w] = plan.data.filter(r => r.week_start === w && (r.kind === 'out' || RECIPES.some(x => x.id === r.recipe_id))).map(r => ({ uid: r.id, id: r.recipe_id, ver: r.ver, servings: r.servings, day: r.day, kind: r.kind || 'recipe', note: r.note || '', portion: +r.portion || 1, meal: r.meal || 'dinner', ...(r.auto_of ? { auto: r.auto_of } : {}) }));
     S.checked = Object.fromEntries(checks.data.map(r => [r.item_key, true]));
     st.members = mem.data; st.status = 'idle';
     const me = st.user.id, nameOf = id => (mem.data.find(m => m.user_id === id) || {}).display_name || '';
@@ -1033,7 +1039,7 @@ const Sync = (() => {
   }
   async function run({ type, payload: p, week }) {
     const h = st.household.id, me = st.user.id;
-    if (type === 'plan_upsert') return sb.from('plan_entries').upsert({ id: p.uid, household_id: h, week_start: week, day: p.day, recipe_id: p.id, ver: p.ver || 'orig', servings: p.servings || 2, kind: p.kind || 'recipe', note: p.note || null, portion: +p.portion || 1, meal: p.meal || 'dinner', updated_at: new Date().toISOString() });
+    if (type === 'plan_upsert') return sb.from('plan_entries').upsert({ id: p.uid, household_id: h, week_start: week, day: p.day, recipe_id: p.id, ver: p.ver || 'orig', servings: p.servings || 2, kind: p.kind || 'recipe', note: p.note || null, portion: +p.portion || 1, meal: p.meal || 'dinner', auto_of: p.auto || null, updated_at: new Date().toISOString() });
     if (type === 'plan_delete') return sb.from('plan_entries').delete().eq('id', p);
     if (type === 'check_add') return sb.from('shopping_checks').upsert({ household_id: h, week_start: week, item_key: p });
     if (type === 'check_del') return sb.from('shopping_checks').delete().match({ household_id: h, week_start: week, item_key: p });
@@ -1096,7 +1102,7 @@ const T = {
     nutAria: '每人营养估算', P: '蛋白质 g', C: '碳水 g', F: '脂肪 g', Fib: '纤维 g', kept: '原版保留不变，随时可以切回去。',
     chgEyebrow: 'Lighter · 减脂版改了什么', s1: '01 / Get ready · 准备', ing: '食材',
     prepLine: (rd, tot, base, sv) => `${rd} / ${tot} 样已备好 · 原文 ${base} 人份，现在按 ${sv} 人份换算，单位跟原文。`, tasteUp: ' 调味放大后先少放再尝。',
-    ready: n => `备好 ${n}`, assume: '假设', s2: '02 / At the stove · 开火', steps: '步骤', s3: '03 / Plan · 安排', addTitle: '加入本周', pickDay: '选哪天', addFab: '加入本周', addedFab: d => `已加入${d}`, pickDayQ: '加到哪一天？', nDish: n => `${n} 道`, planCancelS: '取消',
+    ready: n => `备好 ${n}`, assume: '假设', s2: '02 / At the stove · 开火', steps: '步骤', s3: '03 / Plan · 安排', addTitle: '加入本周', pickDay: '选哪天', addAgain: '再加一天', addFab: '加到某一天', addedFab: d => `已加入${d}`, pickDayQ: '加到哪一天？', nDish: n => `${n} 道`, planCancelS: '取消',
     addBtn: (d, v, s) => `加入${d} · ${v} · ${s} 人份`, added: d => `已加入${d}，采购单已更新。`,
     planEyebrow: 'This week · 本周', planH: '一周晚饭', planSub: '每道菜单独选份数和版本，采购单跟着变。', switchTo: v => `换成${v}`, del: '删除',
     delAria: n => `从计划里删除${n}`, none: '没安排', weekend: ' · 周末', planFoot: '剩菜和外食不进采购单。外食那天可以在下面的「记一餐」里拍照或手动记一笔。', addLo: '+ 剩菜', updH: '更新', updSub: '做完觉得哪里要改？用量、步骤、换食材、口味心得都写在这里，我会按这些更新菜谱。', updPh: '比如：酱油少放一半；烤 15 分钟就够', updSend: '提交', updDone: '已更新', updOpen: '待更新', updSaved: '已提交，下次更新菜谱时会处理。', updDelA: '删除这条', addDish: '+ 加一道菜', pickFor: d => `正在给${d}选菜：点一道菜，再点「加到${d}」`, pickCancel: '取消', dinnerH: '晚饭计划', logFuture: '到了那天就能在这里记录吃了什么。', wkThis: '本周', moveT: '换到别的天', moveAria: n => `把${n}换到别的天`, moveQ: '换到哪一天？', moveHint: '那天原来的安排会换到这一天，相当于两天对调。', wkNext: '下周', wkLast: '上周', wkPrevA: '上一周', wkNextA: '下一周', editLog: '编辑', doneLog: '完成', nothingYet: '这天还没记。', portionsL: '份数', portionsS: '份', plTag: '计划', plAte: '吃了', loggedH: '已记录', addOut: '+ 外食', loOf: n => `剩菜 · ${n}`, loFrom: d => `${d}做的`, outT: '外食', outPh: '输入餐厅名搜索，或粘贴 Google Maps 链接', mapsBtn: 'Google Maps', mapsFind: '在 Google Maps 找', placeOk: '确认这家', placeOkTyped: '确认', placeAgain: '重新搜', placeEdit: '改', placeHint: '输入名字，点下面的结果就选好了；之后点名字会直接在 Google Maps 打开这家店。搜不到的话，输入名字或粘贴 Google Maps 分享链接，再点「确认」。', mapsHint: '在 Google Maps 里点「分享 → 复制链接」，粘贴到上面就行。', loPickH: '吃哪道的剩菜？', loPortion: '吃多少', portionX: p => `${p} 份`, loNone: '这周前几天还没安排菜。', cancelPick: '取消',
@@ -1123,7 +1129,7 @@ const T = {
     nutAria: 'Estimated nutrition per person', P: 'protein g', C: 'carbs g', F: 'fat g', Fib: 'fiber g', kept: 'The original is unchanged; you can switch back anytime.',
     chgEyebrow: 'Lighter · What changed', s1: '01 / Get ready', ing: 'Ingredients',
     prepLine: (rd, tot, base, sv) => `${rd} / ${tot} ready · The original serves ${base}; scaled to ${sv}, in the original’s units.`, tasteUp: ' Seasoning is scaled up too: add less at first, then taste.',
-    ready: n => `${n} ready`, assume: 'Assumed', s2: '02 / At the stove', steps: 'Method', s3: '03 / Plan', addTitle: 'Add to this week', pickDay: 'Pick a day', addFab: 'Add to a day', addedFab: d => `Added to ${d}`, pickDayQ: 'Which day?', nDish: n => `${n} planned`, planCancelS: 'Cancel',
+    ready: n => `${n} ready`, assume: 'Assumed', s2: '02 / At the stove', steps: 'Method', s3: '03 / Plan', addTitle: 'Add to this week', pickDay: 'Pick a day', addAgain: 'add another day', addFab: 'Add to a day', addedFab: d => `Added to ${d}`, pickDayQ: 'Which day?', nDish: n => `${n} planned`, planCancelS: 'Cancel',
     addBtn: (d, v, s) => `Add to ${d} · ${v} · ${ser(s)}`, added: d => `Added to ${DAYS_LONG_EN[DAYS_I.en.indexOf(d)] || d}; shopping list updated.`,
     planEyebrow: 'This week', planH: 'Dinners this week', planSub: 'Pick servings and version for each dish; the shopping list follows.', switchTo: v => `Switch to ${v.toLowerCase()}`, del: 'Remove',
     delAria: n => `Remove ${n} from the plan`, none: 'Nothing planned', weekend: ' · Weekend', planFoot: 'Leftovers and eating out don\u2019t add to the shopping list. On an eating-out day, log it below with a photo or by hand.', addLo: '+ Leftovers', updH: 'Update', updSub: 'Anything to change after cooking it? Amounts, steps, swaps, how it tasted: write it here and I’ll update the recipe.', updPh: 'e.g. half the soy sauce; 15 min in the oven is enough', updSend: 'Submit', updDone: 'Updated', updOpen: 'Waiting', updSaved: 'Submitted; it will be handled at the next recipe update.', updDelA: 'Delete this note', addDish: '+ Add a dish', pickFor: d => `Choosing a dish for ${d}: tap one, then “Add to ${d}”.`, pickCancel: 'Cancel', dinnerH: 'Dinner plan', logFuture: 'You can log what you ate here on the day.', wkThis: 'This week', moveT: 'Move to another day', moveAria: n => `Move ${n} to another day`, moveQ: 'Move to which day?', moveHint: 'Whatever is on that day comes here, so the two days swap.', wkNext: 'Next week', wkLast: 'Last week', wkPrevA: 'Previous week', wkNextA: 'Next week', editLog: 'Edit', doneLog: 'Done', nothingYet: 'Nothing logged for this day yet.', portionsL: 'Portions', portionsS: '×', plTag: 'planned', plAte: 'Ate it', loggedH: 'Logged', addOut: '+ Eating out', loOf: n => `Leftovers · ${n}`, loFrom: d => `Cooked ${d}`, outT: 'Eating out', outPh: 'Type a restaurant name, or paste a Maps link', mapsBtn: 'Google Maps', mapsFind: 'Find on Google Maps', placeOk: 'Confirm this place', placeOkTyped: 'Confirm', placeAgain: 'Search again', placeEdit: 'Change', placeHint: 'Type a name and tap a result to choose it; tapping the name later opens that place in Google Maps. If it isn\u2019t listed, type the name or paste a Google Maps share link and tap Confirm.', mapsHint: 'In Google Maps tap Share → Copy link and paste it above.', loPickH: 'Leftovers of which dish?', loPortion: 'How much', portionX: p => `${p} ${p === 1 ? 'portion' : 'portions'}`, loNone: 'Nothing planned earlier this week yet.', cancelPick: 'Cancel',
@@ -1175,12 +1181,13 @@ function save(k, v) { try { localStorage.setItem('hf2-' + k, JSON.stringify(v));
 
 const S = {
   tab: 'cook', recipe: null, rtype: '*', ver: 'orig', servings: 2, addDay: 0, q: '', cuisine: '*', nut: { low: false, carb: false, fat: false },
-  addedDay: null, checked: load('checked', {}), saved: load('saved', {}), prep: {}, range: 'week', weekOff: 0,
+  addedDay: null, checked: load('checked', {}), saved: load('saved', {}), prep: {}, range: 'week', weekOff: homeOff(),
   plans: (() => { const p = load('plans', null); if (p) return p; const old = load('plan', Sync.enabled ? [] : DEFAULT_PLAN); return { [thisWeekKey()]: old }; })(),
 };
 // the plan is kept per week (Monday's date); S.plan is the week being viewed in "This week"
 function ymdL(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
 function thisWeekKey() { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return ymdL(d); }
+function homeOff() { return new Date().getDay() === 0 ? 1 : 0; }   // on Sundays the planner opens on next week
 function viewWeekKey() { return ymdL(planDate(0)); }
 Object.defineProperty(S, 'plan', { get() { const k = viewWeekKey(); return S.plans[k] || (S.plans[k] = []); }, set(v) { S.plans[viewWeekKey()] = v; } });
 Object.values(S.plans).forEach(list => list.forEach(e => { if (!e.uid) e.uid = Sync.newId(); }));
@@ -1267,7 +1274,7 @@ function viewRecipe() {
   return `<main>
     <div class="bar"><button class="back" data-act="back">${t('back')}</button>
       <button class="save small" data-act="save" data-id="${r.id}" aria-pressed="${!!S.saved[r.id]}" aria-label="${t('saveL')}">${ICON.mark}</button>${langBtn()}</div>
-    <div class="dcwrap">${cover(r, 'detail-cover')}<button class="addfab${S.addedDay != null ? ' done' : ''}" data-act="addsheet">${S.addedDay != null ? '✓ ' + esc(t('addedFab', dayName(S.addedDay))) : '＋ ' + t('addFab')}</button></div>
+    <div class="dcwrap">${cover(r, 'detail-cover')}</div><div class="addbar"><button class="${S.addedDay != null ? 'done' : ''}" data-act="addsheet">${S.addedDay != null ? '✓ ' + esc(t('addedFab', dayName(S.addedDay))) + ' · ' + t('addAgain') : `${ICON_PLUS}<span>${t('addFab')}</span><small>${esc(wkLabel())}</small>`}</button></div>
     <div class="intro"><span class="eyebrow">${esc(rf(r, 'cuisine'))} · ${esc(rf(r, 'time'))}</span><h1>${esc(title(r))}</h1><span class="en">${esc(subtitle(r))}</span>
       <p>${esc(rf(r, 'blurb'))}</p><p class="muted">${t('source', `<a href="${r.url}">${esc(r.creator)}</a>`, /instagram\.com/.test(r.url || ''))}</p>${S.saved[r.id] ? starsRow(r.id) : `<button class="linkish" data-act="save" data-id="${r.id}">${t('saveToRate')}</button>`}
       ${(S.partnerSaved || {})[r.id] ? `<p class="sync">${esc(S.partnerSaved[r.id].map(x => t('partnerRated', x.name, x.rating)).join(t('sep')))}</p>` : ''}</div>
@@ -1291,6 +1298,17 @@ function viewRecipe() {
 
 function isCook(e) { return !e.kind || e.kind === 'recipe'; }
 function dayLabel(i) { return LANG === 'en' ? DAYS_LONG_EN[i] : DAYS_I[LANG][i]; }
+// A dinner cooked for 4+ (two of us) leaves leftovers: put them on the next day's lunch automatically.
+function autoLeftover(e) {
+  if (!e || !(isCook(e)) || (e.meal || 'dinner') !== 'dinner') return;
+  const want = (+e.servings || 0) >= 4 && e.day < 6;
+  const cur = S.plan.find(x => x.auto === e.uid);
+  if (want && !cur && !S.plan.some(x => x.kind === 'leftover' && x.id === e.id && x.day === e.day + 1 && (x.meal || 'dinner') === 'lunch')) {
+    const lo = { uid: Sync.newId(), kind: 'leftover', id: e.id, ver: e.ver, servings: 2, portion: 1, day: e.day + 1, meal: 'lunch', auto: e.uid };
+    S.plan.push(lo); Sync.op('plan_upsert', lo);
+  } else if (cur && want) { if (cur.day !== e.day + 1 || cur.ver !== e.ver || cur.id !== e.id) { cur.day = e.day + 1; cur.ver = e.ver; cur.id = e.id; Sync.op('plan_upsert', cur); } }
+  else if (cur && !want) { S.plan.splice(S.plan.indexOf(cur), 1); Sync.op('plan_delete', cur.uid); }
+}
 function planDate(i) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7 + i + 7 * (S.weekOff || 0)); return d; }
 function planEntryHtml(e, idx, i) {
   const delBtn = n => `<div class="eacts"><button class="xmove" data-act="pmove" data-i="${idx}" aria-label="${esc(t('moveAria', n))}" title="${esc(t('moveT'))}">${ICON.swap}</button><button class="xdel" data-act="pdel" data-i="${idx}" aria-label="${esc(t('delAria', n))}" title="${esc(t('del'))}">×</button></div>`;
@@ -1432,10 +1450,12 @@ function moveSheet() {
     <p class="muted small">${t('moveHint')}</p>
     <button class="ghost" data-act="pmovex">${t('planCancelS')}</button></div>`;
 }
+const ICON_PLUS = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+function wkLabel() { const off = S.weekOff || 0, a = planDate(0), b = planDate(6), f = d => `${d.getMonth() + 1}/${d.getDate()}`; return `${off === 0 ? t('wkThis') : off === 1 ? t('wkNext') : off === -1 ? t('wkLast') : ''} ${f(a)}–${f(b)}`.trim(); }
 function addSheet(r, verKey) {
   const cnt = i => S.plan.filter(e => e.day === i).length;
   return `<div class="sheet-bg" data-act="sheetx"></div><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
-    <h2 id="sh-t">${t('pickDayQ')}</h2><p class="muted small">${esc(title(r))} · ${t(verKey === 'light' ? 'light' : 'orig')} · ${t('nServ', S.servings)}</p>
+    <h2 id="sh-t">${t('pickDayQ')}</h2><p class="muted small">${esc(wkLabel())} · ${esc(title(r))} · ${t(verKey === 'light' ? 'light' : 'orig')} · ${t('nServ', S.servings)}</p>
     <div class="sdays">${DAYS_I[LANG].map((d, i) => `<button data-act="addto" data-d="${i}" aria-pressed="${S.pickDay === i}"><b>${d}</b><span>${cnt(i) ? t('nDish', cnt(i)) : '—'}</span></button>`).join('')}</div>
     <button class="ghost" data-act="sheetx">${t('planCancelS')}</button></div>`;
 }
@@ -1464,7 +1484,7 @@ document.addEventListener('click', ev => {
   const toTop = a === 'open' || a === 'back' || a === 'tab';
   if (a === 'open') { S.updMsg = false; const r = byId(b.dataset.id); S.tab = 'cook'; S.recipe = r.id; S.ver = pickVer(r); S.servings = 2; S.addedDay = null; S.logged = null; if (S.pickDay != null) S.addDay = S.pickDay; }
   if (a === 'back') S.recipe = null;
-  if (a === 'tab') { S.logMsg = ''; S.pickDay = null; if (b.dataset.t === 'plan' && S.tab !== 'plan' && (S.weekOff || 0) !== 0) { S.weekOff = 0; S.planDay = null; S.logEdit = false; if (Sync.enabled) Sync.refresh(); } if (b.dataset.t === 'me') S.meView = b.classList.contains('linkish') ? 'settings' : 'trends'; S.tab = b.dataset.t; if (S.tab === 'cook') S.recipe = null; }
+  if (a === 'tab') { S.logMsg = ''; S.pickDay = null; if (b.dataset.t === 'plan' && S.tab !== 'plan' && (S.weekOff || 0) !== homeOff()) { S.weekOff = homeOff(); S.planDay = null; S.logEdit = false; if (Sync.enabled) Sync.refresh(); } if (b.dataset.t === 'me') S.meView = b.classList.contains('linkish') ? 'settings' : 'trends'; S.tab = b.dataset.t; if (S.tab === 'cook') S.recipe = null; }
   if (a === 'cuisine') S.cuisine = b.dataset.c;
   if (a === 'rtype') S.rtype = b.dataset.t;
   if (a === 'nut') S.nut[b.dataset.k] = !S.nut[b.dataset.k];
@@ -1483,9 +1503,9 @@ document.addEventListener('click', ev => {
   if (a === 'addsheet') S.addSheet = true;
   if (a === 'sheetx') S.addSheet = false;
   if (a === 'addto') { S.addDay = +b.dataset.d; S.addSheet = false; a = 'add'; }
-  if (a === 'add') { const r = byId(S.recipe); const e = { uid: Sync.newId(), id: r.id, ver: r.versions.light ? S.ver : 'orig', servings: S.servings, day: S.addDay }; S.plan.push(e); Sync.op('plan_upsert', e); S.addedDay = S.addDay; if (S.pickDay != null) { S.planDay = S.addDay; S.pickDay = null; S.tab = 'plan'; S.recipe = null; window.scrollTo(0, 0); } }
-  if (a === 'pserv') { const e = S.plan[+b.dataset.i]; e.servings = +b.dataset.s; Sync.op('plan_upsert', e); }
-  if (a === 'pver') { const e = S.plan[+b.dataset.i]; e.ver = e.ver === 'light' ? 'orig' : 'light'; Sync.op('plan_upsert', e); }
+  if (a === 'add') { const r = byId(S.recipe); const e = { uid: Sync.newId(), id: r.id, ver: r.versions.light ? S.ver : 'orig', servings: S.servings, day: S.addDay }; S.plan.push(e); Sync.op('plan_upsert', e); autoLeftover(e); S.addedDay = S.addDay; if (S.pickDay != null) { S.planDay = S.addDay; S.pickDay = null; S.tab = 'plan'; S.recipe = null; window.scrollTo(0, 0); } }
+  if (a === 'pserv') { const e = S.plan[+b.dataset.i]; e.servings = +b.dataset.s; Sync.op('plan_upsert', e); autoLeftover(e); }
+  if (a === 'pver') { const e = S.plan[+b.dataset.i]; e.ver = e.ver === 'light' ? 'orig' : 'light'; Sync.op('plan_upsert', e); autoLeftover(e); }
   if (a === 'plopen') { const k = b.dataset.day + ':' + (b.dataset.m || 'dinner'); S.loPick = S.loPick === k ? null : k; }
   if (a === 'plocancel') { S.loPick = null; }
   if (a === 'plo') { const e = { uid: Sync.newId(), kind: 'leftover', id: b.dataset.id, ver: b.dataset.v || 'orig', servings: 2, portion: 1, day: +b.dataset.day, meal: b.dataset.m || 'dinner' }; S.plan.push(e); Sync.op('plan_upsert', e); S.loPick = null; }
@@ -1499,7 +1519,7 @@ document.addEventListener('click', ev => {
       const from = e.day;
       // swap: whatever was on the target day goes to this dish's day
       S.plan.filter(x => x.day === to && x !== e).forEach(x => { x.day = from; Sync.op('plan_upsert', x); });
-      e.day = to; Sync.op('plan_upsert', e); persist(); S.planDay = to;
+      e.day = to; Sync.op('plan_upsert', e); S.plan.filter(x => isCook(x) && (x.day === to || x.day === from)).forEach(autoLeftover); persist(); S.planDay = to;
     }
     render(); return;
   }
@@ -1507,7 +1527,7 @@ document.addEventListener('click', ev => {
   if (a === 'pday') { S.logEdit = false; S.planDay = +b.dataset.d; S.loPick = null; S.logForm = null; S.logMsg = ''; }
   if (a === 'ppick') { S.pickDay = +b.dataset.day; S.addDay = S.pickDay; S.addedDay = null; S.tab = 'cook'; S.recipe = null; window.scrollTo(0, 0); }
   if (a === 'pickcancel') { S.pickDay = null; S.tab = 'plan'; S.recipe = null; }
-  if (a === 'pdel') { const [e] = S.plan.splice(+b.dataset.i, 1); Sync.op('plan_delete', e.uid); }
+  if (a === 'pdel') { const [e] = S.plan.splice(+b.dataset.i, 1); Sync.op('plan_delete', e.uid); const lo = S.plan.find(x => x.auto === e.uid); if (lo) { S.plan.splice(S.plan.indexOf(lo), 1); Sync.op('plan_delete', lo.uid); } }
   if (a === 'plpick') { placeConfirm(b); return; }
   if (a === 'plsx') { if (S.plSel) delete S.plSel[b.dataset.i]; }
   if (a === 'pok' && S.plSel && S.plSel[b.dataset.i]) {
@@ -1551,7 +1571,7 @@ document.addEventListener('pointerdown', ev => { const b = ev.target.closest && 
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); return; }
     const newDay = new Date().toDateString() !== day; day = new Date().toDateString();
-    if (newDay || (hiddenAt && Date.now() - hiddenAt > 30 * 60e3)) { S.weekOff = 0; S.planDay = null; S.logEdit = false; S.dayOff = 0; render(); }
+    if (newDay || (hiddenAt && Date.now() - hiddenAt > 30 * 60e3)) { S.weekOff = homeOff(); S.planDay = null; S.logEdit = false; S.dayOff = 0; render(); }
   });
 })();
 // changing how many portions a logged item was: scale its calories and macros with it
